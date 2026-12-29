@@ -1,0 +1,1152 @@
+{
+  "name": "Porto",
+  "country": "Portugal",
+  "status": "live",
+  "note": "",
+  "blurb": "Tiled churches, port cellars and sunset over the Douro.",
+  "centre": "41.1480, -8.6150",
+  "places": [
+    {
+      "name": "The Passenger Hostel",
+      "cat": "stay",
+      "area": "Lóios",
+      "address": "Praça Almeida Garrett, 4000-069 Porto, Portugal",
+      "coords": "41.145798, -8.610191",
+      "what": "Hostel in Lóios.",
+      "why": "Join the Passenger Hostel bar crawl.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://thepassengerhostel.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-passenger-hostel",
+      "google": {
+        "query": "The Passenger Hostel, Praça Almeida Garrett, 4000-069 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Onefam Hostel",
+      "cat": "stay",
+      "area": "Batalha",
+      "address": "Rua Chã 89, 4000-052 Porto, Portugal",
+      "coords": "41.144052, -8.610007",
+      "what": "Hostel in Batalha.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://onefamhostels.com/ribeira-onefam-hostel-porto/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "onefam-hostel",
+      "google": {
+        "query": "Onefam Hostel, Rua Chã 89, 4000-052 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Crystal Palace Gardens",
+      "cat": "do",
+      "area": "Palácio",
+      "address": "Rua de Dom Manuel II, 4050-346 Porto, Portugal",
+      "coords": "41.147028, -8.626508",
+      "what": "Garden in Porto, Portugal.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://ambiente.cm-porto.pt/parques-e-jardins/jardins-do-palacio-de-cristal",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-crystal-palace-gardens.jpg",
+          "alt": "Crystal Palace Gardens",
+          "credit": "JP Bennett from Yamato, Japan",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Porto,_Jardins_do_Palacio_do_Cristal_(05).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "crystal-palace-gardens",
+      "google": {
+        "query": "Crystal Palace Gardens, Rua de Dom Manuel II, 4050-346 Porto, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q10306385"
+    },
+    {
+      "name": "Casa Guedes",
+      "cat": "eat",
+      "area": "Oliveiras",
+      "address": "Rua Actor João Guedes 5, 4050-310 Porto, Portugal",
+      "coords": "41.147975, -8.615321",
+      "what": "Portuguese restaurant in Oliveiras.",
+      "why": "The slow-roasted pork sandwich with Serra cheese.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://casaguedes.pt",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-guedes",
+      "google": {
+        "query": "Casa Guedes, Rua Actor João Guedes 5, 4050-310 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café Candelabro",
+      "cat": "drink",
+      "area": "Picaria",
+      "address": "Rua da Conceição, Porto, Portugal",
+      "coords": "41.149934, -8.613172",
+      "what": "Bar in Picaria.",
+      "why": "A bookshop turned bar.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-candelabro",
+      "google": {
+        "query": "Café Candelabro, Rua da Conceição, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Livraria Lello",
+      "cat": "do",
+      "area": "Cordoaria",
+      "address": "Rua das Carmelitas 144, 4050-161 Porto, Portugal",
+      "coords": "41.146832, -8.614849",
+      "what": "Historic bookshop in Porto.",
+      "why": "The famous bookshop. Book tickets ahead.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.livrarialello.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-livraria-lello.jpg",
+          "alt": "Livraria Lello",
+          "credit": "Bene Riobó",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Livraria_Lello,_Porto.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "livraria-lello",
+      "google": {
+        "query": "Livraria Lello, Rua das Carmelitas 144, 4050-161 Porto, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3408689"
+    },
+    {
+      "name": "Zenith",
+      "cat": "eat",
+      "area": "Oliveiras",
+      "address": "Praça de Carlos Alberto 86, 4050-158 Porto, Portugal",
+      "coords": "41.148485, -8.615474",
+      "what": "Café in Oliveiras.",
+      "why": "The classic brunch. Expect a queue.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.zenithcaffe.pt",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "zenith",
+      "google": {
+        "query": "Zenith, Praça de Carlos Alberto 86, 4050-158 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Manteigaria",
+      "cat": "eat",
+      "area": "Lóios",
+      "address": "Rua dos Clérigos 37, 4050-204 Porto, Portugal",
+      "coords": "41.145843, -8.612967",
+      "what": "Pastry shop in Lóios.",
+      "why": "The best pastel de natas.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://manteigaria.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "manteigaria",
+      "google": {
+        "query": "Manteigaria, Rua dos Clérigos 37, 4050-204 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Conga",
+      "cat": "eat",
+      "area": "Aliados",
+      "address": "Rua do Bonjardim 316,322, 4000-115 Porto, Portugal",
+      "coords": "41.148955, -8.609366",
+      "what": "Portuguese restaurant in Aliados.",
+      "why": "The famous spicy bifanas.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "conga",
+      "google": {
+        "query": "Conga, Rua do Bonjardim 316,322, 4000-115 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dom Luís I Bridge",
+      "cat": "do",
+      "area": "Ribeira",
+      "address": "Ponte Dom Luís I, Porto, Portugal",
+      "coords": "41.138383, -8.608862",
+      "what": "Bridge over the Douro.",
+      "why": "Walk the top deck.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dom-luis-i-bridge",
+      "google": {
+        "query": "Dom Luís I Bridge, Ponte Dom Luís I, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mercado do Bolhão",
+      "cat": "eat",
+      "area": "Bolhão",
+      "address": "Galeria Norte, Porto, Portugal",
+      "coords": "41.149340, -8.607123",
+      "what": "Market in Bolhão.",
+      "why": "The renovated food market.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://mercadobolhao.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-mercado-do-bolhao.jpg",
+          "alt": "Mercado do Bolhão",
+          "credit": "Petnog",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bolh%C3%A3o2023.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "mercado-do-bolhao",
+      "google": {
+        "query": "Mercado do Bolhão, Galeria Norte, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Base",
+      "cat": "drink",
+      "area": "Clérigos",
+      "address": "Rua das Carmelitas 151, 4050-163 Porto, Portugal",
+      "coords": "41.146179, -8.614717",
+      "what": "Bar in Clérigos.",
+      "why": "A garden bar on the lawn by the Clérigos Tower.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://baseporto.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "base",
+      "google": {
+        "query": "Base, Rua das Carmelitas 151, 4050-163 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Jardim do Morro",
+      "cat": "do",
+      "area": "Gaia",
+      "address": "Avenida da República, Vila Nova de Gaia, Portugal",
+      "coords": "41.137615, -8.608707",
+      "what": "",
+      "why": "Go for sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "jardim-do-morro",
+      "google": {
+        "query": "Jardim do Morro, Avenida da República, Vila Nova de Gaia, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q10275895"
+    },
+    {
+      "name": "Early",
+      "cat": "eat",
+      "area": "Torrinha",
+      "address": "Rua dos Bragas 351, Porto, Portugal",
+      "coords": "41.152580, -8.617819",
+      "what": "Café in Torrinha.",
+      "why": "A cosy brunch spot.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "early",
+      "google": {
+        "query": "Early, Rua dos Bragas 351, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Donko Gelato",
+      "cat": "eat",
+      "area": "Aliados",
+      "address": "Rua de Rodrigues Sampaio 176, Porto, Portugal",
+      "coords": "41.148468, -8.609647",
+      "what": "Gelato in Aliados.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "donko-gelato",
+      "google": {
+        "query": "Donko Gelato, Rua de Rodrigues Sampaio 176, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café Santiago",
+      "cat": "eat",
+      "area": "Santo Ildefonso",
+      "address": "Rua de Passos Manuel 226, 4000-385 Porto, Portugal",
+      "coords": "41.146448, -8.604776",
+      "what": "Portuguese restaurant in Santo Ildefonso.",
+      "why": "The best francesinha.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://cafesantiago.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-santiago",
+      "google": {
+        "query": "Café Santiago, Rua de Passos Manuel 226, 4000-385 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Miradouro da Vitória",
+      "cat": "do",
+      "area": "São Domingos",
+      "address": "Miradouro da Bataria da Vitória, Porto, Portugal",
+      "coords": "41.143123, -8.615766",
+      "what": "Viewpoint in São Domingos.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "miradouro-da-vitoria",
+      "google": {
+        "query": "Miradouro da Vitória, Miradouro da Bataria da Vitória, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Taberna dos Mercadores",
+      "cat": "eat",
+      "area": "Ribeira",
+      "address": "Rua dos Mercadores 36, 4050-513 Porto, Portugal",
+      "coords": "41.141356, -8.613044",
+      "what": "Restaurant in Ribeira.",
+      "why": "Tiny and traditional. Book ahead.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "taberna-dos-mercadores",
+      "google": {
+        "query": "Taberna dos Mercadores, Rua dos Mercadores 36, 4050-513 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gin House",
+      "cat": "drink",
+      "area": "Clérigos",
+      "address": "Rua Cândido dos Reis 70, 4050-152 Porto, Portugal",
+      "coords": "41.146881, -8.613842",
+      "what": "Bar in Clérigos.",
+      "why": "A huge gin menu.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gin-house",
+      "google": {
+        "query": "Gin House, Rua Cândido dos Reis 70, 4050-152 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Teleférico de Gaia",
+      "cat": "do",
+      "area": "Gaia",
+      "address": "Largo de Miguel Bombarda, Vila Nova de Gaia, Portugal",
+      "coords": "41.137616, -8.612911",
+      "what": "Cable car above the Gaia riverfront.",
+      "why": "The Gaia cable car. Expensive and short, but pretty views.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://gaiacablecar.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-teleferico-de-gaia.jpg",
+          "alt": "Teleférico de Gaia",
+          "credit": "Barcex",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Oporto_-_Telef%C3%A9rico_de_Gaia_-_20110425_130745.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "teleferico-de-gaia",
+      "google": {
+        "query": "Teleférico de Gaia, Largo de Miguel Bombarda, Vila Nova de Gaia, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q10379193"
+    },
+    {
+      "name": "Mesa 325",
+      "cat": "eat",
+      "area": "Bairro do Bom Retiro",
+      "address": "Avenida de Camilo 325, 4300-096 Porto, Portugal",
+      "coords": "41.148206, -8.597350",
+      "what": "Café in Bairro do Bom Retiro.",
+      "why": "Brunch and great cakes.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mesa-325",
+      "google": {
+        "query": "Mesa 325, Avenida de Camilo 325, 4300-096 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cremosi",
+      "cat": "eat",
+      "area": "Lóios",
+      "address": "Rua de Mouzinho da Silveira, Porto, Portugal",
+      "coords": "41.144858, -8.611171",
+      "what": "Gelato in Lóios.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.cremosi.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cremosi",
+      "google": {
+        "query": "Cremosi, Rua de Mouzinho da Silveira, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cervejaria Gazela",
+      "cat": "eat",
+      "area": "Santo Ildefonso",
+      "address": "Travessa de Cimo de Vila 4, 4000-171 Porto, Portugal",
+      "coords": "41.144893, -8.607597",
+      "what": "Pub in Santo Ildefonso.",
+      "why": "The cachorrinho, a crispy hot-dog sandwich.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cervejaria-gazela",
+      "google": {
+        "query": "Cervejaria Gazela, Travessa de Cimo de Vila 4, 4000-171 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Graham's Port Lodge",
+      "cat": "do",
+      "area": "Gaia",
+      "address": "Rua do Agro 141, 4400-003 Vila Nova de Gaia, Portugal",
+      "coords": "41.137432, -8.624091",
+      "what": "Port wine lodge in Gaia.",
+      "why": "Port wine cellar tour in Gaia. Do a port tasting in Gaia before dinner.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "grahams-port-lodge",
+      "google": {
+        "query": "Graham's Port Lodge, Rua do Agro 141, 4400-003 Vila Nova de Gaia, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Emiglia",
+      "cat": "eat",
+      "area": "Cedofeita",
+      "address": "Rua do Rosário 14, 4050-519 Porto, Portugal",
+      "coords": "41.147779, -8.620409",
+      "what": "Italian restaurant in Cedofeita.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "emiglia",
+      "google": {
+        "query": "Emiglia, Rua do Rosário 14, 4050-519 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Maus Hábitos",
+      "cat": "drink",
+      "area": "Santo Ildefonso",
+      "address": "Rua de Passos Manuel 178, 4000-385 Porto, Portugal",
+      "coords": "41.146670, -8.605811",
+      "what": "Bar in Santo Ildefonso.",
+      "why": "A bar, gallery and club on top of a parking garage.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.maushabitos.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "maus-habitos",
+      "google": {
+        "query": "Maus Hábitos, Rua de Passos Manuel 178, 4000-385 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Taylor's",
+      "cat": "do",
+      "area": "Gaia",
+      "address": "Rua do Choupelo 250, 4400-088 Vila Nova de Gaia, Portugal",
+      "coords": "41.134350, -8.614396",
+      "what": "",
+      "why": "Port wine cellar tour in Gaia.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "taylors",
+      "google": {
+        "query": "Taylor's, Rua do Choupelo 250, 4400-088 Vila Nova de Gaia, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Combi Coffee",
+      "cat": "eat",
+      "area": "Bonfim",
+      "address": "Rua do Morgado de Mateus 29, 4000-334 Porto, Portugal",
+      "coords": "41.146659, -8.601384",
+      "what": "Café in Bonfim.",
+      "why": "Coffee in a quiet garden.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://combicoffee.pt",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "combi-coffee",
+      "google": {
+        "query": "Combi Coffee, Rua do Morgado de Mateus 29, 4000-334 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Fábrica da Nata",
+      "cat": "eat",
+      "area": "Bolhão",
+      "address": "Rua da Glória, Porto, Portugal",
+      "coords": "41.148793, -8.607497",
+      "what": "Natas in Bolhão.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "fabrica-da-nata",
+      "google": {
+        "query": "Fábrica da Nata, Rua da Glória, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Perpetua",
+      "cat": "eat",
+      "area": "Oliveiras",
+      "address": "Travessa de Cedofeita 50, Porto, Portugal",
+      "coords": "41.149757, -8.615694",
+      "what": "Restaurant in Oliveiras.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-perpetua",
+      "google": {
+        "query": "La Perpetua, Travessa de Cedofeita 50, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sandeman",
+      "cat": "do",
+      "area": "Gaia",
+      "address": "Largo Miguel Bombarda 47, 4400-222 Vila Nova de Gaia, Portugal",
+      "coords": "41.137548, -8.612464",
+      "what": "Port wine cellar in Gaia.",
+      "why": "Port wine cellar tour in Gaia.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sandeman",
+      "google": {
+        "query": "Sandeman, Largo Miguel Bombarda 47, 4400-222 Vila Nova de Gaia, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Local Food Experience",
+      "cat": "eat",
+      "area": "Ribeira",
+      "address": "Rua de São João 64, 4050-553 Porto, Portugal",
+      "coords": "41.141778, -8.613547",
+      "what": "Restaurant in Ribeira.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://localfoodporto.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "local-food-experience",
+      "google": {
+        "query": "Local Food Experience, Rua de São João 64, 4050-553 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Plano B",
+      "cat": "drink",
+      "area": "Clérigos",
+      "address": "Rua de Cândido dos Reis, Porto, Portugal",
+      "coords": "41.146550, -8.613905",
+      "what": "Bar in Clérigos.",
+      "why": "One of the clubs to know.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "plano-b",
+      "google": {
+        "query": "Plano B, Rua de Cândido dos Reis, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cais da Ribeira",
+      "cat": "do",
+      "area": "Ribeira",
+      "address": "Cais da Ribeira, Porto, Portugal",
+      "coords": "41.140349, -8.613047",
+      "what": "Street in Ribeira.",
+      "why": "Take the Six Bridges boat cruise on the Douro.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cais-da-ribeira",
+      "google": {
+        "query": "Cais da Ribeira, Cais da Ribeira, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café Majestic",
+      "cat": "eat",
+      "area": "Santo Ildefonso",
+      "address": "Rua de Santa Catarina, Porto, Portugal",
+      "coords": "41.147168, -8.606640",
+      "what": "Café in Santo Ildefonso.",
+      "why": "The grand 1920s café, for the experience.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.cafemajestic.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-cafe-majestic.jpg",
+          "alt": "Café Majestic",
+          "credit": "Frank Kovalchek from USA",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Majestic_Cafe_in_Porto_(54046874508).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cafe-majestic",
+      "google": {
+        "query": "Café Majestic, Rua de Santa Catarina, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Confeitaria do Bolhão",
+      "cat": "eat",
+      "area": "Bolhão",
+      "address": "Rua Formosa 339, 4000-049 Porto, Portugal",
+      "coords": "41.148604, -8.607618",
+      "what": "Café in Bolhão.",
+      "why": "Traditional pastries since 1896.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.confeitariadobolhao.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "confeitaria-do-bolhao",
+      "google": {
+        "query": "Confeitaria do Bolhão, Rua Formosa 339, 4000-049 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "São Bento station",
+      "cat": "do",
+      "area": "Santo Ildefonso",
+      "address": "Rua da Madeira, Porto, Portugal",
+      "coords": "41.145491, -8.609515",
+      "what": "Railway station in Portugal.",
+      "why": "Go for the azulejo tiles.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-sao-bento-station.jpg",
+          "alt": "São Bento station",
+          "credit": "Kent Wang",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_S%C3%A3o_Bento_train_station_01.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "sao-bento-station",
+      "google": {
+        "query": "São Bento station, Rua da Madeira, Porto, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q579250"
+    },
+    {
+      "name": "Stage 79",
+      "cat": "drink",
+      "area": "Clérigos",
+      "address": "Rua da Galeria de Paris 79, Porto, Portugal",
+      "coords": "41.147153, -8.614376",
+      "what": "Bar in Clérigos.",
+      "why": "One of the clubs to know.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "stage-79",
+      "google": {
+        "query": "Stage 79, Rua da Galeria de Paris 79, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Capela das Almas",
+      "cat": "do",
+      "area": "Bolhão",
+      "address": "Rua de Fernandes Tomás, Porto, Portugal",
+      "coords": "41.149833, -8.605548",
+      "what": "Chapel covered in blue tiles.",
+      "why": "The Chapel of Souls, for the azulejo tiles.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-capela-das-almas.jpg",
+          "alt": "Capela das Almas",
+          "credit": "Kent Wang",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Capela_das_Almas_(Porto)_03.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "capela-das-almas",
+      "google": {
+        "query": "Capela das Almas, Rua de Fernandes Tomás, Porto, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q9695712"
+    },
+    {
+      "name": "Leitaria da Quinta do Paço",
+      "cat": "eat",
+      "area": "Oliveiras",
+      "address": "Praça Guilherme Gomes Fernandes 47/51, 4050-297 Porto, Portugal",
+      "coords": "41.147739, -8.614953",
+      "what": "Café in Oliveiras.",
+      "why": "Éclairs with whipped cream.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "leitaria-da-quinta-do-paco",
+      "google": {
+        "query": "Leitaria da Quinta do Paço, Praça Guilherme Gomes Fernandes 47/51, 4050-297 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Clérigos Tower",
+      "cat": "do",
+      "area": "Clérigos",
+      "address": "Rua da Assunção, Porto, Portugal",
+      "coords": "41.145657, -8.614627",
+      "what": "Baroque tower in Portugal.",
+      "why": "Climb it.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.torredosclerigos.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "clerigos-tower",
+      "google": {
+        "query": "Clérigos Tower, Rua da Assunção, Porto, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q20986654"
+    },
+    {
+      "name": "Passos Manuel",
+      "cat": "drink",
+      "area": "Santo Ildefonso",
+      "address": "Rua de Passos Manuel 137, 4000-385 Porto, Portugal",
+      "coords": "41.146903, -8.605692",
+      "what": "Bar in Santo Ildefonso.",
+      "why": "One of the clubs to know.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "passos-manuel",
+      "google": {
+        "query": "Passos Manuel, Rua de Passos Manuel 137, 4000-385 Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Time Out Market Porto",
+      "cat": "do",
+      "area": "Lóios",
+      "address": "Praça de Almeida Garrett, Porto, Portugal",
+      "coords": "41.145933, -8.610778",
+      "what": "Food hall by São Bento station.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "time-out-market-porto",
+      "google": {
+        "query": "Time Out Market Porto, Praça de Almeida Garrett, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Rua das Flores",
+      "cat": "drink",
+      "area": "Lóios",
+      "address": "Rua das Flores, Porto, Portugal",
+      "coords": "41.144453, -8.612639",
+      "what": "Street in Lóios.",
+      "why": "An evening drink on a terrace.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "rua-das-flores",
+      "google": {
+        "query": "Rua das Flores, Rua das Flores, Porto, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "WOW Porto",
+      "cat": "drink",
+      "area": "Gaia",
+      "address": "Rua do Choupelo, Vila Nova de Gaia, Portugal",
+      "coords": "41.135145, -8.613782",
+      "what": "Culture and food complex in Gaia.",
+      "why": "The terrace and nightclub.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "wow-porto",
+      "google": {
+        "query": "WOW Porto, Rua do Choupelo, Vila Nova de Gaia, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pinhão, Douro Valley",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Pinhão, Vila Real, Portugal",
+      "coords": "41.191050, -7.545998",
+      "what": "A day trip from Porto.",
+      "why": "Wineries and river views.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-pinhao-douro-valley.jpg",
+          "alt": "Pinhão, Douro Valley",
+          "credit": "Kent Wang",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Douro_river_at_Pinh%C3%A3o_74.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "pinhao-douro-valley",
+      "google": {
+        "query": "Pinhão, Douro Valley, Pinhão, Vila Real, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1019773"
+    },
+    {
+      "name": "Guimarães",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Guimarães, Braga, Portugal",
+      "coords": "41.447912, -8.290410",
+      "what": "Medieval town north-east of Porto.",
+      "why": "The birthplace of Portugal, with a castle.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-guimaraes.jpg",
+          "alt": "Guimarães",
+          "credit": "Krzysztof Golik",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Castelo_de_Guimaraes_(9).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "guimaraes",
+      "google": {
+        "query": "Guimarães, Guimarães, Braga, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2658498"
+    },
+    {
+      "name": "Aveiro",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Aveiro, Portugal",
+      "coords": "40.640496, -8.653784",
+      "what": "A day trip from Porto.",
+      "why": "The canal town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-aveiro.jpg",
+          "alt": "Aveiro",
+          "credit": "Joaomartinho63",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ria_de_Aveiro.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "aveiro",
+      "google": {
+        "query": "Aveiro, Aveiro, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q485581"
+    },
+    {
+      "name": "Costa Nova",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Gafanha da Encarnação, Aveiro, Portugal",
+      "coords": "40.620073, -8.752624",
+      "what": "A day trip from Porto.",
+      "why": "The striped houses near Aveiro.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/porto-costa-nova.jpg",
+          "alt": "Costa Nova",
+          "credit": "M.Peinado from Alcalá de Henares, España",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:011293_-_Costa_Nova_do_Prado_(21171782496).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "costa-nova",
+      "google": {
+        "query": "Costa Nova, Gafanha da Encarnação, Aveiro, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3695282"
+    },
+    {
+      "name": "Peneda-Gerês National Park",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Terras de Bouro, Braga, Portugal",
+      "coords": "41.753834, -8.201630",
+      "what": "A day trip from Porto.",
+      "why": "Hiking and waterfalls.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "peneda-geres-national-park",
+      "google": {
+        "query": "Peneda-Gerês National Park, Terras de Bouro, Braga, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    }
+  ]
+}

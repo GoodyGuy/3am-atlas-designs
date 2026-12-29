@@ -1,0 +1,1356 @@
+{
+  "name": "Amsterdam",
+  "country": "Netherlands",
+  "status": "live",
+  "note": "",
+  "blurb": "Canals, brown cafés, hidden courtyards and very good bakeries.",
+  "centre": "52.3720, 4.8950",
+  "places": [
+    {
+      "name": "The Flying Pig",
+      "cat": "stay",
+      "area": "Centrum",
+      "address": "Nieuwendijk 100, 1012MR Amsterdam, Netherlands",
+      "coords": "52.376682, 4.896346",
+      "what": "Hostel in Centrum.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.flyingpig.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-flying-pig",
+      "google": {
+        "query": "The Flying Pig, Nieuwendijk 100, 1012MR Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "St Christopher's at The Winston",
+      "cat": "stay",
+      "area": "Burgwallen-Oude Zijde",
+      "address": "Warmoesstraat 129, 1012JA Amsterdam, Netherlands",
+      "coords": "52.373993, 4.896388",
+      "what": "Hostel in Burgwallen-Oude Zijde.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.st-christophers.co.uk/amsterdam/winston-hostel/",
+      "affiliate": {
+        "url": "https://www.st-christophers.co.uk/",
+        "code": "INNMR55",
+        "isSample": false
+      },
+      "id": "st-christophers-at-the-winston",
+      "google": {
+        "query": "St Christopher's at The Winston, Warmoesstraat 129, 1012JA Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Begijnhof",
+      "cat": "do",
+      "area": "Grachtengordel",
+      "address": "Begijnhof, Amsterdam, Netherlands",
+      "coords": "52.369439, 4.890068",
+      "what": "Inner court in Amsterdam, Netherlands.",
+      "why": "A hidden medieval courtyard off Kalverstraat.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-begijnhof.jpg",
+          "alt": "Begijnhof",
+          "credit": "G.Lanting",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Begijnhof_Amsterdam_P1020930.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "begijnhof",
+      "google": {
+        "query": "Begijnhof, Begijnhof, Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1629214"
+    },
+    {
+      "name": "Fabel Friet",
+      "cat": "eat",
+      "area": "Burgwallen-Oude Zijde",
+      "address": "Oude Hoogstraat 21-H, 1012CD Amsterdam, Netherlands",
+      "coords": "52.371279, 4.897871",
+      "what": "Restaurant in Burgwallen-Oude Zijde.",
+      "why": "The famous fries with mayo.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://fabelfriet.nl/locatie-oude-hoogstraat",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "fabel-friet",
+      "google": {
+        "query": "Fabel Friet, Oude Hoogstraat 21-H, 1012CD Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café 't Smalle",
+      "cat": "drink",
+      "area": "Jordaan",
+      "address": "Egelantiersgracht 12, Amsterdam, Netherlands",
+      "coords": "52.376719, 4.884139",
+      "what": "Bar in Jordaan.",
+      "why": "A tiny brown café with a terrace right on the canal.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://t-smalle.nl",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-t-smalle",
+      "google": {
+        "query": "Café 't Smalle, Egelantiersgracht 12, Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Jordaan hofjes",
+      "cat": "do",
+      "area": "Jordaan",
+      "address": "Karthuizersstraat 89, 1015 LN Amsterdam, Netherlands",
+      "coords": "52.378659, 4.881729",
+      "what": "Hofje in Amsterdam.",
+      "why": "Find the secret almshouse courtyards behind unmarked doors.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-jordaan-hofjes.jpg",
+          "alt": "Jordaan hofjes",
+          "credit": "Eibert Draisma",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Karthuizerhof.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "jordaan-hofjes",
+      "google": {
+        "query": "Jordaan hofjes, Karthuizersstraat 89, 1015 LN Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2856405"
+    },
+    {
+      "name": "Bakers & Roasters",
+      "cat": "eat",
+      "area": "Plantage",
+      "address": "Kadijksplein 16, 1018AC Amsterdam, Netherlands",
+      "coords": "52.370203, 4.912614",
+      "what": "Café in Plantage.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://bakersandroasters.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bakers-and-roasters",
+      "google": {
+        "query": "Bakers & Roasters, Kadijksplein 16, 1018AC Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Van Stapele Koekmakerij",
+      "cat": "eat",
+      "area": "Grachtengordel",
+      "address": "Rokin 17, 1012KK Amsterdam, Netherlands",
+      "coords": "52.371979, 4.893365",
+      "what": "Pastry shop in Grachtengordel.",
+      "why": "The viral chocolate cookie with a melting white chocolate centre.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://vanstapele.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "van-stapele-koekmakerij",
+      "google": {
+        "query": "Van Stapele Koekmakerij, Rokin 17, 1012KK Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Linguini",
+      "cat": "eat",
+      "area": "Jordaan",
+      "address": "Herenstraat 22-H, 1015CB Amsterdam, Netherlands",
+      "coords": "52.377263, 4.888827",
+      "what": "Italian in Jordaan.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://linguini.nl",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "linguini",
+      "google": {
+        "query": "Linguini, Herenstraat 22-H, 1015CB Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Our Lord in the Attic",
+      "cat": "do",
+      "area": "Red Light District",
+      "address": "Oudezijds Voorburgwal 40, 1012GE Amsterdam, Netherlands",
+      "coords": "52.375096, 4.899290",
+      "what": "Museum in Amsterdam, the Netherlands.",
+      "why": "A secret 17th-century church hidden in a canal house attic.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-our-lord-in-the-attic.jpg",
+          "alt": "Our Lord in the Attic",
+          "credit": "Remi Mathis",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Museum_Ons%27_Lieve_Heer_op_Solder_-_hidden_church.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "our-lord-in-the-attic",
+      "google": {
+        "query": "Our Lord in the Attic, Oudezijds Voorburgwal 40, 1012GE Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q493160"
+    },
+    {
+      "name": "Herring cart (Stubbe's Haring)",
+      "cat": "eat",
+      "area": "Centrum",
+      "address": "Singel 8, 1013 GA Amsterdam, Netherlands",
+      "coords": "52.379151, 4.893930",
+      "what": "Herring stand in Centrum.",
+      "why": "Have a herring sandwich at any herring cart, like a local.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "herring-cart-stubbes-haring",
+      "google": {
+        "query": "Herring cart (Stubbe's Haring), Singel 8, 1013 GA Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café Chris",
+      "cat": "drink",
+      "area": "Jordaan",
+      "address": "Bloemstraat, Amsterdam, Netherlands",
+      "coords": "52.374257, 4.881566",
+      "what": "Pub in Jordaan.",
+      "why": "One of the oldest bars in the city.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-chris",
+      "google": {
+        "query": "Café Chris, Bloemstraat, Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Oude Kerk tearoom",
+      "cat": "do",
+      "area": "Red Light District",
+      "address": "Oudekerksplein 23, 1012GX Amsterdam, Netherlands",
+      "coords": "52.374361, 4.898072",
+      "what": "Tearoom in Amsterdam's oldest church.",
+      "why": "The tearoom hidden in the cloister garden.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.oudekerk.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-oude-kerk-tearoom.jpg",
+          "alt": "Oude Kerk tearoom",
+          "credit": "Gerd Eichmann",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Amsterdam-508-Oude_Kerk-2010-gje.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "oude-kerk-tearoom",
+      "google": {
+        "query": "Oude Kerk tearoom, Oudekerksplein 23, 1012GX Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q623558"
+    },
+    {
+      "name": "Little Collins",
+      "cat": "eat",
+      "area": "Oude Pijp",
+      "address": "Eerste Sweelinckstraat 19F, 1073CL Amsterdam, Netherlands",
+      "coords": "52.355860, 4.898049",
+      "what": "Aussie brunch in Oude Pijp.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.littlecollins.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "little-collins",
+      "google": {
+        "query": "Little Collins, Eerste Sweelinckstraat 19F, 1073CL Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Winkel 43",
+      "cat": "eat",
+      "area": "Jordaan",
+      "address": "Noordermarkt 43, 1015NA Amsterdam, Netherlands",
+      "coords": "52.379084, 4.886234",
+      "what": "Café in Jordaan.",
+      "why": "The best Dutch apple pie.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.winkel43.nl",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "winkel-43",
+      "google": {
+        "query": "Winkel 43, Noordermarkt 43, 1015NA Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Albert Cuyp Market",
+      "cat": "eat",
+      "area": "Oude Pijp",
+      "address": "Albert Cuypstraat 1073, 1073 BD Amsterdam, Netherlands",
+      "coords": "52.355730, 4.894361",
+      "what": "Market in Oude Pijp.",
+      "why": "In De Pijp, for street food.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "albert-cuyp-market",
+      "google": {
+        "query": "Albert Cuyp Market, Albert Cuypstraat 1073, 1073 BD Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Wertheimpark",
+      "cat": "do",
+      "area": "Plantage",
+      "address": "Plantage Middenlaan, Amsterdam, Netherlands",
+      "coords": "52.367865, 4.908654",
+      "what": "Park in Amsterdam, the Netherlands.",
+      "why": "A small park that feels like a private garden.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-wertheimpark.jpg",
+          "alt": "Wertheimpark",
+          "credit": "Jvhertum",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Wertheimpark.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "wertheimpark",
+      "google": {
+        "query": "Wertheimpark, Plantage Middenlaan, Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3149634"
+    },
+    {
+      "name": "Moeders",
+      "cat": "eat",
+      "area": "Da Costabuurt",
+      "address": "Rozengracht 251, 1016SX Amsterdam, Netherlands",
+      "coords": "52.371843, 4.874978",
+      "what": "Dutch home cooking in Da Costabuurt.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.moeders.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "moeders",
+      "google": {
+        "query": "Moeders, Rozengracht 251, 1016SX Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café de Dokter",
+      "cat": "drink",
+      "area": "Grachtengordel",
+      "address": "Rozenboomsteeg 4, Amsterdam, Netherlands",
+      "coords": "52.369255, 4.890812",
+      "what": "Bar in Grachtengordel.",
+      "why": "In the Nine Streets, for bitterballen on the terrace.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-de-dokter",
+      "google": {
+        "query": "Café de Dokter, Rozenboomsteeg 4, Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Brouwersgracht",
+      "cat": "do",
+      "area": "Centrum",
+      "address": "Brouwersgracht, Amsterdam, Netherlands",
+      "coords": "52.378909, 4.893215",
+      "what": "",
+      "why": "One of the prettiest quiet canals to walk.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "brouwersgracht",
+      "google": {
+        "query": "Brouwersgracht, Brouwersgracht, Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dignita Hoftuin",
+      "cat": "eat",
+      "area": "Weesperbuurt",
+      "address": "Nieuwe Herengracht 18a, 1018DP Amsterdam, Netherlands",
+      "coords": "52.365633, 4.904508",
+      "what": "Café in Weesperbuurt.",
+      "why": "Brunch in a hidden garden behind the H'ART Museum.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://dignita-restaurant.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dignita-hoftuin",
+      "google": {
+        "query": "Dignita Hoftuin, Nieuwe Herengracht 18a, 1018DP Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Stroopperie",
+      "cat": "eat",
+      "area": "Centrum",
+      "address": "Damrak 37, 1012 LK Amsterdam, Netherlands",
+      "coords": "52.375901, 4.896317",
+      "what": "Fresh stroopwafels in Centrum.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "strooperie",
+      "google": {
+        "query": "Stroopperie, Damrak 37, 1012 LK Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Haesje Claes",
+      "cat": "eat",
+      "area": "Grachtengordel",
+      "address": "Spuistraat 273, 1012 VR Amsterdam, Netherlands",
+      "coords": "52.369895, 4.889130",
+      "what": "Traditional Dutch food in Grachtengordel.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "haesje-claes",
+      "google": {
+        "query": "Haesje Claes, Spuistraat 273, 1012 VR Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Canal boat tour",
+      "cat": "do",
+      "area": "Grachtengordel",
+      "address": "Damrak, Amsterdam, Netherlands",
+      "coords": "52.373253, 4.893420",
+      "what": "",
+      "why": "Ideally a small open boat.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "canal-boat-tour",
+      "google": {
+        "query": "Canal boat tour, Damrak, Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pancakes Amsterdam",
+      "cat": "eat",
+      "area": "Centrum",
+      "address": "Prins Hendrikkade 48, 1012AC Amsterdam, Netherlands",
+      "coords": "52.376489, 4.899132",
+      "what": "Dutch pancakes in Centrum.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.pancakesamsterdam.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pancakes-amsterdam",
+      "google": {
+        "query": "Pancakes Amsterdam, Prins Hendrikkade 48, 1012AC Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café Nol",
+      "cat": "drink",
+      "area": "Jordaan",
+      "address": "Westerstraat 109, Amsterdam, Netherlands",
+      "coords": "52.378236, 4.883456",
+      "what": "Pub in Jordaan.",
+      "why": "A brown café by day that lights up in neon at night.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://cafenol.amsterdam/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-nol",
+      "google": {
+        "query": "Café Nol, Westerstraat 109, Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Anne Frank House",
+      "cat": "do",
+      "area": "Jordaan",
+      "address": "Prinsengracht 267, 1016GV Amsterdam, Netherlands",
+      "coords": "52.375155, 4.884098",
+      "what": "Museum in Amsterdam, Netherlands, dedicated to Jewish wartime diarist Anne Frank.",
+      "why": "Book weeks ahead.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.annefrank.org/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-anne-frank-house.jpg",
+          "alt": "Anne Frank House",
+          "credit": "Jose A.",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_(Paises_Bajos)_(15316045410).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "anne-frank-house",
+      "google": {
+        "query": "Anne Frank House, Prinsengracht 267, 1016GV Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q165366"
+    },
+    {
+      "name": "Bagel Boy",
+      "cat": "eat",
+      "area": "Jordaan",
+      "address": "Tweede Goudsbloemdwarsstraat 18, 1015JZ Amsterdam, Netherlands",
+      "coords": "52.380604, 4.884001",
+      "what": "Brunch spot in Jordaan.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.bagelboyshop.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bagel-boy",
+      "google": {
+        "query": "Bagel Boy, Tweede Goudsbloemdwarsstraat 18, 1015JZ Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Massimo Gelato",
+      "cat": "eat",
+      "area": "Kinkerbuurt",
+      "address": "Jan Hanzenstraat 13-15, 1053SJ Amsterdam, Netherlands",
+      "coords": "52.368084, 4.866506",
+      "what": "Gelato in Kinkerbuurt.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "massimo-gelato",
+      "google": {
+        "query": "Massimo Gelato, Jan Hanzenstraat 13-15, 1053SJ Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bird Thai",
+      "cat": "eat",
+      "area": "Chinatown",
+      "address": "Zeedijk 72-74, 1012BA Amsterdam, Netherlands",
+      "coords": "52.374583, 4.900514",
+      "what": "Thai restaurant in Chinatown.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://thai-bird.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bird-thai",
+      "google": {
+        "query": "Bird Thai, Zeedijk 72-74, 1012BA Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Rijksmuseum",
+      "cat": "do",
+      "area": "Museumkwartier",
+      "address": "Museumstraat, Amsterdam, Netherlands",
+      "coords": "52.359861, 4.884996",
+      "what": "Museum in Amsterdam, Netherlands.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.rijksmuseum.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-rijksmuseum.jpg",
+          "alt": "Rijksmuseum",
+          "credit": "Marco Almbauer",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_in_Amsterdam.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "rijksmuseum",
+      "google": {
+        "query": "Rijksmuseum, Museumstraat, Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q190804"
+    },
+    {
+      "name": "Arendsnest",
+      "cat": "drink",
+      "area": "Jordaan",
+      "address": "Herengracht 90, 1015BS Amsterdam, Netherlands",
+      "coords": "52.376709, 4.889260",
+      "what": "Pub in Jordaan.",
+      "why": "Dutch craft beer on a canal terrace.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "arendsnest",
+      "google": {
+        "query": "Arendsnest, Herengracht 90, 1015BS Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Van Gogh Museum",
+      "cat": "do",
+      "area": "Museumkwartier",
+      "address": "Paulus Potterstraat 7, 1071CX Amsterdam, Netherlands",
+      "coords": "52.358203, 4.881143",
+      "what": "Art museum in Amsterdam, Netherlands.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.vangoghmuseum.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-van-gogh-museum.jpg",
+          "alt": "Van Gogh Museum",
+          "credit": "Warrox",
+          "license": "CC BY 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Museum.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "van-gogh-museum",
+      "google": {
+        "query": "Van Gogh Museum, Paulus Potterstraat 7, 1071CX Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q224124"
+    },
+    {
+      "name": "Etclaire",
+      "cat": "eat",
+      "area": "Apollobuurt",
+      "address": "Beethovenstraat 38-H, 1077JJ Amsterdam, Netherlands",
+      "coords": "52.349296, 4.877154",
+      "what": "Bakery in Apollobuurt.",
+      "why": "Amazing pastries.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://et-claire.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "etclaire",
+      "google": {
+        "query": "Etclaire, Beethovenstraat 38-H, 1077JJ Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Rasoi",
+      "cat": "eat",
+      "area": "Scheldebuurt",
+      "address": "Maasstraat 10-H, 1078HJ Amsterdam, Netherlands",
+      "coords": "52.347464, 4.894985",
+      "what": "Indian in Scheldebuurt.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.rasoiamsterdam.nl",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "rasoi",
+      "google": {
+        "query": "Rasoi, Maasstraat 10-H, 1078HJ Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Vondelpark",
+      "cat": "do",
+      "area": "Vondelparkbuurt",
+      "address": "Vondelpark, Amsterdam, Netherlands",
+      "coords": "52.357205, 4.868582",
+      "what": "Park in Amsterdam, Netherlands.",
+      "why": "A picnic or a bike ride.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-vondelpark.jpg",
+          "alt": "Vondelpark",
+          "credit": "Dguendel",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Amsterdam,_Vondelpark,_at_the_pond-2.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "vondelpark",
+      "google": {
+        "query": "Vondelpark, Vondelpark, Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1419691"
+    },
+    {
+      "name": "The Pizza Project",
+      "cat": "eat",
+      "area": "Overtoomse Sluis",
+      "address": "Wilhelminastraat 153, Amsterdam, Netherlands",
+      "coords": "52.360962, 4.861164",
+      "what": "Pizza in Overtoomse Sluis.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.pizzaproject.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-pizza-project",
+      "google": {
+        "query": "The Pizza Project, Wilhelminastraat 153, Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Wynand Fockink",
+      "cat": "drink",
+      "area": "Burgwallen-Oude Zijde",
+      "address": "Pijlsteeg 31, 1012HH Amsterdam, Netherlands",
+      "coords": "52.372320, 4.895300",
+      "what": "Pub in Burgwallen-Oude Zijde.",
+      "why": "A hidden genever tasting room in an alley behind Dam Square.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://wynand-fockink.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "wynand-fockink",
+      "google": {
+        "query": "Wynand Fockink, Pijlsteeg 31, 1012HH Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "NDSM Wharf",
+      "cat": "do",
+      "area": "NDSM",
+      "address": "NDSM, Amsterdam, Netherlands",
+      "coords": "52.400679, 4.892539",
+      "what": "Former shipyard, now an arts district.",
+      "why": "Take the free ferry from behind Centraal to Noord.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.ndsm.nl",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-ndsm-wharf.jpg",
+          "alt": "NDSM Wharf",
+          "credit": "Alf van Beem",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Ferrotopia_(atelier_va_Lieshout)_op_de_NDSM-werf_foto19.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "ndsm-wharf",
+      "google": {
+        "query": "NDSM Wharf, NDSM, Amsterdam, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q16665958"
+    },
+    {
+      "name": "Staring at Jacob",
+      "cat": "eat",
+      "area": "Borgerbuurt",
+      "address": "Jacob van Lennepkade 215, 1054ZP Amsterdam, Netherlands",
+      "coords": "52.362334, 4.861879",
+      "what": "Café in Borgerbuurt.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.staringatjacob.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "staring-at-jacob",
+      "google": {
+        "query": "Staring at Jacob, Jacob van Lennepkade 215, 1054ZP Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Kikkie van de Prinsensluis",
+      "cat": "eat",
+      "area": "Jordaan",
+      "address": "Prinsenstraat 30, 1015 DD Amsterdam, Netherlands",
+      "coords": "52.378026, 4.886542",
+      "what": "Restaurant in Jordaan.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "kikkie-van-de-prinsensluis",
+      "google": {
+        "query": "Kikkie van de Prinsensluis, Prinsenstraat 30, 1015 DD Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "STRAAT Museum",
+      "cat": "do",
+      "area": "NDSM",
+      "address": "NDSM-plein 1, 1033WC Amsterdam, Netherlands",
+      "coords": "52.401946, 4.893854",
+      "what": "Museum in NDSM.",
+      "why": "The street art museum at the NDSM wharf.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://straatmuseum.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "straat-museum",
+      "google": {
+        "query": "STRAAT Museum, NDSM-plein 1, 1033WC Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Vermut",
+      "cat": "eat",
+      "area": "Borgerbuurt",
+      "address": "Jan Pieter Heijestraat 110, 1054MH Amsterdam, Netherlands",
+      "coords": "52.362818, 4.863770",
+      "what": "Restaurant in Borgerbuurt.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://vermutamsterdam.nl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "vermut",
+      "google": {
+        "query": "Vermut, Jan Pieter Heijestraat 110, 1054MH Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bar Oldenhof",
+      "cat": "drink",
+      "area": "Jordaan",
+      "address": "Elandsgracht 84-H, 1016TZ Amsterdam, Netherlands",
+      "coords": "52.369652, 4.880296",
+      "what": "Bar in Jordaan.",
+      "why": "A hidden, old-fashioned cocktail bar in the Jordaan.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bar-oldenhof",
+      "google": {
+        "query": "Bar Oldenhof, Elandsgracht 84-H, 1016TZ Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Benji's",
+      "cat": "eat",
+      "area": "De Baarsjes",
+      "address": "Baarsjesweg 188, 1057HR Amsterdam, Netherlands",
+      "coords": "52.365785, 4.860468",
+      "what": "Café in De Baarsjes.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.benjis.amsterdam/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "benjis",
+      "google": {
+        "query": "Benji's, Baarsjesweg 188, 1057HR Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dinamo Pizza",
+      "cat": "eat",
+      "area": "Grachtengordel",
+      "address": "Elandsgracht 64, 1016 TX Amsterdam, Netherlands",
+      "coords": "52.369934, 4.881157",
+      "what": "Pizza in Grachtengordel.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dinamo-pizza",
+      "google": {
+        "query": "Dinamo Pizza, Elandsgracht 64, 1016 TX Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Maijard Smashburgers",
+      "cat": "eat",
+      "area": "Jordaan",
+      "address": "Rozengracht 9-H, 1016LP Amsterdam, Netherlands",
+      "coords": "52.373663, 4.882347",
+      "what": "Smash burgers in Jordaan.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "maijar",
+      "google": {
+        "query": "Maijard Smashburgers, Rozengracht 9-H, 1016LP Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Paradiso",
+      "cat": "drink",
+      "area": "Vondelparkbuurt",
+      "address": "Weteringschans 6–8, 1017SG Amsterdam, Netherlands",
+      "coords": "52.362185, 4.883820",
+      "what": "Music venue in a former church.",
+      "why": "One of the best clubs and live music venues.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://paradiso.nl",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "paradiso",
+      "google": {
+        "query": "Paradiso, Weteringschans 6–8, 1017SG Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lagom",
+      "cat": "eat",
+      "area": "Nieuwmarktbuurt",
+      "address": "Snoekjessteeg, Amsterdam, Netherlands",
+      "coords": "52.370568, 4.900759",
+      "what": "Brunch spot in Nieuwmarktbuurt.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lagom",
+      "google": {
+        "query": "Lagom, Snoekjessteeg, Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Tacos & Tequila",
+      "cat": "eat",
+      "area": "Grachtengordel",
+      "address": "Lange Leidsedwarsstraat 75-H, 1017NH Amsterdam, Netherlands",
+      "coords": "52.363402, 4.885532",
+      "what": "Tacos in Grachtengordel.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://tacosentequila.nl",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tacos-and-tequila",
+      "google": {
+        "query": "Tacos & Tequila, Lange Leidsedwarsstraat 75-H, 1017NH Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Melkweg",
+      "cat": "drink",
+      "area": "Grachtengordel",
+      "address": "Lijnbaansgracht 234a, 1017PH Amsterdam, Netherlands",
+      "coords": "52.364792, 4.881124",
+      "what": "Music venue in a former dairy.",
+      "why": "On Leidseplein. One of the best clubs and live music venues.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.melkweg.nl",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-melkweg.jpg",
+          "alt": "Melkweg",
+          "credit": "DigiDaan",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Melkweg_en_Rabozaal.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "melkweg",
+      "google": {
+        "query": "Melkweg, Lijnbaansgracht 234a, 1017PH Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ted's",
+      "cat": "eat",
+      "area": "Jordaan",
+      "address": "Prinsengracht 178, Amsterdam, Netherlands",
+      "coords": "52.374227, 4.882720",
+      "what": "Café in Jordaan.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://teds-place.nl/locations/amsterdam-jordaan/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "teds",
+      "google": {
+        "query": "Ted's, Prinsengracht 178, Amsterdam, Netherlands"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Zaanse Schans",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Zaandam, North Holland, Netherlands",
+      "coords": "52.475053, 4.817976",
+      "what": "Historic neighborhood of Zaandam, Netherlands.",
+      "why": "Windmills.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.zaanseschans.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-zaanse-schans.jpg",
+          "alt": "Zaanse Schans",
+          "credit": "Frila",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Z.Schans.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "zaanse-schans",
+      "google": {
+        "query": "Zaanse Schans, Zaandam, North Holland, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q136661"
+    },
+    {
+      "name": "Zaandam",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Zaandam, North Holland, Netherlands",
+      "coords": "52.438249, 4.813742",
+      "what": "Town near Amsterdam.",
+      "why": "LEGO-style buildings.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "zaandam",
+      "google": {
+        "query": "Zaandam, Zaandam, North Holland, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q801653"
+    },
+    {
+      "name": "Utrecht",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Utrecht, Netherlands",
+      "coords": "52.084192, 5.098803",
+      "what": "A day trip from Amsterdam.",
+      "why": "Canals with cafés at water level.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-utrecht.jpg",
+          "alt": "Utrecht",
+          "credit": "Pepijntje",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Neude_met_Domtoren.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "utrecht",
+      "google": {
+        "query": "Utrecht, Utrecht, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q803"
+    },
+    {
+      "name": "Keukenhof",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Lisse, South Holland, Netherlands",
+      "coords": "52.269873, 4.547257",
+      "what": "Flower garden in Lisse, Netherlands.",
+      "why": "Tulip gardens. Spring only.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.keukenhof.nl",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-keukenhof.jpg",
+          "alt": "Keukenhof",
+          "credit": "Balou46",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:NL-keukenhof-12.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "keukenhof",
+      "google": {
+        "query": "Keukenhof, Lisse, South Holland, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q18769666"
+    },
+    {
+      "name": "Giethoorn",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Giethoorn, Overijssel, Netherlands",
+      "coords": "52.741105, 6.077431",
+      "what": "A day trip from Amsterdam.",
+      "why": "The village with no roads.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/amsterdam-giethoorn.jpg",
+          "alt": "Giethoorn",
+          "credit": "Bert Knot",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Giethoorn_Netherlands_flckr03.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "giethoorn",
+      "google": {
+        "query": "Giethoorn, Giethoorn, Overijssel, Netherlands"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1025664"
+    }
+  ]
+}

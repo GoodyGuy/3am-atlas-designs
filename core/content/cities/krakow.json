@@ -1,0 +1,1216 @@
+{
+  "name": "Krakow",
+  "country": "Poland",
+  "status": "live",
+  "note": "",
+  "blurb": "Pierogi, candlelit bars in Kazimierz and a grand main square.",
+  "centre": "50.0570, 19.9450",
+  "places": [
+    {
+      "name": "Let's Rock Party Hostel",
+      "cat": "stay",
+      "area": "Stare Miasto",
+      "address": "Grodzka 34, 31-044 Krakow, Poland",
+      "coords": "50.058509, 19.938200",
+      "what": "Hostel in Stare Miasto.",
+      "why": "Join the hostel bar crawl with Party Animalz.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://letsrockhostel.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lets-rock-party-hostel",
+      "google": {
+        "query": "Let's Rock Party Hostel, Grodzka 34, 31-044 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Main Square",
+      "cat": "do",
+      "area": "Stare Miasto",
+      "address": "Rynek Główny, Krakow, Poland",
+      "coords": "50.061496, 19.937351",
+      "what": "Market square of the Old Town in Kraków, Poland.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-main-square.jpg",
+          "alt": "Main Square",
+          "credit": "Ingo Mehling",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Cloth_Hall_from_Basilica_-_1.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "main-square",
+      "google": {
+        "query": "Main Square, Rynek Główny, Krakow, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q770631"
+    },
+    {
+      "name": "Milk bar (Bar Mleczny Pod Temidą)",
+      "cat": "eat",
+      "area": "Nowy Świat",
+      "address": "Grodzka 43, Krakow, Poland",
+      "coords": "50.057733, 19.937930",
+      "what": "Polish restaurant in Nowy Świat.",
+      "why": "A bar mleczny, for cheap communist-era canteen food.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "milk-bar-bar-mleczny-pod-temida",
+      "google": {
+        "query": "Milk bar (Bar Mleczny Pod Temidą), Grodzka 43, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Alchemia",
+      "cat": "drink",
+      "area": "Kazimierz",
+      "address": "Estery 5, 31-056 Krakow, Poland",
+      "coords": "50.052147, 19.944934",
+      "what": "Pub in Kazimierz.",
+      "why": "The candlelit bar that is the spirit of Kazimierz, with gigs downstairs. Good for brunch too.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://alchemia.com.pl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "alchemia",
+      "google": {
+        "query": "Alchemia, Estery 5, 31-056 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cloth Hall",
+      "cat": "do",
+      "area": "Stare Miasto",
+      "address": "Rynek Główny 3, 31-042 Krakow, Poland",
+      "coords": "50.061700, 19.937362",
+      "what": "Centre of international trade in Kraków, Poland.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-cloth-hall.jpg",
+          "alt": "Cloth Hall",
+          "credit": "Jorge Lascar",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cloth-hall",
+      "google": {
+        "query": "Cloth Hall, Rynek Główny 3, 31-042 Krakow, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1072350"
+    },
+    {
+      "name": "Glonojad",
+      "cat": "eat",
+      "area": "Kleparz",
+      "address": "plac Jana Matejki 2, 31-157 Krakow, Poland",
+      "coords": "50.066164, 19.942368",
+      "what": "Brunch spot in Kleparz.",
+      "why": "A vegetarian classic. Come for breakfast before noon.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "glonojad",
+      "google": {
+        "query": "Glonojad, plac Jana Matejki 2, 31-157 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lody na Starowiślnej",
+      "cat": "eat",
+      "area": "Kazimierz",
+      "address": "Starowiślna 83, Krakow, Poland",
+      "coords": "50.051909, 19.950072",
+      "what": "Ice cream shop in Kazimierz.",
+      "why": "The ice cream with the famous queue.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lody-na-starowislnej",
+      "google": {
+        "query": "Lody na Starowiślnej, Starowiślna 83, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pierogarnia Krakowiacy",
+      "cat": "eat",
+      "area": "Wesoła",
+      "address": "Mikołaja Kopernika, Krakow, Poland",
+      "coords": "50.060959, 19.944705",
+      "what": "Pierogi in Wesoła.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://pl-pl.facebook.com/PierogarniaKrakowiacy/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pierogarnia-krakowiacy",
+      "google": {
+        "query": "Pierogarnia Krakowiacy, Mikołaja Kopernika, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Wawel Castle",
+      "cat": "do",
+      "area": "Stradom",
+      "address": "Dziedziniec Arkadowy, Krakow, Poland",
+      "coords": "50.054413, 19.936564",
+      "what": "Castle in Krakow, the former royal seat.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://wawel.krakow.pl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-wawel-castle.jpg",
+          "alt": "Wawel Castle",
+          "credit": "Stanislau 93",
+          "license": "CC BY-SA 3.0 pl",
+          "source": "https://commons.wikimedia.org/wiki/File:Wawel_on_Wisla.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "wawel-castle",
+      "google": {
+        "query": "Wawel Castle, Dziedziniec Arkadowy, Krakow, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q18820"
+    },
+    {
+      "name": "Przystanek Pierogarnia",
+      "cat": "eat",
+      "area": "Wesoła",
+      "address": "Bonerowska 14, 30-962 Krakow, Poland",
+      "coords": "50.059204, 19.947340",
+      "what": "Pierogi in Wesoła.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "przystanek-pierogarnia",
+      "google": {
+        "query": "Przystanek Pierogarnia, Bonerowska 14, 30-962 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Singer (now Kraina Szeptów)",
+      "cat": "drink",
+      "area": "Kazimierz",
+      "address": "Izaaka, Krakow, Poland",
+      "coords": "50.051297, 19.945918",
+      "what": "Pub in Kazimierz.",
+      "why": "A coffee house by day that turns into a party at night. The tables are old sewing machines.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "singer",
+      "google": {
+        "query": "Kraina Szeptów, Izaaka, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dragon's Den",
+      "cat": "do",
+      "area": "Wawel",
+      "address": "Dragon's Den, Krakow, Poland",
+      "coords": "50.053143, 19.933643",
+      "what": "",
+      "why": "At Wawel Castle.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dragons-den",
+      "google": {
+        "query": "Dragon's Den, Dragon's Den, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Marble Cafe",
+      "cat": "eat",
+      "area": "Stradom",
+      "address": "Józefa Dietla, Krakow, Poland",
+      "coords": "50.050566, 19.940133",
+      "what": "Café in Stradom.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "marble-cafe",
+      "google": {
+        "query": "Marble Cafe, Józefa Dietla, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Camelot Cafe",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Świętego Tomasza 17, Krakow, Poland",
+      "coords": "50.062997, 19.939105",
+      "what": "Hot chocolate in Stare Miasto.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://camelotcafe.pl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "camelot-cafe",
+      "google": {
+        "query": "Camelot Cafe, Świętego Tomasza 17, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pierogi Mr Vincent",
+      "cat": "eat",
+      "area": "Kazimierz",
+      "address": "Bożego Ciała 12, Krakow, Poland",
+      "coords": "50.051561, 19.943562",
+      "what": "Restaurant in Kazimierz.",
+      "why": "In Kazimierz. Casual pierogi.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pierogi-mr-vincent",
+      "google": {
+        "query": "Pierogi Mr Vincent, Bożego Ciała 12, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Kazimierz synagogues",
+      "cat": "do",
+      "area": "Kazimierz",
+      "address": "Plac Bawół, Krakow, Poland",
+      "coords": "50.051372, 19.948613",
+      "what": "Former synagogue in Kazimierz, now Judaic Museum in Kraków.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://muzeumkrakowa.pl/oddzialy/stara-synagoga",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-kazimierz-synagogues.jpg",
+          "alt": "Kazimierz synagogues",
+          "credit": "Marco Almbauer",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Alte_Synagoge_(Krakau).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "kazimierz-synagogues",
+      "google": {
+        "query": "Kazimierz synagogues, Plac Bawół, Krakow, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3502453"
+    },
+    {
+      "name": "Black Duck",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Poselska 22, 31-002 Krakow, Poland",
+      "coords": "50.058270, 19.939135",
+      "what": "Pierogi in Stare Miasto.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://czarnakaczka.pl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "black-duck",
+      "google": {
+        "query": "Black Duck, Poselska 22, 31-002 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sababa",
+      "cat": "drink",
+      "area": "Kazimierz",
+      "address": "Szeroka, Krakow, Poland",
+      "coords": "50.053210, 19.947548",
+      "what": "Bar in Kazimierz.",
+      "why": "On Szeroka. A hidden cocktail bar inspired by the Jewish history of the area.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sababa",
+      "google": {
+        "query": "Sababa, Szeroka, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Schindler's Factory",
+      "cat": "do",
+      "area": "Podgórze",
+      "address": "Lipowa 4, 30-702 Krakow, Poland",
+      "coords": "50.047446, 19.961702",
+      "what": "Museum in Schindler's former factory.",
+      "why": "The museum. Book ahead.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://muzeumkrakowa.pl/oddzialy/fabryka-emalia-oskara-schindlera",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-schindlers-factory.jpg",
+          "alt": "Schindler's Factory",
+          "credit": "Pymouss",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_-_Fabryka_Emalia_Oskara_Schindlera_20240813-02.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "schindlers-factory",
+      "google": {
+        "query": "Schindler's Factory, Lipowa 4, 30-702 Krakow, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q286522"
+    },
+    {
+      "name": "Gossip Cafe",
+      "cat": "eat",
+      "area": "Nowy Świat",
+      "address": "Zwierzyniecka, Krakow, Poland",
+      "coords": "50.058400, 19.932582",
+      "what": "Café in Nowy Świat.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gossip-cafe",
+      "google": {
+        "query": "Gossip Cafe, Zwierzyniecka, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dobre Precle",
+      "cat": "eat",
+      "area": "Stradom",
+      "address": "Stradomska, Krakow, Poland",
+      "coords": "50.052254, 19.941198",
+      "what": "Pastry shop in Stradom.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dobre-precle",
+      "google": {
+        "query": "Dobre Precle, Stradomska, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Smak",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Karmelicka 10, 31-128 Krakow, Poland",
+      "coords": "50.064069, 19.932135",
+      "what": "Restaurant in Stare Miasto.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "smak-old-town",
+      "google": {
+        "query": "Smak, Karmelicka 10, 31-128 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Stary Kleparz",
+      "cat": "do",
+      "area": "Kleparz",
+      "address": "Rynek Kleparski 20, 31-150 Krakow, Poland",
+      "coords": "50.067359, 19.941027",
+      "what": "Town square in Kraków, Poland.",
+      "why": "The city's oldest market, running since the Middle Ages.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.starykleparz.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-stary-kleparz.jpg",
+          "alt": "Stary Kleparz",
+          "credit": "Zygmunt Put Zetpe0202",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kleparski_Market_Square_(view_from_S),_Krak%C3%B3w,_Poland.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "stary-kleparz",
+      "google": {
+        "query": "Stary Kleparz, Rynek Kleparski 20, 31-150 Krakow, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q9324454"
+    },
+    {
+      "name": "Plac Nowy zapiekanki",
+      "cat": "eat",
+      "area": "Kazimierz",
+      "address": "Estery 46, 31-056 Krakow, Poland",
+      "coords": "50.051734, 19.944952",
+      "what": "Market in Kazimierz.",
+      "why": "Zapiekanki from the round hall, the viral Kraków street food. There is a flea market at weekends.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-plac-nowy-zapiekanki.jpg",
+          "alt": "Plac Nowy zapiekanki",
+          "credit": "Zygmunt Put Zetpe0202",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nowy_(New)_square,_Kazimierz,_Krakow,_Poland.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "plac-nowy-zapiekanki",
+      "google": {
+        "query": "Plac Nowy zapiekanki, Estery 46, 31-056 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mercy Brown",
+      "cat": "drink",
+      "area": "Stare Miasto",
+      "address": "Floriana Straszewskiego 28, 31-101 Krakow, Poland",
+      "coords": "50.061527, 19.931716",
+      "what": "A hidden speakeasy in Stare Miasto.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mercy-brown",
+      "google": {
+        "query": "Mercy Brown, Floriana Straszewskiego 28, 31-101 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Vistula boulevards",
+      "cat": "do",
+      "area": "Ludwinów",
+      "address": "Bulwar Inflancki, Krakow, Poland",
+      "coords": "50.045912, 19.939095",
+      "what": "",
+      "why": "Sunset along the river.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "vistula-boulevards",
+      "google": {
+        "query": "Vistula boulevards, Bulwar Inflancki, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bread & Butter Cafe",
+      "cat": "eat",
+      "area": "Kleparz",
+      "address": "Pędzichów 23, Krakow, Poland",
+      "coords": "50.071092, 19.939173",
+      "what": "Brunch spot in Kleparz.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bread-and-butter-cafe",
+      "google": {
+        "query": "Bread & Butter Cafe, Pędzichów 23, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dobra Pączkarnia",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Grodzka 5, Krakow, Poland",
+      "coords": "50.059973, 19.937599",
+      "what": "Pastry shop in Stare Miasto.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://dobrapaczkarnia.pl/nasze-punkty/krakow-grodzka/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dobra-paczkarnia",
+      "google": {
+        "query": "Dobra Pączkarnia, Grodzka 5, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sąsiedzi",
+      "cat": "eat",
+      "area": "Kazimierz",
+      "address": "Miodowa, Krakow, Poland",
+      "coords": "50.052813, 19.945301",
+      "what": "Restaurant in Kazimierz.",
+      "why": "Polish food in Kazimierz.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sasiedzi",
+      "google": {
+        "query": "Sąsiedzi, Miodowa, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "MOCAK",
+      "cat": "do",
+      "area": "Podgórze",
+      "address": "Lipowa 4, 30-702 Krakow, Poland",
+      "coords": "50.047779, 19.961212",
+      "what": "Museum of Contemporary Art in Kraków, Poland.",
+      "why": "The contemporary art museum.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.mocak.pl",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-mocak.jpg",
+          "alt": "MOCAK",
+          "credit": "Mocak",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2727_MOCAK_2011.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "mocak",
+      "google": {
+        "query": "MOCAK, Lipowa 4, 30-702 Krakow, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q11787222"
+    },
+    {
+      "name": "BAR Kraków",
+      "cat": "eat",
+      "area": "Stradom",
+      "address": "Augustiańska, Krakow, Poland",
+      "coords": "50.050631, 19.940848",
+      "what": "Restaurant in Stradom.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bar-krakow",
+      "google": {
+        "query": "BAR Kraków, Augustiańska, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "U Muniaka",
+      "cat": "drink",
+      "area": "Stare Miasto",
+      "address": "Floriańska 3, 31-019 Krakow, Poland",
+      "coords": "50.062188, 19.939585",
+      "what": "Club in Stare Miasto.",
+      "why": "A jazz cellar off the Main Square.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://jazzumuniaka.club/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "u-muniaka",
+      "google": {
+        "query": "U Muniaka, Floriańska 3, 31-019 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Charlotte",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Plac Szczepański 2, Krakow, Poland",
+      "coords": "50.063448, 19.935044",
+      "what": "Brunch spot in Stare Miasto.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "charlotte",
+      "google": {
+        "query": "Charlotte, Plac Szczepański 2, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Wedel",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Rynek Główny 46, Krakow, Poland",
+      "coords": "50.062259, 19.938828",
+      "what": "Café in Stare Miasto.",
+      "why": "On the Main Square, for thick hot chocolate.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "wedel",
+      "google": {
+        "query": "Wedel, Rynek Główny 46, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Filthy Burger",
+      "cat": "eat",
+      "area": "Kazimierz",
+      "address": "Węgłowa, Krakow, Poland",
+      "coords": "50.048655, 19.942662",
+      "what": "Burgers in Kazimierz.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.instagram.com/filthy_fried_food/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "filthy-burger",
+      "google": {
+        "query": "Filthy Burger, Węgłowa, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Hevre",
+      "cat": "eat",
+      "area": "Kazimierz",
+      "address": "Beera Meiselsa, Krakow, Poland",
+      "coords": "50.051181, 19.943377",
+      "what": "Restaurant in Kazimierz.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "hevre",
+      "google": {
+        "query": "Hevre, Beera Meiselsa, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Equipo",
+      "cat": "eat",
+      "area": "Dębniki",
+      "address": "Kazimierza Pułaskiego 22, 30-305 Krakow, Poland",
+      "coords": "50.048916, 19.926866",
+      "what": "Brunch spot in Dębniki.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "equipo",
+      "google": {
+        "query": "Equipo, Kazimierza Pułaskiego 22, 30-305 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lajkonik",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Starowiślna, Krakow, Poland",
+      "coords": "50.059242, 19.942250",
+      "what": "Bakery in Stare Miasto.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lajkonik",
+      "google": {
+        "query": "Lajkonik, Starowiślna, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Yoko",
+      "cat": "eat",
+      "area": "Zabłocie",
+      "address": "Lipowa 6A, 30-702 Krakow, Poland",
+      "coords": "50.047511, 19.962393",
+      "what": "Japanese restaurant in Zabłocie.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "yoko",
+      "google": {
+        "query": "Yoko, Lipowa 6A, 30-702 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Placek Wolnica",
+      "cat": "eat",
+      "area": "Kazimierz",
+      "address": "Plac Wolnica 2, Krakow, Poland",
+      "coords": "50.049068, 19.943357",
+      "what": "Restaurant in Kazimierz.",
+      "why": "The best Neapolitan pizza in town.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "placek-wolnica",
+      "google": {
+        "query": "Placek Wolnica, Plac Wolnica 2, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Crush",
+      "cat": "eat",
+      "area": "Stare Podgórze",
+      "address": "Kazimierza Brodzińskiego 7, 30-506 Krakow, Poland",
+      "coords": "50.045654, 19.948007",
+      "what": "Brunch spot in Stare Podgórze.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "crush",
+      "google": {
+        "query": "Crush, Kazimierza Brodzińskiego 7, 30-506 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Morning Hugs",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Świętego Tomasza, Krakow, Poland",
+      "coords": "50.062476, 19.941251",
+      "what": "Pastry shop in Stare Miasto.",
+      "why": "I recommend the kremówka.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "morning-hugs",
+      "google": {
+        "query": "Morning Hugs, Świętego Tomasza, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pizzatopia",
+      "cat": "eat",
+      "area": "Nowy Świat",
+      "address": "Senacka, Krakow, Poland",
+      "coords": "50.057517, 19.938321",
+      "what": "Pizza in Nowy Świat.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pizzatopia",
+      "google": {
+        "query": "Pizzatopia, Senacka, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Starka",
+      "cat": "eat",
+      "area": "Kazimierz",
+      "address": "Józefa 14, 31-056 Krakow, Poland",
+      "coords": "50.050660, 19.944398",
+      "what": "Restaurant in Kazimierz.",
+      "why": "Polish food and house-made vodkas.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://starka-restauracja.pl/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "starka",
+      "google": {
+        "query": "Starka, Józefa 14, 31-056 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "ONA Coffee Bar",
+      "cat": "eat",
+      "area": "Stradom",
+      "address": "Augustiańska 1, 31-064 Krakow, Poland",
+      "coords": "50.050740, 19.940780",
+      "what": "Café in Stradom.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ona-coffee-bar",
+      "google": {
+        "query": "ONA Coffee Bar, Augustiańska 1, 31-064 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Filo",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Świętego Tomasza 30, 30-001 Krakow, Poland",
+      "coords": "50.062106, 19.942645",
+      "what": "Modern Greek in Stare Miasto.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "filo",
+      "google": {
+        "query": "Filo, Świętego Tomasza 30, 30-001 Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Butter",
+      "cat": "eat",
+      "area": "Stare Miasto",
+      "address": "Świętego Marka 23, Krakow, Poland",
+      "coords": "50.063290, 19.941203",
+      "what": "Café in Stare Miasto.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "butter",
+      "google": {
+        "query": "Butter, Świętego Marka 23, Krakow, Poland"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Nowa Huta",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Krakow, Lesser Poland Voivodeship, Poland",
+      "coords": "50.080619, 20.129332",
+      "what": "A day trip from Krakow.",
+      "why": "The communist-era district. Go by tram.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-nowa-huta.jpg",
+          "alt": "Nowa Huta",
+          "credit": "Pawelsuder",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:DJI_0242_Plac_Centralny,_Nowa_Huta.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "nowa-huta",
+      "google": {
+        "query": "Nowa Huta, Krakow, Lesser Poland Voivodeship, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q9248441"
+    },
+    {
+      "name": "Wieliczka Salt Mine",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Wieliczka, Wieliczka County, Poland",
+      "coords": "49.980892, 20.061240",
+      "what": "Salt mine (Wieliczka, Poland).",
+      "why": "Chapels carved from salt.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-wieliczka-salt-mine.jpg",
+          "alt": "Wieliczka Salt Mine",
+          "credit": "C messier",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1_%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1_5021.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "wieliczka-salt-mine",
+      "google": {
+        "query": "Wieliczka Salt Mine, Wieliczka, Wieliczka County, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q454019"
+    },
+    {
+      "name": "Auschwitz-Birkenau",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "gmina Oświęcim, Oświęcim County, Poland",
+      "coords": "50.038906, 19.171298",
+      "what": "German network of concentration and extermination camps in occupied Poland during World War II.",
+      "why": "The memorial. Book well ahead.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.auschwitz.org/historia/auschwitz-ii/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-auschwitz-birkenau.jpg",
+          "alt": "Auschwitz-Birkenau",
+          "credit": "pzk net",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Birkenau_m%C3%BAzeum_-_panoramio_(cropped).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "auschwitz-birkenau",
+      "google": {
+        "query": "Auschwitz-Birkenau, gmina Oświęcim, Oświęcim County, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q7341"
+    },
+    {
+      "name": "Zakopane",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Zakopane, Tatra County, Poland",
+      "coords": "49.296911, 19.950475",
+      "what": "A day trip from Krakow.",
+      "why": "The Tatra mountains.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-zakopane.jpg",
+          "alt": "Zakopane",
+          "credit": "Maksym Kozlenko",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2018-07-03_Zakopane_from_air_05.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "zakopane",
+      "google": {
+        "query": "Zakopane, Zakopane, Tatra County, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q144786"
+    },
+    {
+      "name": "Ojców National Park",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Ojców, Kraków County, Poland",
+      "coords": "50.209625, 19.829480",
+      "what": "A day trip from Krakow.",
+      "why": "Castles and rock formations.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/krakow-ojcow-national-park.jpg",
+          "alt": "Ojców National Park",
+          "credit": "Jerzy Opioła",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Krzy%C5%BCowa_OPN_1_(1).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "ojcow-national-park",
+      "google": {
+        "query": "Ojców National Park, Ojców, Kraków County, Poland"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q842133"
+    }
+  ]
+}

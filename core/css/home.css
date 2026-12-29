@@ -1,0 +1,414 @@
+/* The map itself: globe view, flight, city view. Desktop first. */
+/* The first screen is the map. Below it the page scrolls on to "Meet Mady". Inside a city the page is locked to the map. */
+html.home.locked, html.home.locked body { overflow: hidden; }
+.app { --gut: clamp(26px, 3.4vw, 56px); --u: max(0.0625vw, 0.11111vh); position: relative; height: 100vh; height: 100svh; overflow: hidden; overflow: clip; background: var(--sky); user-select: none; }
+.app.state-world { min-height: 540px; }
+html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city the map fills exactly what the browser shows */
+.sky { position: absolute; inset: 0; pointer-events: none; }
+.hills { position: absolute; left: 0; right: 0; bottom: -1px; height: calc(200 * var(--u)); }
+#globe { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; touch-action: none; }
+.grip, .orbit { display: none; }
+
+/* Nothing in the sky moves while the map is on screen, or for people who ask for less motion. */
+.state-city .sky { visibility: hidden; }
+.state-city .sk, .state-city .sk *, .state-flying .sk.birds path, .state-city .prop *, .state-flying .prop *, .state-city .stars *, .state-flying .stars *, .state-city .falling { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .pole { animation: none !important; } }
+#citymap { position: absolute; inset: 0; z-index: 1; opacity: 0; pointer-events: none; background: var(--mapbg, #8FEBC2); }
+.state-city #citymap { pointer-events: auto; }
+.hills { z-index: 2; transition: transform .9s cubic-bezier(.4, 0, .2, 1); }
+.state-flying .hills { will-change: transform; }
+.state-flying .hills, .state-city .hills { transform: translateY(42vh); }
+
+/* top bar */
+.top { position: absolute; z-index: 8; left: var(--gut); right: var(--gut); top: 24px; }
+.top .brand, .top nav { transition: background .3s, box-shadow .3s, padding .3s; border-radius: 99px; }
+.state-flying .top .brand, .state-city .top .brand { background: var(--panel); padding: 7px 20px 7px 7px; box-shadow: var(--edge); }
+.state-flying .top nav, .state-city .top nav { background: var(--panel); padding: 5px 6px 5px 22px; box-shadow: var(--edge); }
+
+/* hero: headline and the city picker */
+.hero { position: absolute; z-index: 5; left: clamp(34px, 4.5vw, 80px); top: clamp(112px, 19vh, 186px); width: min(590px, 41vw); transition: opacity .4s, transform .5s; }
+.hero h1 { font: 900 clamp(44px, 4.9vw, 82px)/.98 var(--display); letter-spacing: -.025em; text-wrap: balance; }
+.hero p { font: 500 clamp(16px, 1.2vw, 19px)/1.5 var(--body); color: var(--ink-soft); max-width: 29em; margin-top: clamp(12px, 2vh, 20px); }
+/* who this is: Mady's face and name, before anything else */
+.who { display: inline-flex; align-items: center; gap: 12px; padding: 6px 20px 6px 6px; margin-bottom: clamp(12px, 2.2vh, 22px); border-radius: 99px; background: var(--panel); box-shadow: var(--edge); }
+.who img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 3px solid var(--sun); }
+.who b { display: block; font: 800 18px/1.15 var(--display); }
+.who small { display: block; font: 700 13px/1.2 var(--body); color: var(--panel-soft); }
+.who:hover { background: var(--panel-2); }
+.more { position: absolute; z-index: 5; right: var(--gut); bottom: 34px; display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px 9px 18px; border-radius: 99px; background: var(--panel); box-shadow: var(--edge); font: 700 14.5px var(--body); transition: opacity .4s; }
+.more:hover { background: var(--panel-2); }
+.more .ic { animation: nudge 1.6s ease-in-out infinite alternate; }
+@keyframes nudge { from { transform: translateY(-2px); } to { transform: translateY(3px); } }
+.state-flying .more, .state-city .more { opacity: 0; pointer-events: none; }
+.state-flying .hero, .state-city .hero { opacity: 0; transform: translateX(-40px); pointer-events: none; }
+.state-flying .legend, .state-city .legend, .state-flying .hint, .state-city .hint { opacity: 0; pointer-events: none; }
+
+.hero:has(.picker.open) { z-index: 9; }          /* an open list covers whatever is under it */
+.hero .picker.open { z-index: 8; }
+.hero .picker { margin-top: clamp(18px, 3.4vh, 34px); width: min(470px, 100%); }
+
+.citybar { flex: 0 1 300px; min-width: 190px; margin: 0 auto 0 0; transform: translateY(-90px); opacity: 0; pointer-events: none; transition: transform .6s cubic-bezier(.2, .8, .2, 1), opacity .3s; }
+.state-flying .citybar, .state-city .citybar { transform: none; opacity: 1; pointer-events: auto; }
+.top { gap: 14px; }
+@media (max-width: 1240px) { .state-flying .top .brand span:last-child, .state-city .top .brand span:last-child { display: none; } .state-flying .top .brand, .state-city .top .brand { padding: 7px; } }
+.citybar .picker-btn { padding: 7px 8px 7px 20px; border-radius: 99px; }
+.citybar .pv { font-size: 19px; }
+.citybar .pl { font-size: 12px; }
+.citybar .chev { width: 34px; height: 34px; }
+
+.legend { position: absolute; z-index: 5; left: clamp(34px, 4.5vw, 80px); bottom: 40px; display: flex; gap: 10px; transition: opacity .4s; }
+.lg { display: inline-flex; gap: 8px; align-items: center; padding: 6px 14px 6px 6px; border-radius: 99px; background: var(--panel); box-shadow: var(--edge); font: 700 14px var(--body); }
+.lg i { width: 28px; height: 28px; border-radius: 99px; background: var(--c); display: grid; place-items: center; color: var(--onc, #1B0F52); }
+.hint { position: absolute; z-index: 5; bottom: 22px; transform: translateX(-50%); font: 700 14px var(--body); color: #DCD3FF; white-space: nowrap; transition: opacity .4s; }
+
+/* pick of the month: one slim card above the globe (picks.js) */
+.pick { position: absolute; z-index: 6; left: var(--globe-x, 66.5%); top: 92px; transform: translateX(-50%); width: max-content; max-width: min(670px, 52vw); padding: 8px 38px 8px 18px; border-radius: 16px; background: var(--panel); box-shadow: var(--edge), var(--lift); transition: opacity .3s; }
+.pick-in { display: flex; align-items: center; gap: 16px; }
+.pick-txt { min-width: 0; line-height: 1.25; }
+.pick small { display: block; font: 700 12px/1.3 var(--body); color: var(--sun); }
+.pick b { display: block; font: 800 16.5px/1.2 var(--display); }
+.pick-txt span { display: block; font: 500 13px/1.3 var(--body); color: var(--ink-soft); }
+.pick-act { display: flex; align-items: center; gap: 7px; flex: none; }
+.pick-act button, .pick-go { display: inline-flex; align-items: center; gap: 5px; min-height: 32px; padding: 0 12px; border-radius: 99px; font: 700 13px var(--body); white-space: nowrap; }
+.pick-code { box-shadow: inset 0 0 0 1.5px var(--sun); color: var(--sun); }
+.pick-city { background: var(--chip); color: var(--chip-ink); }
+.pick-go { background: var(--sun); color: var(--sun-ink); text-decoration: none; }
+.pick-code:hover, .pick-city:hover { background: var(--chip-h, #40299F); }
+.pick-x { position: absolute; right: 8px; top: 8px; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 99px; color: var(--panel-soft); }
+.pick-x:hover { background: var(--chip); color: var(--ink); }
+.pick-dots { position: absolute; left: 50%; bottom: -17px; transform: translateX(-50%); display: flex; }
+.pick-dots button { width: 18px; height: 16px; display: grid; place-items: center; }
+.pick-dots button::before { content: ""; width: 7px; height: 7px; border-radius: 99px; background: #fff; opacity: .4; }
+.pick-dots button[aria-current]::before { opacity: 1; background: var(--sun); }
+.state-flying .pick, .state-city .pick { opacity: 0; visibility: hidden; pointer-events: none; }
+
+/* city dots on the globe */
+.markers { position: absolute; inset: 0; z-index: 3; pointer-events: none; transition: opacity .3s; }
+.state-flying .markers, .state-city .markers { opacity: 0; }
+.state-flying .markers .marker *, .state-city .markers .marker * { pointer-events: none; }
+.marker { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: none; transform-origin: 0 0; }
+.marker .hit, .marker .lbl, .pin .hit { pointer-events: auto; }
+.marker .pi { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); }
+.marker .pi svg { transition: transform .25s cubic-bezier(.3, 1.6, .5, 1); overflow: visible; }
+.marker:hover .pi svg, .marker:focus-visible .pi svg { transform: scale(1.18); }
+.marker:focus-visible { outline: none; }
+.marker:focus-visible .lbl { outline: 3px solid #fff; outline-offset: 2px; }
+/* the name hangs off its disc on a short line and sways a little; it holds still under the pointer */
+.pole { position: absolute; left: 0; top: 0; width: 0; height: 0; animation: sway var(--d) ease-in-out var(--e) infinite alternate; }
+@keyframes sway { from { transform: rotate(-2.1deg); } to { transform: rotate(2.1deg); } }
+.marker:hover .pole, .marker:focus-visible .pole { animation-play-state: paused; }
+.pole .ln { position: absolute; left: 0; top: 0; overflow: visible; }
+.pole .ln path { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; }
+.marker .lbl { position: absolute; left: 0; top: 0; white-space: nowrap; font: 800 13px/1.35 var(--body); padding: 4px 11px; border-radius: 99px; background: var(--sun); color: var(--sun-ink); transition: background .15s; }
+.marker:hover .lbl { background: #FFDD80; }
+/* the same pins on the close-up map */
+.spot .pi, .spot .pole { animation-fill-mode: backwards; }
+.spot .pi svg { animation: spot-in .45s cubic-bezier(.3, 1.5, .5, 1) backwards; animation-delay: calc(var(--i) * 45ms); }
+.spot .lbl, .spot .ln { animation: spot-fade .35s ease-out backwards; animation-delay: calc(var(--i) * 45ms + 140ms); }
+.spot .lbl { box-shadow: 0 3px 10px -3px rgba(8, 3, 40, .55); }
+@keyframes spot-in { from { opacity: 0; transform: scale(.2); } }
+@keyframes spot-fade { from { opacity: 0; } }
+.areabar { position: absolute; z-index: 6; left: 50%; bottom: 26px; display: flex; align-items: center; gap: 18px; padding: 8px 8px 8px 22px; border-radius: 99px; background: var(--panel); box-shadow: var(--edge), var(--lift); white-space: nowrap; opacity: 0; visibility: hidden; transform: translate(-50%, 24px); transition: opacity .3s, transform .4s cubic-bezier(.2, .8, .2, 1), visibility 0s .4s; }
+.areabar b { display: block; font: 800 16.5px/1.2 var(--display); }
+.areabar small { display: block; font: 600 12.5px/1.3 var(--body); color: var(--panel-soft); }
+.areabar .btn { padding: 11px 18px; border-radius: 99px; }
+.state-area .areabar { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition-delay: 0s; }
+.state-area .side, .state-area .card, .state-area .mapctl [data-act="fit"], .state-area .mapctl [data-act="globe"] { display: none; }
+.state-area .attrib { left: var(--gut); }
+.marker:hover, .marker:focus-visible { z-index: 5; }
+
+.places li.off { display: none; }
+
+/* pins on the street map */
+.pin { display: block; pointer-events: none; }
+.pin.sel, .pin:hover, .pin:focus-visible { z-index: 100000 !important; }
+.pin .pi { display: block; transform-origin: 50% 100%; transition: transform .25s cubic-bezier(.3, 1.6, .5, 1), filter .3s; }
+.pin svg { overflow: visible; }
+.pin.drop .pi { animation: pin-in .65s cubic-bezier(.3, 1.5, .5, 1) backwards; animation-delay: calc(var(--i) * 70ms + 120ms); }
+/* zoomed far out, the pins shrink so the region stays readable */
+.far .pin .pi { transform: scale(.58); }
+.far .pin .lbl { display: none; }
+.trips .pin.dim { visibility: hidden; }
+.trips .pin:not(.dim) .pi { transform: scale(.9); }
+.trips .pin:not(.dim) .lbl { display: block; opacity: 1; }
+@keyframes pin-in { 0% { opacity: 0; transform: translateY(-150px) scale(.6); } 55% { opacity: 1; } 100% { opacity: 1; transform: none; } }
+.pin:hover .pi, .pin:focus-visible .pi { transform: scale(1.14) rotate(-5deg); }
+.pin.sel .pi { transform: scale(1.3); }
+.pin.dim .pi { filter: saturate(.25) opacity(.5); transform: scale(.82); }
+.pin .lbl { position: absolute; left: 50%; top: 100%; margin-top: 4px; transform: translateX(-50%); white-space: nowrap; font: 700 13px var(--body); padding: 4px 11px; border-radius: 99px; background: var(--panel); color: var(--ink); opacity: 0; transition: opacity .2s; pointer-events: none; }
+.pin:hover .lbl, .pin:focus-visible .lbl, .pin.sel .lbl { opacity: 1; }
+.pin .pulse, .marker .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.8s ease-out infinite; }
+@keyframes pulse { from { transform: scale(.5); opacity: 1; } to { transform: scale(2); opacity: 0; } }
+
+/* side list */
+.side { position: absolute; z-index: 6; left: var(--gut); top: 94px; bottom: 26px; width: 380px; padding: 22px 20px; display: flex; flex-direction: column;
+  transform: translateX(-480px); opacity: 0; transition: transform .7s cubic-bezier(.2, .8, .2, 1), opacity .4s, visibility 0s .7s; }
+.state-city .side { transform: none; opacity: 1; transition-delay: 0s; }
+.back { display: inline-flex; gap: 8px; align-items: center; font: 700 14px var(--body); color: var(--panel-soft); padding: 2px 4px; align-self: flex-start; }
+.back svg { transform: rotate(180deg); }
+.back:hover { color: var(--ink); }
+.city-name { font: 800 40px/1 var(--display); letter-spacing: -.02em; margin: 12px 4px 0; }
+.city-meta { display: flex; gap: 8px; margin: 9px 4px 0; }
+.city-blurb { font: 500 16px/1.5 var(--body); margin: 12px 4px 0; color: var(--panel-soft); }
+.filters { display: flex; gap: 5px; margin: 16px 0 8px; }
+.f { display: inline-flex; gap: 6px; align-items: center; padding: 7px 10.5px; white-space: nowrap; border-radius: 99px; font: 700 13px var(--body); background: var(--chip); color: var(--chip-ink); }
+.f[aria-pressed="true"] { background: var(--accent-btn); color: var(--on, #fff); }
+@media (min-width: 1000px) { .f svg { display: none; } }
+.places { list-style: none; padding: 0 4px 0 0; margin: 0 -4px 0 0; display: flex; flex-direction: column; gap: 3px; overflow-y: auto; flex: 1; min-height: 0; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.place { display: flex; gap: 12px; align-items: center; padding: 7px 10px; border-radius: 12px; width: 100%; transition: background .15s; }
+.place .dot { flex: none; width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: var(--c); color: var(--onc, #1B0F52); }
+.place b { display: block; font: 600 15.5px/1.25 var(--body); }
+.place small { display: block; font: 500 13px var(--body); color: var(--panel-soft); margin-top: 1px; }
+.place:hover, .place:focus-visible, .place.sel { background: var(--chip); }
+.place.dim { opacity: .35; }
+.side .plan-cta { margin-top: 12px; flex: none; }
+.plan-li { display: none; }
+
+/* place card */
+.card { position: absolute; z-index: 7; right: var(--gut); top: 94px; width: 400px; max-height: calc(100% - 120px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+  transform: translateX(500px); opacity: 0; transition: transform .55s cubic-bezier(.3, 1.25, .4, 1), opacity .3s, visibility 0s .55s; }
+.card-open .card { transform: none; opacity: 1; transition-delay: 0s; }
+.card.swap { animation: swap .4s cubic-bezier(.3, 1.3, .5, 1); }
+@keyframes swap { from { transform: translateY(18px) scale(.97); opacity: .3; } }
+.card .close { position: absolute; z-index: 2; right: 18px; top: 18px; width: 34px; height: 34px; border-radius: 99px; display: grid; place-items: center; background: rgba(12, 12, 24, .72); color: #fff; }
+.photos { position: relative; display: grid; grid-template-columns: 1fr; gap: 6px; height: 200px; padding: 10px 10px 0; }
+.photos.multi { grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; }
+.photos.none { height: 112px; }
+.ph { border-radius: 13px; overflow: hidden; position: relative; background: var(--chip); }
+.ph img, .ph svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photos.multi .ph.main { grid-row: 1 / 3; }
+.photos.two { grid-template-columns: 3fr 2fr; grid-template-rows: 1fr; }
+.photos.two .ph.main { grid-row: auto; }
+.credit { font: 500 11.5px/1.35 var(--body); color: var(--panel-soft); padding: 6px 22px 0; }
+.credit a { color: inherit; }
+.card-body { padding: 14px 22px 18px; }
+.card-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font: 700 13px var(--body); }
+.tag { display: inline-flex; gap: 6px; align-items: center; padding: 5px 12px 5px 9px; border-radius: 99px; background: var(--c); color: var(--onc, #1B0F52); }
+.card-meta .where { color: var(--panel-soft); }
+.card-meta .trip { padding: 4px 10px; border-radius: 99px; background: var(--chip); color: var(--chip-ink); }
+.mine { display: inline-flex; align-items: center; margin-left: auto; padding: 4px 10px; border-radius: 99px; background: var(--sun); color: var(--sun-ink); }
+.card h2 { font: 800 25px/1.15 var(--display); letter-spacing: -.02em; margin-top: 10px; }
+.card .price { font: 700 14px var(--body); margin-top: 4px; color: var(--sun); }
+.desc { font: 500 15px/1.45 var(--body); margin-top: 6px; color: var(--panel-soft); }
+.why { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--panel-2); }
+.why b { font: 700 13px var(--body); display: flex; align-items: center; gap: 8px; }
+.why p { font: 500 14.5px/1.45 var(--body); margin-top: 3px; }
+.facts { margin-top: 12px; display: grid; gap: 2px; }
+.fact { display: grid; grid-template-columns: 92px 1fr auto; gap: 8px; align-items: center; padding: 6px 0; border-top: 1px solid var(--chip); font: 500 13.5px/1.35 var(--body); }
+.fact dt { font-weight: 600; color: var(--panel-soft); }
+.fact dd { margin: 0; user-select: text; }
+.fact .cp { width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; background: var(--chip); color: var(--chip-ink); }
+.fact .cp.done { background: var(--mint); color: #063; }
+.book { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; align-items: stretch; }
+.book .btn { flex: 1 1 auto; }
+.book .code { flex: 1 1 auto; min-width: 0; }
+.code { display: flex; flex-direction: column; justify-content: center; padding: 5px 14px; border-radius: 12px; box-shadow: inset 0 0 0 1.5px var(--sun); font: 700 16px var(--body); letter-spacing: .03em; white-space: nowrap; }
+.code small { font: 700 11px var(--body); letter-spacing: 0; color: var(--panel-soft); }
+.links { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.links .btn { padding: 9px 14px; font-size: 14px; border-radius: 12px; }
+.links .btn.on { background: var(--sun); color: var(--sun-ink); }
+.disclose { font: 500 12px/1.4 var(--body); margin-top: 10px; color: var(--panel-soft); }
+.card-nav { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; padding: 9px 14px; border-top: 1px solid var(--chip); background: var(--panel); font: 600 13px var(--body); color: var(--panel-soft); border-radius: 0 0 var(--r) var(--r); }
+.card-nav button { width: 38px; height: 38px; border-radius: 99px; display: grid; place-items: center; background: var(--chip); color: var(--chip-ink); }
+.card-nav .prev svg { transform: rotate(180deg); }
+
+/* map buttons */
+.mapctl { position: absolute; z-index: 6; right: var(--gut); bottom: 26px; display: flex; gap: 8px; opacity: 0; pointer-events: none; transition: opacity .3s, right .5s cubic-bezier(.3, 1.25, .4, 1); }
+.state-city .mapctl { opacity: 1; pointer-events: auto; }
+.card-open .mapctl { right: calc(var(--gut) + 416px); }
+.mapctl button { height: 44px; min-width: 44px; padding: 0 12px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--panel); box-shadow: var(--edge), var(--lift); font: 600 14px var(--body); }
+.mapctl button:hover { background: var(--panel-2); }
+.attrib { position: absolute; z-index: 5; left: calc(var(--gut) + 396px); bottom: 26px; padding: 4px 10px; border-radius: 99px; background: rgba(228, 255, 243, .85); color: var(--panel-soft); font: 600 11.5px var(--body); opacity: 0; transition: opacity .3s; }
+.attrib a { color: inherit; }
+.state-city .attrib { opacity: 1; }
+@media (min-width: 1000px) { .card-open .attrib { bottom: 82px; } }
+
+/* click burst */
+.fx { position: absolute; inset: 0; z-index: 6; pointer-events: none; }
+.burst { position: absolute; width: 0; height: 0; }
+.burst i { position: absolute; left: 0; top: 0; display: block; }
+.b-ring { width: 130px; height: 130px; margin: -65px; border-radius: 50%; border: 6px solid var(--c); animation: b-ring .65s ease-out both; }
+@keyframes b-ring { from { transform: scale(.2); opacity: 1; } to { transform: scale(1.2); opacity: 0; } }
+.b-flash { width: 76px; height: 76px; margin: -38px; border-radius: 50%; background: var(--c); animation: b-flash .4s ease-out both; }
+@keyframes b-flash { from { transform: scale(.3); opacity: .75; } to { transform: scale(1.3); opacity: 0; } }
+.b-spark { width: 18px; height: 18px; margin: -9px; background: var(--c); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); animation: b-fly .75s cubic-bezier(.1, .7, .3, 1) both; }
+@keyframes b-fly { from { transform: rotate(var(--a)) translateY(-12px) scale(1.3); opacity: 1; } 70% { opacity: 1; } to { transform: rotate(var(--a)) translateY(calc(var(--d) * -1.2)) scale(.2); opacity: 0; } }
+
+/* ---------- below the map: who Mady is, and how the map works ---------- */
+.below { position: relative; background: var(--night); }
+.below section { max-width: 1240px; margin: 0 auto; padding: clamp(60px, 10vh, 112px) clamp(26px, 3.4vw, 56px) 0; }
+.below section:last-child { padding-bottom: clamp(64px, 10vh, 112px); }
+.below h2 { font: 800 clamp(34px, 3.6vw, 56px)/1 var(--display); }
+.meet { display: grid; grid-template-columns: minmax(250px, 400px) 1fr; gap: clamp(28px, 5vw, 84px); align-items: center; }
+.meet .portrait { justify-self: center; }
+.meet .big { font: 500 clamp(19px, 1.6vw, 23px)/1.45 var(--body); margin-top: 18px; max-width: 30em; }
+.meet .txt > p + p { color: var(--ink-soft); margin-top: 12px; max-width: 36em; }
+.nums { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 14px clamp(24px, 4vw, 56px); margin-top: 26px; }
+.nums b { display: block; font: 800 clamp(40px, 3.6vw, 54px)/1 var(--display); color: var(--sun); }
+.nums span { font: 700 15px var(--body); color: var(--ink-soft); }
+.acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 28px; counter-reset: step; }
+.step { padding: 22px 22px 24px; counter-increment: step; }
+.step::before { content: counter(step); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 13px; background: var(--c); color: var(--onc, #1B0F52); font: 800 21px var(--display); }
+.step b { display: block; font: 800 22px/1.15 var(--display); margin-top: 14px; }
+.step p { color: var(--panel-soft); font-size: 16px; margin-top: 6px; }
+@media (max-width: 900px) { .meet { grid-template-columns: 1fr; } .steps { grid-template-columns: 1fr; } }
+
+/* ---------- phones and tablets ----------
+   World view: headline on top, globe underneath (home.js places the globe in the room that is left).
+   City view: the map takes the whole screen. Places are a row to swipe along the bottom, and a place card
+   comes up from the bottom edge. */
+@media (max-width: 999px) {
+  .app { --gut: 14px; }
+  .app.state-world { min-height: 0; }
+  /* a finger on the globe spins it and never moves the page; around it the page scrolls as usual */
+  #globe { touch-action: pan-y; }
+  .grip { display: block; position: absolute; z-index: 1; left: var(--globe-x); top: var(--globe-y); width: calc(var(--globe-r) * 2); height: calc(var(--globe-r) * 2); transform: translate(-50%, -50%); border-radius: 50%; touch-action: none; }
+  .state-area .grip { left: 0; top: 0; width: 100%; height: 100%; transform: none; border-radius: 0; }
+  .marker, .marker * { touch-action: none; }
+  /* the plane circles the globe (decor.js, orbitHTML) */
+  .orbit { display: block; position: absolute; z-index: 1; left: var(--globe-x); top: var(--globe-y); width: 0; height: 0; pointer-events: none; transform: rotate(-36deg); animation: orbit 34s linear infinite -7s; transition: opacity .3s; }
+  .orbit svg { position: absolute; width: calc(var(--globe-r) * 2.6); left: calc(var(--globe-r) * -1.3); top: calc(var(--globe-r) * -1.3); overflow: visible; }
+  .orbit .contrail { filter: blur(.7px); --fade: conic-gradient(from 238deg, transparent, rgba(0, 0, 0, .05) 22deg, rgba(0, 0, 0, .2) 58deg, rgba(0, 0, 0, .5) 92deg, rgba(0, 0, 0, .95) 113deg, #000 122deg, transparent 122deg); -webkit-mask-image: var(--fade); mask-image: var(--fade); }
+  .state-flying .orbit, .state-city .orbit { opacity: 0; visibility: hidden; animation-play-state: paused; }
+  .top { top: 12px; }
+  .top nav, .state-flying .top nav, .state-city .top nav { border-radius: 22px; }
+  .state-flying .top .brand, .state-city .top .brand { padding: 4px; background: none; box-shadow: none; }
+  .state-flying .top .brand span:last-child, .state-city .top .brand span:last-child { display: none; }
+  .state-flying .top nav, .state-city .top nav { padding: 10px; }
+  .citybar { flex: 1 1 auto; min-width: 0; margin: 0; }
+  .state-world .citybar { display: none; }
+
+  .hero { left: 18px; right: 18px; width: auto; top: 76px; }
+  .hero h1 { font-size: clamp(36px, 10.4vw, 64px); }
+  .hero p { font-size: 15.5px; margin-top: 10px; }
+  .who { padding: 5px 16px 5px 5px; margin-bottom: 12px; }
+  .who img { width: 40px; height: 40px; }
+  .who b { font-size: 16.5px; }
+  .hero .picker { margin-top: 16px; }
+  .picker-btn { padding: 10px 12px 10px 20px; border-radius: 22px; }
+  .pv { font-size: 20px; }
+  .opt { padding: 13px 20px; }
+  .legend, .hint { display: none; }
+  .pick { position: relative; left: auto; top: auto; transform: none; width: min(470px, 100%); max-width: none; margin-top: 10px; padding: 6px 34px 6px 14px; border-radius: 16px; }
+  /* one slim row: the name, the code, the button. The name itself opens the city, with a small pin to say so. */
+  .pick-in { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 7px; }
+  .pick-act { display: contents; }
+  .pick-txt { grid-area: 1 / 1; }
+  .pick small { font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pick b { font-size: 15px; text-wrap: balance; }
+  .pick-txt span, .pick-code .ic { display: none; }
+  .pick-act .pick-city { grid-area: 1 / 1; padding: 1px 0 0; align-items: flex-start; background: none; font-size: 0; color: var(--sun); }
+  .pick-act .pick-city .ic { width: 13px; height: 13px; }
+  .pick-in:has(.pick-city) small { padding-left: 16px; }
+  .pick-x { width: 32px; height: 100%; right: 1px; top: 0; }
+  .pick-dots { bottom: -20px; }
+  .more { right: 50%; bottom: 16px; transform: translateX(50%); }
+  /* sky: pieces keep a sensible size on a tall narrow screen, and nothing flies across the headline */
+  .sk { --u: clamp(0.55px, 0.14vw, 1px); }
+  .sk.plane, .sk.balloon + .sk.balloon { display: none; }
+  .sk.balloon { --u: clamp(0.44px, 0.115vw, .8px); left: auto; right: 3.5%; top: clamp(142px, 18%, 180px); }
+  .sk.birds { top: 58px; }
+  .hills { height: 17vh; }
+  .peaks { height: 17vh; bottom: 9vh; }              /* smaller, so whole mountains show on each side of the globe */
+  .app { --pu: clamp(.8px, .115vh, 1.15px); }
+  .marker .lbl { font-size: 12px; padding: 3px 9px; }
+  .pole .ln path { stroke-width: 1.8; }
+  .areabar { bottom: calc(18px + env(safe-area-inset-bottom)); gap: 14px; padding: 7px 7px 7px 18px; max-width: calc(100% - 24px); }
+  .areabar .btn { padding: 11px 15px; font-size: 14.5px; }
+
+  /* places: a row to swipe */
+  .side { left: 0; right: 0; top: auto; bottom: 0; width: auto; display: block; padding: 0 0 calc(10px + env(safe-area-inset-bottom)); background: none; box-shadow: none; border-radius: 0;
+    transform: translateY(110%); transition: transform .5s cubic-bezier(.2, .8, .2, 1), opacity .25s, visibility 0s .5s; }
+  .state-city .side { transform: none; }
+  .card-open .side { transform: translateY(110%); opacity: 0; pointer-events: none; }
+  .side .back, .side .city-name, .side .city-meta, .side .city-blurb, .side > .plan-cta { display: none; }
+  .filters { margin: 0; padding: 4px 12px 8px; overflow-x: auto; scrollbar-width: none; }
+  .filters::-webkit-scrollbar, .places::-webkit-scrollbar { display: none; }
+  .f { flex: none; padding: 10px 15px; font-size: 14px; background: var(--panel); box-shadow: var(--edge); }
+  .places { flex-direction: row; align-items: stretch; gap: 8px; margin: 0; padding: 2px 12px 4px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x proximity; scroll-padding: 0 12px; scrollbar-width: none; }
+  .places li { flex: none; scroll-snap-align: start; display: flex; }
+  .place { width: auto; min-width: 178px; max-width: 250px; padding: 8px 16px 8px 8px; background: var(--panel); box-shadow: var(--edge); }
+  .place b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 172px; }
+  .place.sel { background: var(--panel-2); box-shadow: inset 0 0 0 2px var(--sun); }
+  .plan-li { display: flex; align-items: stretch; }
+  .plan-li .btn { border-radius: 16px; padding: 0 20px; }
+
+  /* place card: a sheet from the bottom edge */
+  .card { left: 0; right: 0; top: auto; bottom: 0; width: auto; max-width: 560px; margin: 0 auto; max-height: min(66%, 600px); border-radius: 26px 26px 0 0; padding-bottom: env(safe-area-inset-bottom);
+    transform: translateY(104%); opacity: 1; transition: transform .45s cubic-bezier(.2, .9, .3, 1), visibility 0s .45s; overscroll-behavior: contain; }
+  .card-open .card { transform: none; }
+  .card.swap { animation: swap-sm .3s ease-out; }
+  .photos { height: 148px; }
+  .photos.none { height: 84px; }
+  .card h2 { font-size: 25px; }
+  .card .close { width: 40px; height: 40px; right: 14px; top: 14px; }
+  .card-nav { border-radius: 0; box-shadow: none; }
+  .card-nav button { width: 44px; height: 44px; }
+  .fact .cp { width: 38px; height: 38px; }
+  .links .btn { padding: 12px 14px; }
+
+  /* map buttons: a short column under the top bar */
+  .mapctl { right: 12px; top: 74px; bottom: auto; flex-direction: column; }
+  .card-open .mapctl { right: 12px; }
+  .mapctl button { width: 46px; height: 46px; padding: 0; }
+  .mapctl button span { display: none; }
+  .attrib { left: 12px; top: 76px; bottom: auto; max-width: calc(100% - 84px); font-size: 10.5px; padding: 3px 9px; }
+
+  .below section { padding-left: 20px; padding-right: 20px; }
+  .acts .btn { flex: 1 1 auto; }
+}
+@keyframes orbit { from { transform: rotate(-112deg); } 82%, to { transform: rotate(140deg); } }
+@keyframes swap-sm { from { opacity: .35; } }
+@media (max-width: 999px) and (pointer: coarse) { .mapctl [data-act="in"], .mapctl [data-act="out"] { display: none; } }
+@media (max-width: 999px) and (max-height: 700px) { .hero p { display: none; } }
+/* a phone held on its side: headline left, globe right */
+@media (max-width: 999px) and (max-height: 519px) and (orientation: landscape) {
+  .hero { right: auto; width: 46%; top: 66px; }
+  .hero h1 { font-size: clamp(26px, 5vw, 36px); }
+  .who small { display: none; }
+  .hero .picker { margin-top: 10px; }
+  .pick { display: none; }
+  .more { display: none; }
+  .card { max-height: 86%; }
+}
+
+/* What is not on screen cannot be reached with the Tab key either. */
+.citybar, .mapctl, .attrib, .side, .card, .state-world #citymap { visibility: hidden; }
+.state-flying .citybar, .state-city .citybar, .state-city .mapctl, .state-city .attrib, .state-city .side, .state-city.card-open .card { visibility: visible; }
+
+/* small laptops: keep the controls, the map credit and the panels out of each other's way */
+@media (min-width: 1000px) and (max-width: 1240px) {
+  .hero { width: 36vw; }
+  .mapctl [data-act="fit"] span, .mapctl [data-act="globe"] span { display: none; }
+  .state-city:not(.state-area) .attrib { bottom: 82px; }
+  .state-area .attrib { bottom: 96px; }
+}
+@media (min-width: 1000px) and (max-width: 1190px) {
+  .card-open .mapctl { flex-direction: column; right: calc(var(--gut) + 410px); }
+  .card-open .attrib { max-width: calc(100vw - 2 * var(--gut) - 396px - 420px - 60px); bottom: 26px; border-radius: 12px; }
+}
+@media (max-width: 999px) {
+  .citybar .menu { left: -62px; right: -62px; }
+  .opt .np { flex: none; }
+  .opt .oc { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  /* bigger targets for fingers, same look */
+  .marker .lbl::after { content: ""; position: absolute; inset: -8px -5px; }
+  .marker .pi::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; pointer-events: auto; }
+  .pick-act button, .pick-go { min-height: 36px; padding: 0 12px; }
+  .pick-dots button { width: 28px; height: 20px; }
+  .app .sk.cloud { opacity: .2 !important; }          /* they pass behind the intro text */
+}
+@media (max-width: 400px) { .attrib .pre { display: none; } }
+
+/* room for Netlify's badge while it is on the page (site.js) */
+@media (min-width: 1000px) {
+  .badge .more, .badge .mapctl { bottom: 72px; }
+  .badge .card { max-height: calc(100% - 172px); }
+}
+@media (max-width: 999px) {
+  .badge .more { right: auto; left: 16px; transform: none; }
+  .badge .areabar { bottom: calc(66px + env(safe-area-inset-bottom)); }
+  .badge .side { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+  .badge .card-nav { padding-bottom: 60px; }
+}

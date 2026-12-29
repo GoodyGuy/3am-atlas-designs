@@ -1,0 +1,1694 @@
+{
+  "name": "Lisbon",
+  "country": "Portugal",
+  "status": "live",
+  "note": "Second home",
+  "blurb": "Seven hills, tiled streets and a sunset from every viewpoint. Mady’s second home.",
+  "centre": "38.7223, -9.1393",
+  "places": [
+    {
+      "name": "Yes! Lisbon Hostel",
+      "cat": "stay",
+      "area": "Baixa",
+      "address": "Rua de São Julião 148, 1100-060 Lisboa, Portugal",
+      "coords": "38.709167, -9.137709",
+      "what": "A social hostel in Baixa, two blocks from Praça do Comércio. Staff cook a group dinner every night at 8:30pm, with a starter, soup, main dish, dessert and a first drink.",
+      "why": "My pick for Lisbon. Join the Yes! Hostel bar crawl while you are here.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.yeshostels.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "yes-lisbon-hostel",
+      "google": {
+        "query": "Yes! Lisbon Hostel, Rua de São Julião 148, Lisboa"
+      },
+      "whatSource": "https://yeshostels.com/dinner/"
+    },
+    {
+      "name": "Home Lisbon Hostel",
+      "cat": "stay",
+      "area": "Baixa",
+      "address": "Rua de São Nicolau 13, 1100-161 Lisboa, Portugal",
+      "coords": "38.710575, -9.136156",
+      "what": "A family-run hostel open since 2006 in a 200-year-old Baixa building. It is known for Mamma’s Dinner, a home-cooked meal made for guests by the owner’s mother.",
+      "why": "Sample note. The quieter pick of the two, still right in the middle.",
+      "whyIsSample": true,
+      "price": "€",
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.homelisbonhostel.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "home-lisbon-hostel",
+      "google": {
+        "query": "Home Lisbon Hostel, Rua de São Nicolau 13, Lisboa"
+      },
+      "whatSource": "https://www.homelisbonhostel.com/section/mammas-dinner/"
+    },
+    {
+      "name": "Time Out Market Lisboa",
+      "cat": "eat",
+      "area": "Cais do Sodré",
+      "address": "Avenida 24 de Julho 49, 1200-479 Lisboa, Portugal",
+      "coords": "38.707093, -9.145897",
+      "what": "A food hall opened by Time Out in 2014 inside the Mercado da Ribeira, a market hall dating from 1882. Stalls from Lisbon chefs and restaurants fill one half, and the traditional produce market keeps the other.",
+      "why": "Sample note. The easy answer when nobody can agree on what to eat.",
+      "whyIsSample": true,
+      "price": "€€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.timeoutmarket.com/lisboa/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/time-out-market-1.jpg",
+          "alt": "Diners under the iron roof of Time Out Market Lisboa",
+          "credit": "FlyingCrimsonPig",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Time_Out_Market,_Lisboa_(40935702680).jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/time-out-market-2.jpg",
+          "alt": "People eating at shared wooden tables inside Time Out Market",
+          "credit": "Neitram",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Time_Out_Market_Lisboa.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "time-out-market",
+      "google": {
+        "query": "Time Out Market Lisboa, Avenida 24 de Julho 49, Lisboa"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/Time_Out_Market_Lisboa"
+    },
+    {
+      "name": "Pastéis de Belém",
+      "cat": "eat",
+      "area": "Belém",
+      "address": "Rua de Belém 84-92, 1300-085 Lisboa, Portugal",
+      "coords": "38.69748, -9.20332",
+      "what": "The bakery that has made the original Pastéis de Belém custard tarts since 1837, following a secret recipe from the nearby Jerónimos Monastery. They are still made by hand on site every day.",
+      "why": "Sample note. Skip the takeaway queue and walk through to the tiled rooms at the back.",
+      "whyIsSample": true,
+      "price": "€",
+      "when": "morning",
+      "mins": 40,
+      "website": "https://pasteisdebelem.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/pasteis-de-belem-1.jpg",
+          "alt": "Pastel de nata",
+          "credit": "Mon Œil",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pasteis_de_Belem.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "pasteis-de-belem",
+      "google": {
+        "query": "Pastéis de Belém, Rua de Belém 84-92, Lisboa"
+      },
+      "whatSource": "https://pasteisdebelem.pt/en/"
+    },
+    {
+      "name": "Cervejaria Ramiro",
+      "cat": "eat",
+      "area": "Intendente",
+      "address": "Avenida Almirante Reis 1-H, 1150-007 Lisboa, Portugal",
+      "coords": "38.720198, -9.135706",
+      "what": "A seafood restaurant that began as a small eating house in 1956. It is known for garlic clams and grilled giant tiger prawns, and the menu also has the prego, a steak sandwich many order last.",
+      "why": "Sample note. Go early or late, the queue in the middle of the evening is long.",
+      "whyIsSample": true,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 90,
+      "website": "https://www.cervejariaramiro.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/cervejaria-ramiro-1.jpg",
+          "alt": "Street front and awning of Cervejaria Ramiro",
+          "credit": "Jeremy Thompson",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lisbon_(49220467897).jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/cervejaria-ramiro-2.jpg",
+          "alt": "Grilled giant prawns with lemon at Cervejaria Ramiro",
+          "credit": "Jeremy Thompson",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lisbon_(49220467022).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cervejaria-ramiro",
+      "google": {
+        "query": "Cervejaria Ramiro, Avenida Almirante Reis 1-H, Lisboa"
+      },
+      "whatSource": "https://www.cervejariaramiro.com/hist%C3%B3ria"
+    },
+    {
+      "name": "Manteigaria",
+      "cat": "eat",
+      "area": "Chiado",
+      "address": "Rua do Loreto 2, 1200-108 Lisboa, Portugal",
+      "coords": "38.710764, -9.144062",
+      "what": "The first Manteigaria, a pastel de nata bakery in a former butter shop on Largo de Camões. Tarts are made in view of the counter from 8am to midnight, and a bell rings when each batch comes out.",
+      "why": "The best pastel de natas.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://manteigaria.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/manteigaria-chiado-1.jpg",
+          "alt": "Plate of custard tarts on the Manteigaria counter",
+          "credit": "tak.wing",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lisboa_L1190050_(25113863982).jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/manteigaria-chiado-2.jpg",
+          "alt": "Manteigaria counter with tarts, boxes and cinnamon shakers",
+          "credit": "tak.wing",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lisboa_L1190049_(25205852926).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "manteigaria-chiado",
+      "google": {
+        "query": "Manteigaria, Rua do Loreto 2, Lisboa"
+      },
+      "whatSource": "https://manteigaria.com/as-nossas-fabricas/chiado/"
+    },
+    {
+      "name": "Castelo de São Jorge",
+      "cat": "do",
+      "area": "Alfama",
+      "address": "Rua de Santa Cruz do Castelo, 1100-129 Lisboa, Portugal",
+      "coords": "38.713926, -9.133483",
+      "what": "A hilltop castle with fortifications built by the Moors and taken by Afonso Henriques in 1147. Stairways lead up to a walkway along the walls and towers, with views over the old town and the Tagus.",
+      "why": "Sample note. Go when it opens, before the tour groups reach the top.",
+      "whyIsSample": true,
+      "price": "€€",
+      "when": "morning",
+      "mins": 100,
+      "website": "https://castelodesaojorge.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/castelo-sao-jorge-1.jpg",
+          "alt": "São Jorge Castle",
+          "credit": "author listed at source",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Castelo_Sao_Jorge_Lisboa_1.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "castelo-sao-jorge",
+      "google": {
+        "query": "Castelo de São Jorge, Rua de Santa Cruz do Castelo, Lisboa"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/S%C3%A3o_Jorge_Castle"
+    },
+    {
+      "name": "Torre de Belém",
+      "cat": "do",
+      "area": "Belém",
+      "address": "Avenida Brasília, 1400-038 Lisboa, Portugal",
+      "coords": "38.691586, -9.215929",
+      "what": "A fortified tower completed in 1519 to guard the mouth of the Tagus, where Portuguese explorers set out and returned. It is a UNESCO World Heritage Site in the Manueline style.",
+      "why": "Sample note. The outside is the best part. Pair it with the monastery next door.",
+      "whyIsSample": true,
+      "price": "€€",
+      "when": "morning",
+      "mins": 50,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/torre-de-belem-1.jpg",
+          "alt": "Belém Tower",
+          "credit": "Alvesgaspar",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "torre-de-belem",
+      "google": {
+        "query": "Torre de Belém, Avenida Brasília, Lisboa"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower"
+    },
+    {
+      "name": "Mosteiro dos Jerónimos",
+      "cat": "do",
+      "area": "Belém",
+      "address": "Praça do Império, 1400-211 Lisboa, Portugal",
+      "coords": "38.698008, -9.205744",
+      "what": "A former monastery of carved limestone in the Manueline style, begun in 1501 and finished about a century later. It has a two-storey cloister and the tomb of Vasco da Gama, and is a UNESCO World Heritage Site.",
+      "why": "Sample note. Book ahead, the walk-up line can take an hour.",
+      "whyIsSample": true,
+      "price": "€€",
+      "when": "morning",
+      "mins": 80,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/mosteiro-jeronimos-1.jpg",
+          "alt": "Jerónimos Monastery",
+          "credit": "Holger Uwe Schmitt",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "mosteiro-jeronimos",
+      "google": {
+        "query": "Mosteiro dos Jerónimos, Praça do Império, Lisboa"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery"
+    },
+    {
+      "name": "LX Factory",
+      "cat": "do",
+      "area": "Alcântara",
+      "address": "Rua Rodrigues de Faria 103, 1300-501 Lisboa, Portugal",
+      "coords": "38.7026, -9.178662",
+      "what": "A former textile mill site from 1846 under the 25 de Abril Bridge, reopened in 2008 as a creative quarter. Its old industrial buildings now hold shops, studios, cafés, restaurants and the Ler Devagar bookshop.",
+      "why": "Another fun market.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "afternoon",
+      "mins": 90,
+      "website": "https://lxfactory.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lx-factory-1.jpg",
+          "alt": "Main cobbled street of LX Factory with shops and visitors",
+          "credit": "Andrzej Otrębski",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lisboa_LX_Factory_1.jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/lx-factory-2.jpg",
+          "alt": "Tiled mural wall at LX Factory beneath the bridge",
+          "credit": "Vitor Oliveira",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lx_Factory_-_Lisboa_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_(54409592332).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "lx-factory",
+      "google": {
+        "query": "LX Factory, Rua Rodrigues de Faria 103, Lisboa"
+      },
+      "whatSource": "https://pt.wikipedia.org/wiki/LXFactory"
+    },
+    {
+      "name": "Miradouro da Senhora do Monte",
+      "cat": "do",
+      "area": "Graça",
+      "address": "Largo Monte, 1170-112 Lisboa, Portugal",
+      "coords": "38.719078, -9.132911",
+      "what": "A viewpoint at the top of the Graça hill, in front of a small chapel founded in 1147. It looks over the castle, Baixa and the Tagus estuary, with the 25 de Abril Bridge in the distance.",
+      "why": "One of the best miradouros for sunset.",
+      "whyIsSample": false,
+      "price": "Free",
+      "when": "sunset",
+      "mins": 45,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/senhora-do-monte-1.jpg",
+          "alt": "Tile map table at the viewpoint above river and bridge",
+          "credit": "Vitor Oliveira",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Miradouro_da_Senhora_do_Monte_-_Lisboa_-_Portugal_(10730214253).jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/senhora-do-monte-2.jpg",
+          "alt": "Night view over Lisbon rooftops to the 25 de Abril Bridge",
+          "credit": "Stavros Argyropoulos",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lisbon_from_Miradouro_da_Senhora_do_Monte.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "senhora-do-monte",
+      "google": {
+        "query": "Miradouro da Senhora do Monte, Largo Monte, Lisboa"
+      },
+      "whatSource": "https://pt.wikipedia.org/wiki/Miradouro_da_Senhora_do_Monte"
+    },
+    {
+      "name": "Pink Street",
+      "cat": "drink",
+      "area": "Cais do Sodré",
+      "address": "Rua Nova do Carvalho, 1249-002 Lisboa, Portugal",
+      "coords": "38.707124, -9.143458",
+      "what": "Rua Nova do Carvalho, a short street in Cais do Sodré with its roadway painted pink. A nightlife strip for sailors and dock workers from the 1920s, it was revived from 2011 and is lined with bars and clubs.",
+      "why": "Wander through here or Bairro Alto to bar hop.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/pink-street-1.jpg",
+          "alt": "Pink-painted roadway of Rua Nova do Carvalho under an arch",
+          "credit": "Pedro Ribeiro Simões",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lisbon_Pink_Street_(24429659302).jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/pink-street-2.jpg",
+          "alt": "Pink Street seen from above on a rainy day",
+          "credit": "FuriousYogi",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lisbon_Pink_Street.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "pink-street",
+      "google": {
+        "query": "Pink Street, Rua Nova do Carvalho, Lisboa"
+      },
+      "whatSource": "https://pt.wikipedia.org/wiki/Rua_Nova_do_Carvalho"
+    },
+    {
+      "name": "Park Bar",
+      "cat": "drink",
+      "area": "Bairro Alto",
+      "address": "Calçada do Combro 58, 1200-115 Lisboa, Portugal",
+      "coords": "38.711197, -9.14761",
+      "what": "A rooftop bar on the sixth-floor terrace of the Calçada do Combro car park, serving cocktails and snacks with DJ sets. The terrace faces the Tagus and the 25 de Abril Bridge.",
+      "why": "A hidden rooftop bar on top of a parking garage.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "sunset",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/park-bar-1.jpg",
+          "alt": "Sunset over rooftops and the bridge from Park's roof terrace",
+          "credit": "Vitor Oliveira",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Park_Terrace_Bar_-_Lisboa_-_Portugal_(49946961437).jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/park-bar-2.jpg",
+          "alt": "The Calçada do Combro car park with greenery on its roof",
+          "credit": "Panek",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Parking_Cal%C3%A7ada_do_Combro.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "park-bar",
+      "google": {
+        "query": "Park Bar, Calçada do Combro 58, Lisboa"
+      },
+      "whatSource": "https://www.timeout.pt/lisboa/pt/bares/park"
+    },
+    {
+      "name": "Miradouro de São Pedro de Alcântara",
+      "cat": "drink",
+      "area": "Bairro Alto",
+      "address": "Rua de São Pedro de Alcântara, 1250-238 Lisboa, Portugal",
+      "coords": "38.715458, -9.144037",
+      "what": "A public garden laid out on two terraces in the 19th century, at the top of Calçada da Glória. A tile panel by the balustrade maps the view across Baixa to the castle and the cathedral.",
+      "why": "Sample note. A cheap beer with a view before heading into Bairro Alto.",
+      "whyIsSample": true,
+      "price": "€",
+      "when": "evening",
+      "mins": 45,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/sao-pedro-alcantara-1.jpg",
+          "alt": "Tile panel and view to the castle from the viewpoint",
+          "credit": "Jules Verne Times Two",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Lisbon_and_azulejo_panel,_S%C3%A3o_Pedro_de_Alc%C3%A2ntara_viewpoint,_Lisbon,_Portugal_julesvernex2.jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/sao-pedro-alcantara-2.jpg",
+          "alt": "Lower garden terrace and city view from São Pedro de Alcântara",
+          "credit": "Jorge Franganillo",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Miradouro_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara_(13943471369).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "sao-pedro-alcantara",
+      "google": {
+        "query": "Miradouro de São Pedro de Alcântara, Rua de São Pedro de Alcântara, Lisboa"
+      },
+      "whatSource": "https://pt.wikipedia.org/wiki/Jardim_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara"
+    },
+    {
+      "name": "Feira da Ladra",
+      "cat": "do",
+      "area": "São Vicente de Fora",
+      "address": "Campo de Santa Clara, Lisbon, Portugal",
+      "coords": "38.715393, -9.125929",
+      "what": "Market in São Vicente de Fora.",
+      "why": "The flea market. Tuesdays and Saturdays only.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "feira-da-ladra",
+      "google": {
+        "query": "Feira da Ladra, Campo de Santa Clara, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Fabric",
+      "cat": "eat",
+      "area": "São Paulo",
+      "address": "Rua de São Paulo 190, 1200-425 Lisbon, Portugal",
+      "coords": "38.708333, -9.145913",
+      "what": "Restaurant in São Paulo.",
+      "why": "Middle Eastern food, and the best schnitzel sandwich in Lisbon.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.instagram.com/fabric_lisboa/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "fabric",
+      "google": {
+        "query": "Fabric, Rua de São Paulo 190, 1200-425 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bairro Alto",
+      "cat": "drink",
+      "area": "Bairro Alto",
+      "address": "Bairro Alto, Lisbon, Portugal",
+      "coords": "38.713464, -9.145417",
+      "what": "Neighbourhood in Bairro Alto.",
+      "why": "Wander through here or Pink Street to bar hop.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bairro-alto",
+      "google": {
+        "query": "Bairro Alto, Bairro Alto, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Miradouro da Graça",
+      "cat": "do",
+      "area": "Graça",
+      "address": "Miradouro Sophia de Mello Breyner Andresen, Lisbon, Portugal",
+      "coords": "38.716523, -9.131543",
+      "what": "Viewpoint in Graça.",
+      "why": "One of the best miradouros for sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "miradouro-da-graca",
+      "google": {
+        "query": "Miradouro da Graça, Miradouro Sophia de Mello Breyner Andresen, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Copenhagen Coffee Lab",
+      "cat": "eat",
+      "area": "São Mamede",
+      "address": "Rua do Salitre, Lisbon, Portugal",
+      "coords": "38.719814, -9.149197",
+      "what": "Café in São Mamede.",
+      "why": "The best coffee and homemade goods.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "copenhagen-coffee-lab",
+      "google": {
+        "query": "Copenhagen Coffee Lab, Rua do Salitre, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Vegan Nata",
+      "cat": "eat",
+      "area": "Santa Isabel",
+      "address": "Rua do 4 de Infantaria 29B, 1350-268 Lisbon, Portugal",
+      "coords": "38.718636, -9.164958",
+      "what": "Pastry shop in Santa Isabel.",
+      "why": "Vegan pastel de natas.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "vegan-nata",
+      "google": {
+        "query": "Vegan Nata, Rua do 4 de Infantaria 29B, 1350-268 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Honest Greens",
+      "cat": "eat",
+      "area": "Mercês",
+      "address": "Calçada da Patriarcal 30, 1250-182 Lisbon, Portugal",
+      "coords": "38.717013, -9.148086",
+      "what": "Healthy bowls in Mercês.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://honestgreens.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "honest-greens",
+      "google": {
+        "query": "Honest Greens, Calçada da Patriarcal 30, 1250-182 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Miradouro do Adamastor",
+      "cat": "do",
+      "area": "Santa Catarina",
+      "address": "Rua dos Cordoeiros, Lisbon, Portugal",
+      "coords": "38.709450, -9.147724",
+      "what": "Viewpoint in Santa Catarina.",
+      "why": "One of the best miradouros for sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "miradouro-do-adamastor",
+      "google": {
+        "query": "Miradouro do Adamastor, Rua dos Cordoeiros, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bonjardim",
+      "cat": "eat",
+      "area": "Santa Justa",
+      "address": "Travessa de Santo Antão 11, 1150-265 Lisbon, Portugal",
+      "coords": "38.715897, -9.140564",
+      "what": "Portuguese chicken in Santa Justa.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bonjardim",
+      "google": {
+        "query": "Bonjardim, Travessa de Santo Antão 11, 1150-265 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ache Atalaia",
+      "cat": "drink",
+      "area": "Bairro Alto",
+      "address": "Rua da Atalaia 53, 1200-027 Lisbon, Portugal",
+      "coords": "38.712080, -9.144977",
+      "what": "Bar in Bairro Alto.",
+      "why": "One of my bar-hop favourites, for karaoke.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ache-atalaia",
+      "google": {
+        "query": "Ache Atalaia, Rua da Atalaia 53, 1200-027 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Hot & Cold Club",
+      "cat": "do",
+      "area": "Mercês",
+      "address": "Rua da Palmeira 33, Lisbon, Portugal",
+      "coords": "38.714697, -9.149927",
+      "what": "",
+      "why": "A sauna and cold plunge cafe.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "hot-and-cold-club",
+      "google": {
+        "query": "Hot & Cold Club, Rua da Palmeira 33, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Comoba",
+      "cat": "eat",
+      "area": "São Paulo",
+      "address": "Rua da Boavista, Lisbon, Portugal",
+      "coords": "38.708835, -9.149038",
+      "what": "Café in São Paulo.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "comoba",
+      "google": {
+        "query": "Comoba, Rua da Boavista, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Quest",
+      "cat": "eat",
+      "area": "São Paulo",
+      "address": "Boqueirão do Duro 46, Lisbon, Portugal",
+      "coords": "38.707107, -9.151110",
+      "what": "Sweet treats in São Paulo.",
+      "why": "Unique flavours of cinnamon buns. They are quite big.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "quest",
+      "google": {
+        "query": "Quest, Boqueirão do Duro 46, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "A Valenciana",
+      "cat": "eat",
+      "area": "Bairro de Campolide",
+      "address": "Rua Marquês de Fronteira 157/163A, 1070-294 Lisbon, Portugal",
+      "coords": "38.727500, -9.161920",
+      "what": "Portuguese chicken in Bairro de Campolide.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.restauranteavalenciana.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "a-valenciana",
+      "google": {
+        "query": "A Valenciana, Rua Marquês de Fronteira 157/163A, 1070-294 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Estufa Fria",
+      "cat": "do",
+      "area": "São Sebastião da Pedreira",
+      "address": "Entrada da Estufa Fria, Lisbon, Portugal",
+      "coords": "38.729320, -9.155359",
+      "what": "Gardens in Lisbon, established in 1933.",
+      "why": "A beautiful greenhouse.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://informacoeseservicos.lisboa.pt/contactos/diretorio-da-cidade/estufa-fria-de-lisboa",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lisbon-estufa-fria.jpg",
+          "alt": "Estufa Fria",
+          "credit": "Bex Walton from London, England",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Estufa_Fr%C3%ADa_(22181833839).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "estufa-fria",
+      "google": {
+        "query": "Estufa Fria, Entrada da Estufa Fria, Lisbon, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q8843624"
+    },
+    {
+      "name": "Leonetta",
+      "cat": "eat",
+      "area": "Bairro Alto",
+      "address": "Rua da Rosa, Lisbon, Portugal",
+      "coords": "38.715546, -9.146264",
+      "what": "Italian restaurant in Bairro Alto.",
+      "why": "Upscale Italian and nice cocktails.",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "leonetta",
+      "google": {
+        "query": "Leonetta, Rua da Rosa, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ache Cohiba",
+      "cat": "drink",
+      "area": "Bairro Alto",
+      "address": "Rua do Norte 121, 1200-334 Lisbon, Portugal",
+      "coords": "38.712877, -9.143795",
+      "what": "Bar in Bairro Alto.",
+      "why": "One of my bar-hop favourites, for Latin vibes.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ache-cohiba",
+      "google": {
+        "query": "Ache Cohiba, Rua do Norte 121, 1200-334 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Alfama",
+      "cat": "do",
+      "area": "Alfama",
+      "address": "Alfama, Lisbon, Portugal",
+      "coords": "38.711770, -9.128380",
+      "what": "City district of Lisbon, Portugal.",
+      "why": "Watch a live fado show.",
+      "whyIsSample": false,
+      "when": "evening",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lisbon-alfama.jpg",
+          "alt": "Alfama",
+          "credit": "Miguel Vieira [2]",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Alfama-CCBY.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "alfama",
+      "google": {
+        "query": "Alfama, Alfama, Lisbon, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q985517"
+    },
+    {
+      "name": "Neighbourhood Cafe",
+      "cat": "eat",
+      "area": "São Bento",
+      "address": "Largo Conde-Barão 25, 1200-163 Lisbon, Portugal",
+      "coords": "38.708566, -9.151618",
+      "what": "Café in São Bento.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.neighbourhoodlisbon.com/santos",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "neighbourhood-cafe",
+      "google": {
+        "query": "Neighbourhood Cafe, Largo Conde-Barão 25, 1200-163 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Crush Doughnuts",
+      "cat": "eat",
+      "area": "Baixa",
+      "address": "Rua da Prata 223, 1100-416 Lisbon, Portugal",
+      "coords": "38.712080, -9.137462",
+      "what": "Pastry shop in Baixa.",
+      "why": "Such fun, huge donuts.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "crush-doughnuts",
+      "google": {
+        "query": "Crush Doughnuts, Rua da Prata 223, 1100-416 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Paco Bigotes",
+      "cat": "eat",
+      "area": "Bairro Alto",
+      "address": "Rua da Misericórdia, Lisbon, Portugal",
+      "coords": "38.712747, -9.143348",
+      "what": "Mexican in Bairro Alto.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "paco-bigotes",
+      "google": {
+        "query": "Paco Bigotes, Rua da Misericórdia, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lisbon Boat Party",
+      "cat": "do",
+      "area": "Santo Amaro",
+      "address": "Avenida da Índia, Lisbon, Portugal",
+      "coords": "38.699440, -9.177431",
+      "what": "",
+      "why": "Go, especially at sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "website": "https://lisbonboatparty.com/",
+      "affiliate": {
+        "url": "https://lisbonboatparty.com/",
+        "code": "MADYSON5",
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lisbon-lisbon-boat-party.jpg",
+          "alt": "Lisbon Boat Party",
+          "credit": "Ricardo Liberato",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Docas_(2231587104).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "lisbon-boat-party",
+      "google": {
+        "query": "Lisbon Boat Party, Avenida da Índia, Lisbon, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q123536703"
+    },
+    {
+      "name": "Gambrinus",
+      "cat": "eat",
+      "area": "Santa Justa",
+      "address": "Rua das Portas de Santo Antão, Lisbon, Portugal",
+      "coords": "38.715302, -9.139776",
+      "what": "Traditional Portuguese food in Santa Justa.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gambrinus",
+      "google": {
+        "query": "Gambrinus, Rua das Portas de Santo Antão, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Coyote",
+      "cat": "drink",
+      "area": "Cais do Sodré",
+      "address": "Rua Nova do Carvalho 73, Lisbon, Portugal",
+      "coords": "38.707242, -9.143796",
+      "what": "Bar in Cais do Sodré.",
+      "why": "One of my bar-hop favourites, for Coyote Ugly-style fun.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "coyote",
+      "google": {
+        "query": "Coyote, Rua Nova do Carvalho 73, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Inception",
+      "cat": "eat",
+      "area": "Baixa",
+      "address": "Rua dos Douradores 120, 1100-207 Lisbon, Portugal",
+      "coords": "38.711685, -9.136705",
+      "what": "Café in Baixa.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://inceptionworld.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "inception",
+      "google": {
+        "query": "Inception, Rua dos Douradores 120, 1100-207 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Nannarella",
+      "cat": "eat",
+      "area": "Mercês",
+      "address": "Rua Nova da Piedade 64A, 1200-299 Lisbon, Portugal",
+      "coords": "38.714162, -9.153173",
+      "what": "Ice cream shop in Mercês.",
+      "why": "One of the best gelato spots.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.nannarella.pt",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "nannarella",
+      "google": {
+        "query": "Nannarella, Rua Nova da Piedade 64A, 1200-299 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café de São Bento",
+      "cat": "eat",
+      "area": "Mercês",
+      "address": "Rua de São Bento 212, 1200-821 Lisbon, Portugal",
+      "coords": "38.713228, -9.153083",
+      "what": "Fancy Portuguese food in Mercês.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://cafesaobento.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-de-sao-bento",
+      "google": {
+        "query": "Café de São Bento, Rua de São Bento 212, 1200-821 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "As Bifanas do Afonso",
+      "cat": "eat",
+      "area": "Santa Maria Maior",
+      "address": "Rua da Madalena 146, 1100-340 Lisbon, Portugal",
+      "coords": "38.711531, -9.135644",
+      "what": "Portuguese restaurant in Santa Maria Maior.",
+      "why": "The famous bifanas. It is a small, cash-only stand.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "as-bifanas-do-afonso",
+      "google": {
+        "query": "As Bifanas do Afonso, Rua da Madalena 146, 1100-340 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Java Rooftop",
+      "cat": "drink",
+      "area": "São Paulo",
+      "address": "Praça Dom Luís I 30, 1200-148 Lisbon, Portugal",
+      "coords": "38.707707, -9.146830",
+      "what": "Bar in São Paulo.",
+      "why": "Delicious drinks and an amazing view.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "java-rooftop",
+      "google": {
+        "query": "Java Rooftop, Praça Dom Luís I 30, 1200-148 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lova",
+      "cat": "eat",
+      "area": "Mercês",
+      "address": "Rua de São Marçal 1, 1200-418 Lisbon, Portugal",
+      "coords": "38.713236, -9.151272",
+      "what": "Brunch and flowers in Mercês.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lova",
+      "google": {
+        "query": "Lova, Rua de São Marçal 1, 1200-418 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mattoli Gelato",
+      "cat": "eat",
+      "area": "Bairro de São Miguel",
+      "address": "Rua de Entrecampos 56c, 1700-159 Lisbon, Portugal",
+      "coords": "38.747390, -9.146980",
+      "what": "Ice cream shop in Bairro de São Miguel.",
+      "why": "One of the best gelato spots.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mattoli-gelato",
+      "google": {
+        "query": "Mattoli Gelato, Rua de Entrecampos 56c, 1700-159 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Adega da Mó",
+      "cat": "eat",
+      "area": "Sacramento",
+      "address": "Rua dos Sapateiros 199, 1100-618 Lisbon, Portugal",
+      "coords": "38.712371, -9.138848",
+      "what": "Restaurant in Sacramento.",
+      "why": "A traditional spot operating since 1940 that keeps traditional pricing.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "adega-da-mo",
+      "google": {
+        "query": "Adega da Mó, Rua dos Sapateiros 199, 1100-618 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "O Tasco do Vigário",
+      "cat": "eat",
+      "area": "Alfama",
+      "address": "Rua do Vigário 18, 1100-615 Lisbon, Portugal",
+      "coords": "38.712776, -9.126516",
+      "what": "Restaurant in Alfama.",
+      "why": "A small, local seafood spot.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "o-tasco-do-vigario",
+      "google": {
+        "query": "O Tasco do Vigário, Rua do Vigário 18, 1100-615 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Praça das Flores",
+      "cat": "drink",
+      "area": "Mercês",
+      "address": "Praça das Flores, Lisbon, Portugal",
+      "coords": "38.715046, -9.151599",
+      "what": "Park in Mercês.",
+      "why": "A park people drink and hang out in. It is known as the IRL Hinge.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lisbon-praca-das-flores.jpg",
+          "alt": "Praça das Flores",
+          "credit": "GualdimG",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jardim_Fialho_de_Almeida,_Lisboa_02.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "praca-das-flores",
+      "google": {
+        "query": "Praça das Flores, Praça das Flores, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Hygge Kaffe",
+      "cat": "eat",
+      "area": "São Sebastião da Pedreira",
+      "address": "Rua Tomás Ribeiro 95B, 1050-227 Lisbon, Portugal",
+      "coords": "38.731550, -9.149106",
+      "what": "Café in São Sebastião da Pedreira.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "hygge-kaffe",
+      "google": {
+        "query": "Hygge Kaffe, Rua Tomás Ribeiro 95B, 1050-227 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gelateria La Verde",
+      "cat": "eat",
+      "area": "Santa Maria Maior",
+      "address": "Travessa das Pedras Negras 18, 1100-404 Lisbon, Portugal",
+      "coords": "38.710913, -9.135091",
+      "what": "Ice cream shop in Santa Maria Maior.",
+      "why": "One of the best gelato spots.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gelateria-la-verde",
+      "google": {
+        "query": "Gelateria La Verde, Travessa das Pedras Negras 18, 1100-404 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sanskar Nepal",
+      "cat": "eat",
+      "area": "Encarnação",
+      "address": "Rua das Chagas 23, 1200-106 Lisbon, Portugal",
+      "coords": "38.710205, -9.145369",
+      "what": "Authentic Indian food in Encarnação.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sanskar-nepal",
+      "google": {
+        "query": "Sanskar Nepal, Rua das Chagas 23, 1200-106 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Koppu Ramen",
+      "cat": "eat",
+      "area": "São Mamede",
+      "address": "Rua do Salitre 131A, 1250-198 Lisbon, Portugal",
+      "coords": "38.719700, -9.149087",
+      "what": "Ramen in São Mamede.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.koppu.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "koppu-ramen",
+      "google": {
+        "query": "Koppu Ramen, Rua do Salitre 131A, 1250-198 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "K Urban Beach",
+      "cat": "drink",
+      "area": "Santos-o-Velho",
+      "address": "Avenida de Brasília, Lisbon, Portugal",
+      "coords": "38.703936, -9.155493",
+      "what": "Club in Santos-o-Velho.",
+      "why": "One of the best clubs in the city.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.grupo-k.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "k-urban-beach",
+      "google": {
+        "query": "K Urban Beach, Avenida de Brasília, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sunday in Lisbon",
+      "cat": "eat",
+      "area": "São Bento",
+      "address": "Largo do Conde Barão 37, Lisbon, Portugal",
+      "coords": "38.708765, -9.151329",
+      "what": "Brunch spot in São Bento.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sunday-in-lisbon",
+      "google": {
+        "query": "Sunday in Lisbon, Largo do Conde Barão 37, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Amorino",
+      "cat": "eat",
+      "area": "Chiado",
+      "address": "Rua Garrett 49, 1200-204 Lisbon, Portugal",
+      "coords": "38.710730, -9.140681",
+      "what": "Ice cream shop in Chiado.",
+      "why": "One of the best gelato spots.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "amorino",
+      "google": {
+        "query": "Amorino, Rua Garrett 49, 1200-204 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Matta",
+      "cat": "eat",
+      "area": "Graça",
+      "address": "Travessa do Monte 22, 1100-255 Lisbon, Portugal",
+      "coords": "38.718677, -9.130428",
+      "what": "Italian in Graça.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-matta",
+      "google": {
+        "query": "La Matta, Travessa do Monte 22, 1100-255 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pronto Ravioli",
+      "cat": "eat",
+      "area": "Santa Catarina",
+      "address": "Largo Doutor António Sousa de Macedo, Lisbon, Portugal",
+      "coords": "38.710977, -9.149562",
+      "what": "Ravioli in Santa Catarina.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pronto-ravioli",
+      "google": {
+        "query": "Pronto Ravioli, Largo Doutor António Sousa de Macedo, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lust in Rio",
+      "cat": "drink",
+      "area": "São Paulo",
+      "address": "Rua da Cintura do Porto de Lisboa, 1200-109 Lisbon, Portugal",
+      "coords": "38.705949, -9.149986",
+      "what": "Club in São Paulo.",
+      "why": "One of the best clubs in the city.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lust-in-rio",
+      "google": {
+        "query": "Lust in Rio, Rua da Cintura do Porto de Lisboa, 1200-109 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "DoBeco",
+      "cat": "eat",
+      "area": "Santos-o-Velho",
+      "address": "Rua de São João da Mata 18, Lisbon, Portugal",
+      "coords": "38.707415, -9.158342",
+      "what": "Brunch spot in Santos-o-Velho.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dobeco",
+      "google": {
+        "query": "DoBeco, Rua de São João da Mata 18, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "N'atelier",
+      "cat": "eat",
+      "area": "Sacramento",
+      "address": "Rua de Santa Justa 87, 1100-581 Lisbon, Portugal",
+      "coords": "38.712198, -9.138797",
+      "what": "Café in Sacramento.",
+      "why": "Flavoured pastel de natas.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.natelier.pt",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "natelier",
+      "google": {
+        "query": "N'atelier, Rua de Santa Justa 87, 1100-581 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Palms Pizzeria",
+      "cat": "eat",
+      "area": "São Bento",
+      "address": "Travessa dos Mastros 25, Lisbon, Portugal",
+      "coords": "38.709296, -9.151993",
+      "what": "Pizza in São Bento.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "palms-pizzeria",
+      "google": {
+        "query": "Palms Pizzeria, Travessa dos Mastros 25, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lisboa Rio",
+      "cat": "drink",
+      "area": "Cais do Sodré",
+      "address": "Cais do Gás 14, 1200-109 Lisbon, Portugal",
+      "coords": "38.705264, -9.144609",
+      "what": "Club in Cais do Sodré.",
+      "why": "Go on a Thursday especially.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://lisboario.pt",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lisboa-rio",
+      "google": {
+        "query": "Lisboa Rio, Cais do Gás 14, 1200-109 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gal Vegan Cafe",
+      "cat": "eat",
+      "area": "Bairro das Novas Nações",
+      "address": "Rua do Forno do Tijolo 54A, 1175-134 Lisbon, Portugal",
+      "coords": "38.725958, -9.134087",
+      "what": "Café in Bairro das Novas Nações.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://galcafe.net/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gal-vegan-cafe",
+      "google": {
+        "query": "Gal Vegan Cafe, Rua do Forno do Tijolo 54A, 1175-134 Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mojito Company Bar",
+      "cat": "drink",
+      "area": "Bairro Alto",
+      "address": "Rua das Gáveas, Lisbon, Portugal",
+      "coords": "38.713040, -9.143586",
+      "what": "Bar in Bairro Alto.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mojito-company-bar",
+      "google": {
+        "query": "Mojito Company Bar, Rua das Gáveas, Lisbon, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sintra: Pena Palace",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Sintra, Lisbon, Portugal",
+      "coords": "38.787568, -9.390565",
+      "what": "Palace in Sintra, Portugal.",
+      "why": "Go to Pena Palace.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.parquesdesintra.pt/pt/parques-monumentos/parque-e-palacio-nacional-da-pena/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lisbon-sintra-pena-palace.jpg",
+          "alt": "Sintra: Pena Palace",
+          "credit": "Singa Hitam",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sintra_-_Palacio_da_Pena_(20332995770).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "sintra-pena-palace",
+      "google": {
+        "query": "Sintra: Pena Palace, Sintra, Lisbon, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q69513"
+    },
+    {
+      "name": "Ericeira",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Ericeira, Lisbon, Portugal",
+      "coords": "38.963241, -9.417080",
+      "what": "A day trip from Lisbon.",
+      "why": "An adorable beach and surf town. It has its own page on this map too.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ericeira",
+      "google": {
+        "query": "Ericeira, Ericeira, Lisbon, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1351868"
+    },
+    {
+      "name": "Costa da Caparica",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Costa de Caparica, Setúbal, Portugal",
+      "coords": "38.644517, -9.233607",
+      "what": "A day trip from Lisbon.",
+      "why": "The beach town across the river.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "costa-da-caparica",
+      "google": {
+        "query": "Costa da Caparica, Costa de Caparica, Setúbal, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q598662"
+    },
+    {
+      "name": "Cascais",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Cascais, Lisbon, Portugal",
+      "coords": "38.696892, -9.420450",
+      "what": "A day trip from Lisbon.",
+      "why": "Lovely beaches and a charming spot.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cascais",
+      "google": {
+        "query": "Cascais, Cascais, Lisbon, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q273059"
+    },
+    {
+      "name": "Évora",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Évora, Portugal",
+      "coords": "38.570774, -7.909281",
+      "what": "A day trip from Lisbon.",
+      "why": "A historic, ancient-looking city.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lisbon-evora.jpg",
+          "alt": "Évora",
+          "credit": "Kent Wang",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Templo_Romano_de_%C3%89vora_from_the_northwest_80.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "evora",
+      "google": {
+        "query": "Évora, Évora, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q179948"
+    }
+  ]
+}

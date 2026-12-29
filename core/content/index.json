@@ -1,0 +1,214 @@
+{
+  "cities": [
+    {
+      "id": "alicante",
+      "name": "Alicante",
+      "country": "Spain",
+      "countryCode": 724,
+      "lon": -0.475,
+      "lat": 38.356,
+      "status": "live",
+      "note": "",
+      "count": 40
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "countryCode": 528,
+      "lon": 4.895,
+      "lat": 52.372,
+      "status": "live",
+      "note": "",
+      "count": 57
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "country": "Spain",
+      "countryCode": 724,
+      "lon": 2.165,
+      "lat": 41.395,
+      "status": "live",
+      "note": "",
+      "count": 54
+    },
+    {
+      "id": "budapest",
+      "name": "Budapest",
+      "country": "Hungary",
+      "countryCode": 348,
+      "lon": 19.055,
+      "lat": 47.503,
+      "status": "live",
+      "note": "",
+      "count": 44
+    },
+    {
+      "id": "edinburgh",
+      "name": "Edinburgh",
+      "country": "United Kingdom",
+      "countryCode": 826,
+      "lon": -3.195,
+      "lat": 55.95,
+      "status": "live",
+      "note": "",
+      "count": 55
+    },
+    {
+      "id": "ericeira",
+      "name": "Ericeira",
+      "country": "Portugal",
+      "countryCode": 620,
+      "lon": -9.417,
+      "lat": 38.972,
+      "status": "live",
+      "note": "Surf town",
+      "count": 30
+    },
+    {
+      "id": "granada",
+      "name": "Granada",
+      "country": "Spain",
+      "countryCode": 724,
+      "lon": -3.592,
+      "lat": 37.177,
+      "status": "live",
+      "note": "",
+      "count": 36
+    },
+    {
+      "id": "krakow",
+      "name": "Krakow",
+      "country": "Poland",
+      "countryCode": 616,
+      "lon": 19.945,
+      "lat": 50.057,
+      "status": "live",
+      "note": "",
+      "count": 52
+    },
+    {
+      "id": "lagos",
+      "name": "Lagos",
+      "country": "Portugal",
+      "countryCode": 620,
+      "lon": -8.674,
+      "lat": 37.102,
+      "status": "live",
+      "note": "Surf and cliffs",
+      "count": 45
+    },
+    {
+      "id": "lisbon",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "countryCode": 620,
+      "lon": -9.1393,
+      "lat": 38.7223,
+      "status": "live",
+      "note": "Second home",
+      "count": 69
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "country": "United Kingdom",
+      "countryCode": 826,
+      "lon": -0.125,
+      "lat": 51.513,
+      "status": "live",
+      "note": "",
+      "count": 66
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "country": "Spain",
+      "countryCode": 724,
+      "lon": -3.7,
+      "lat": 40.418,
+      "status": "live",
+      "note": "",
+      "count": 54
+    },
+    {
+      "id": "malaga",
+      "name": "Málaga",
+      "country": "Spain",
+      "countryCode": 724,
+      "lon": -4.42,
+      "lat": 36.72,
+      "status": "live",
+      "note": "",
+      "count": 42
+    },
+    {
+      "id": "porto",
+      "name": "Porto",
+      "country": "Portugal",
+      "countryCode": 620,
+      "lon": -8.615,
+      "lat": 41.148,
+      "status": "live",
+      "note": "",
+      "count": 50
+    },
+    {
+      "id": "prague",
+      "name": "Prague",
+      "country": "Czechia",
+      "countryCode": 203,
+      "lon": 14.425,
+      "lat": 50.083,
+      "status": "live",
+      "note": "",
+      "count": 46
+    },
+    {
+      "id": "seville",
+      "name": "Seville",
+      "country": "Spain",
+      "countryCode": 724,
+      "lon": -5.993,
+      "lat": 37.388,
+      "status": "live",
+      "note": "",
+      "count": 43
+    },
+    {
+      "id": "stockholm",
+      "name": "Stockholm",
+      "country": "Sweden",
+      "countryCode": 752,
+      "lon": 18.07,
+      "lat": 59.325,
+      "status": "live",
+      "note": "",
+      "count": 55
+    },
+    {
+      "id": "toronto",
+      "name": "Toronto",
+      "country": "Canada",
+      "countryCode": 124,
+      "lon": -79.3832,
+      "lat": 43.6532,
+      "status": "live",
+      "note": "Home base",
+      "count": 14
+    },
+    {
+      "id": "venice",
+      "name": "Venice",
+      "country": "Italy",
+      "countryCode": 380,
+      "lon": 12.335,
+      "lat": 45.437,
+      "status": "live",
+      "note": "",
+      "count": 36
+    }
+  ],
+  "notes": []
+}

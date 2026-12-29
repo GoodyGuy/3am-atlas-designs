@@ -1,0 +1,504 @@
+{
+  "name": "Toronto",
+  "country": "Canada",
+  "status": "live",
+  "note": "Home base",
+  "blurb": "Home base. A city of neighbourhoods, each with its own main street and its own food.",
+  "centre": "43.6532, -79.3832",
+  "places": [
+    {
+      "name": "The Planet Traveler Hostel",
+      "cat": "stay",
+      "area": "Kensington",
+      "address": "357 College Street, Toronto, ON M5T 1S5, Canada",
+      "coords": "43.657006, -79.403603",
+      "what": "A hostel in a century-old building on College Street, on the northern edge of Kensington Market, with a rooftop patio and skyline views. It bills itself as Toronto’s greenest hostel and has solar panels.",
+      "why": "Sample note. Best location for eating your way around the west end.",
+      "whyIsSample": true,
+      "price": "$",
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.theplanettraveler.com/",
+      "affiliate": {
+        "url": "https://www.theplanettraveler.com/",
+        "isSample": true
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/planet-traveler-1.jpg",
+          "alt": "Dorm room with bunk beds at the Planet Traveler Hostel",
+          "credit": "Daniel (daniel0685)",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Planet_Traveler_Hostel_in_Toronto_(54586286551).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "planet-traveler",
+      "google": {
+        "query": "The Planet Traveler Hostel, 357 College Street, Toronto, ON"
+      },
+      "whatSource": "https://www.theplanettraveler.com/"
+    },
+    {
+      "name": "The Only Backpacker’s Inn",
+      "cat": "stay",
+      "area": "Danforth",
+      "address": "972 Danforth Avenue, Toronto, ON M4J 1L9, Canada",
+      "coords": "43.680455, -79.33792",
+      "what": "A backpacker hostel above The Only Café on the Danforth, steps from Donlands subway station. Downstairs are an espresso bar and a pub stocking more than 200 beers, both open to the public.",
+      "why": "Sample note. Quieter side of town, still fifteen minutes from downtown by subway.",
+      "whyIsSample": true,
+      "price": "$",
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.theonlyinn.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/only-backpackers-inn-1.jpg",
+          "alt": "Street front of The Only Café and Backpacker's Inn on Danforth",
+          "credit": "Peter Broster",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Only_Backpacker%27s_Inn.jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/only-backpackers-inn-2.jpg",
+          "alt": "Back patio of The Only Café below the hostel",
+          "credit": "alljengi",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Only_Cafe,_Danforth_Avenue,_Toronto,_Canada,_May_2014_(14143580428).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "only-backpackers-inn",
+      "google": {
+        "query": "The Only Backpacker’s Inn, 966 Danforth Avenue, Toronto, ON"
+      },
+      "whatSource": "https://www.theonlyinn.com/"
+    },
+    {
+      "name": "St. Lawrence Market",
+      "cat": "eat",
+      "area": "Old Town",
+      "address": "93 Front Street East, Toronto, ON M5E 1C3, Canada",
+      "coords": "43.648739, -79.371574",
+      "what": "A two-level food market running since 1803: butchers, bakers, cheese counters and the peameal bacon sandwich.",
+      "why": "Sample note. Closed Mondays. Saturday morning is the full experience.",
+      "whyIsSample": true,
+      "price": "$$",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.stlawrencemarket.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/st-lawrence-market-1.jpg",
+          "alt": "St. Lawrence Market",
+          "credit": "Canmenwalker",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:St_Lawerence_South_Market_Exterior_202112.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "st-lawrence-market",
+      "google": {
+        "query": "St. Lawrence Market, 93 Front Street East, Toronto, ON"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/St._Lawrence_Market"
+    },
+    {
+      "name": "Kensington Market",
+      "cat": "eat",
+      "area": "Kensington",
+      "address": "Kensington Avenue at Baldwin Street, Toronto, ON, Canada",
+      "coords": "43.655214, -79.40226",
+      "what": "A few blocks of vintage shops, produce stands and food counters from every corner of the world.",
+      "why": "Sample note. Come hungry and graze. Pedestrian Sundays run in summer.",
+      "whyIsSample": true,
+      "price": "$",
+      "when": "afternoon",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/kensington-market-1.jpg",
+          "alt": "Kensington Market",
+          "credit": "Arild Vågen",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kensington_Market_Toronto_August_2017_01.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "kensington-market",
+      "google": {
+        "query": "Kensington Market, Kensington Avenue at Baldwin Street, Toronto, ON"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/Kensington_Market"
+    },
+    {
+      "name": "Pai Northern Thai Kitchen",
+      "cat": "eat",
+      "area": "Entertainment District",
+      "address": "18 Duncan Street, Toronto, ON M5H 3G8, Canada",
+      "coords": "43.647835, -79.388714",
+      "what": "A busy lower-level dining room on Duncan Street serving northern Thai cooking from chef Nuit Regular, open since 2014. Khao soi and pad thai are among its best-known dishes.",
+      "why": "Sample note. Book ahead or expect a wait. Order the khao soi.",
+      "whyIsSample": true,
+      "price": "$$",
+      "when": "evening",
+      "mins": 80,
+      "website": "https://www.paitoronto.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/pai-1.jpg",
+          "alt": "Curry noodle bowl on a candlelit table at Pai",
+          "credit": "Tibor Kovacs",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/67642540@N05/32053780290",
+          "from": "Flickr"
+        },
+        {
+          "src": "../core/img/places/pai-2.jpg",
+          "alt": "Pai's brick building and sidewalk patio on Duncan Street",
+          "credit": "Jeff Hitchcock (cropped)",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Adelaide_Street_West_%26_Duncan_Street_(37601077655).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "pai",
+      "google": {
+        "query": "Pai Northern Thai Kitchen, 18 Duncan Street, Toronto, ON"
+      },
+      "whatSource": "https://guide.michelin.com/en/ontario/toronto/restaurant/pai"
+    },
+    {
+      "name": "CN Tower",
+      "cat": "do",
+      "area": "Downtown",
+      "address": "290 Bremner Boulevard, Toronto, ON M5V 3L9, Canada",
+      "coords": "43.642564, -79.387087",
+      "what": "The 553-metre tower that defines the skyline, with a glass floor and an outdoor edge walk.",
+      "why": "Sample note. Go late afternoon and stay for the lights coming on.",
+      "whyIsSample": true,
+      "price": "$$$",
+      "when": "afternoon",
+      "mins": 90,
+      "website": "https://www.cntower.ca/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/cn-tower-1.jpg",
+          "alt": "CN Tower",
+          "credit": "Wladyslaw",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Toronto_Harbourfront7.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cn-tower",
+      "google": {
+        "query": "CN Tower, 290 Bremner Boulevard, Toronto, ON"
+      },
+      "whatSource": "https://www.cntower.ca/explore-the-tower"
+    },
+    {
+      "name": "Distillery District",
+      "cat": "do",
+      "area": "Old Town",
+      "address": "55 Mill Street, Toronto, ON, Canada",
+      "coords": "43.650328, -79.3592",
+      "what": "A pedestrian-only quarter of brick-paved lanes and more than forty Victorian industrial buildings, once the Gooderham and Worts distillery, now holding galleries, shops, restaurants and patios.",
+      "why": "Sample note. Best in the evening, and at the winter market in December.",
+      "whyIsSample": true,
+      "price": "Free",
+      "when": "afternoon",
+      "mins": 90,
+      "website": "https://www.thedistillerydistrict.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/distillery-district-1.jpg",
+          "alt": "Distillery District",
+          "credit": "Geo Swan, stitched by Marku1988",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gooderham.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "distillery-district",
+      "google": {
+        "query": "Distillery District, 55 Mill Street, Toronto, ON"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/Distillery_District"
+    },
+    {
+      "name": "Royal Ontario Museum",
+      "cat": "do",
+      "area": "Yorkville",
+      "address": "100 Queens Park, Toronto, ON M5S 2C6, Canada",
+      "coords": "43.667656, -79.394699",
+      "what": "Canada’s largest museum: dinosaurs, world cultures and a crystal-shaped extension bursting out of the old building.",
+      "why": "Sample note. A good rainy-day plan. The dinosaur floor is the highlight.",
+      "whyIsSample": true,
+      "price": "$$",
+      "when": "morning",
+      "mins": 120,
+      "website": "https://www.rom.on.ca/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/rom-1.jpg",
+          "alt": "Royal Ontario Museum",
+          "credit": "Maksim Sokolov (Maxergon)",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Royal_Ontario_Museum_in_Fall_2021.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "rom",
+      "google": {
+        "query": "Royal Ontario Museum, 100 Queens Park, Toronto, ON"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/Royal_Ontario_Museum"
+    },
+    {
+      "name": "Toronto Islands ferry",
+      "cat": "do",
+      "area": "Harbourfront",
+      "address": "9 Queens Quay West, Toronto, ON M5J 2H3, Canada",
+      "coords": "43.640363, -79.375077",
+      "what": "A ferry ride of about 15 minutes from the Jack Layton Ferry Terminal to islands closed to public cars, with beaches, cycling paths and a wide view back at the downtown skyline.",
+      "why": "Sample note. Rent a bike on the island. Summer weekends, buy ferry tickets online first.",
+      "whyIsSample": true,
+      "price": "$",
+      "when": "morning",
+      "mins": 180,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/toronto-islands-1.jpg",
+          "alt": "Toronto Islands",
+          "credit": "JK Liu",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Toronto_Islands_2025-05-08.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "toronto-islands",
+      "google": {
+        "query": "Toronto Islands ferry, 9 Queens Quay West, Toronto, ON"
+      },
+      "whatSource": "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/ferry-routes-schedules/"
+    },
+    {
+      "name": "Art Gallery of Ontario",
+      "cat": "do",
+      "area": "Chinatown",
+      "address": "317 Dundas Street West, Toronto, ON M5T 1G4, Canada",
+      "coords": "43.653613, -79.39278",
+      "what": "A major art museum with a Frank Gehry timber-and-glass front and a strong Canadian collection.",
+      "why": "Sample note. Free on Wednesday evenings, which is also when it is busiest.",
+      "whyIsSample": true,
+      "price": "$$",
+      "when": "afternoon",
+      "mins": 110,
+      "website": "https://ago.ca/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/ago-1.jpg",
+          "alt": "Art Gallery of Ontario",
+          "credit": "Canmenwalker",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Art_Gallery_of_Ontario_2023.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "ago",
+      "google": {
+        "query": "Art Gallery of Ontario, 317 Dundas Street West, Toronto, ON"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/Art_Gallery_of_Ontario"
+    },
+    {
+      "name": "Graffiti Alley",
+      "cat": "do",
+      "area": "Queen West",
+      "address": "Rush Lane, south of Queen Street West, Toronto, ON M5V 2E5, Canada",
+      "coords": "43.64803, -79.397923",
+      "what": "Rush Lane, a back lane running three blocks from Spadina Avenue to Portland Street just south of Queen Street West, covered wall to wall in murals and street art.",
+      "why": "Sample note. Ten minutes on foot from Kensington. Good photos, zero cost.",
+      "whyIsSample": true,
+      "price": "Free",
+      "when": "afternoon",
+      "mins": 30,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/graffiti-alley-1.jpg",
+          "alt": "Graffiti Alley lined with murals on both sides",
+          "credit": "Another Believer",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Graffiti_Alley,_Toronto,_2023.jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/graffiti-alley-2.jpg",
+          "alt": "Graffiti Alley looking east from Augusta Avenue",
+          "credit": "Jeff Hitchcock",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Graffiti_Alley_(24203126611).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "graffiti-alley",
+      "google": {
+        "query": "Graffiti Alley, Rush Lane, south of Queen Street West, Toronto, ON"
+      },
+      "whatSource": "https://en.wikipedia.org/wiki/Graffiti_Alley,_Toronto"
+    },
+    {
+      "name": "Bellwoods Brewery",
+      "cat": "drink",
+      "area": "Ossington",
+      "address": "124 Ossington Avenue, Toronto, ON M6J 2Z5, Canada",
+      "coords": "43.647033, -79.420176",
+      "what": "The original Bellwoods brewpub, open since 2012: a small-batch brewery and restaurant behind a white picket fence on Ossington Avenue, with a patio and a rotating beer list.",
+      "why": "Sample note. The patio fills fast on a warm evening. Start the Ossington night here.",
+      "whyIsSample": true,
+      "price": "$$",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://bellwoodsbrewery.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/bellwoods-brewery-2.jpg",
+          "alt": "Bellwoods beer bottles and glasses on a shelf at the brewery",
+          "credit": "Jason Baker",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/24741597@N00/9027318261",
+          "from": "Flickr"
+        },
+        {
+          "src": "../core/img/places/bellwoods-brewery-1.jpg",
+          "alt": "Bellwoods Brewery sign and fenced patio on Ossington Avenue",
+          "credit": "Jason Baker",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bellwoods_Brewery,_Toronto_(9029543794).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "bellwoods-brewery",
+      "google": {
+        "query": "Bellwoods Brewery, 124 Ossington Avenue, Toronto, ON"
+      },
+      "whatSource": "https://bellwoodsbrewery.com/pages/brewpub"
+    },
+    {
+      "name": "Bar Raval",
+      "cat": "drink",
+      "area": "Little Italy",
+      "address": "505 College Street, Toronto, ON M6J 2J3, Canada",
+      "coords": "43.655831, -79.409924",
+      "what": "A Spanish pintxos and cocktail bar opened in 2015 by chef Grant van Gameren, in a room wrapped in curved, carved mahogany. It takes walk-ins only.",
+      "why": "Sample note. No reservations. Go for one drink just to see the room.",
+      "whyIsSample": true,
+      "price": "$$",
+      "when": "night",
+      "mins": 75,
+      "website": "https://thisisbarraval.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/bar-raval-1.jpg",
+          "alt": "Carved mahogany bar and pressed-tin ceiling inside Bar Raval",
+          "credit": "daryl_mitchell",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/49169223@N00/52654544189",
+          "from": "Flickr"
+        },
+        {
+          "src": "../core/img/places/bar-raval-2.jpg",
+          "alt": "Curved mahogany arches around the bar at Bar Raval",
+          "credit": "daryl_mitchell",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/49169223@N00/52653776122",
+          "from": "Flickr"
+        }
+      ],
+      "id": "bar-raval",
+      "google": {
+        "query": "Bar Raval, 505 College Street, Toronto, ON"
+      },
+      "whatSource": "https://guide.michelin.com/en/ontario/toronto/restaurant/bar-raval"
+    },
+    {
+      "name": "The Rooftop at The Broadview Hotel",
+      "cat": "drink",
+      "area": "Riverside",
+      "address": "106 Broadview Avenue, Toronto, ON M4M 2G1, Canada",
+      "coords": "43.659047, -79.350125",
+      "what": "The rooftop restaurant and bar of the Broadview Hotel, an 1893 red-brick building at Queen and Broadview. A 360-degree glass facade and an outdoor terrace give views across to the downtown skyline.",
+      "why": "Sample note. The skyline view at sunset. Reserve for weekends.",
+      "whyIsSample": true,
+      "price": "$$$",
+      "when": "sunset",
+      "mins": 75,
+      "website": "https://www.thebroadviewhotel.ca/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/broadview-rooftop-1.jpg",
+          "alt": "Glass-roofed dining room of The Rooftop at the Broadview Hotel",
+          "credit": "Canmenwalker",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Broadview_Hotel_The_Rooftop_2025.jpg",
+          "from": "Wikimedia Commons"
+        },
+        {
+          "src": "../core/img/places/broadview-rooftop-2.jpg",
+          "alt": "Broadview Hotel exterior with two streetcars passing",
+          "credit": "ΙΣΧΣΝΙΚΑ-888",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Broadview_Hotel_(Toronto)_2019_with_504_Streetcars.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "broadview-rooftop",
+      "google": {
+        "query": "The Rooftop at The Broadview Hotel, 106 Broadview Avenue, Toronto, ON"
+      },
+      "whatSource": "https://www.thebroadviewhotel.ca/the-rooftop/"
+    }
+  ]
+}

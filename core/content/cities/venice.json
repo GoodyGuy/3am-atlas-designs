@@ -1,0 +1,870 @@
+{
+  "name": "Venice",
+  "country": "Italy",
+  "status": "live",
+  "note": "",
+  "blurb": "Cicchetti, spritz and quiet canals away from the crowds.",
+  "centre": "45.4370, 12.3350",
+  "places": [
+    {
+      "name": "Anda Venice Hostel",
+      "cat": "stay",
+      "area": "Marghera",
+      "address": "Via Ortigara 10, 30171 Venice, Italy",
+      "coords": "45.483337, 12.233114",
+      "what": "Hostel in Marghera.",
+      "why": "Turns into a club most nights, with different events like karaoke.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "anda-venice-hostel",
+      "google": {
+        "query": "Anda Venice Hostel, Via Ortigara 10, 30171 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "2€ gondola (Santa Sofia traghetto)",
+      "cat": "do",
+      "area": "Cannaregio",
+      "address": "Campo Santa Sofia, Venice, Italy",
+      "coords": "45.440647, 12.334738",
+      "what": "Gondola ferry across the Grand Canal.",
+      "why": "Take the 2€ gondola across the Grand Canal.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-2-gondola-santa-sofia-traghetto.jpg",
+          "alt": "2€ gondola (Santa Sofia traghetto)",
+          "credit": "Didier Descouens",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Campo_Santa_Sofia_(Venice).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "2-gondola-santa-sofia-traghetto",
+      "google": {
+        "query": "2€ gondola (Santa Sofia traghetto), Campo Santa Sofia, Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q56514108"
+    },
+    {
+      "name": "Bacareto da Lele",
+      "cat": "eat",
+      "area": "Santa Croce",
+      "address": "Santa Croce 183, 30135 Venice, Italy",
+      "coords": "45.437550, 12.321255",
+      "what": "Pub in Santa Croce.",
+      "why": "Near the station, for tiny sandwiches and wine for a couple of euros.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bacareto-da-lele",
+      "google": {
+        "query": "Bacareto da Lele, Santa Croce 183, 30135 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Fondamenta della Misericordia",
+      "cat": "drink",
+      "area": "Cannaregio",
+      "address": "Fondamenta de la Misericordia, Venice, Italy",
+      "coords": "45.443194, 12.334335",
+      "what": "Bar in Cannaregio.",
+      "why": "Bar hop here. Venetians do aperitivo, not clubbing: a spritz and cicchetti standing outside a bacaro.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "fondamenta-della-misericordia",
+      "google": {
+        "query": "Fondamenta della Misericordia, Fondamenta de la Misericordia, Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Libreria Acqua Alta",
+      "cat": "do",
+      "area": "Castello",
+      "address": "Calle Longa Santa Maria Formosa 5176b, 30122 Venice, Italy",
+      "coords": "45.438056, 12.342269",
+      "what": "Bookshop with books piled in bathtubs and a gondola.",
+      "why": "The bookshop with books stacked in a gondola. Viral on TikTok.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.libreriacqualta.it",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "libreria-acqua-alta",
+      "google": {
+        "query": "Libreria Acqua Alta, Calle Longa Santa Maria Formosa 5176b, 30122 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pasticceria Tonolo",
+      "cat": "eat",
+      "area": "Dorsoduro",
+      "address": "Calle San Pantalon 3764, 30123 Venice, Italy",
+      "coords": "45.435921, 12.325179",
+      "what": "Pastry shop in Dorsoduro.",
+      "why": "The famous cream puffs, packed with locals.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pasticceria-tonolo",
+      "google": {
+        "query": "Pasticceria Tonolo, Calle San Pantalon 3764, 30123 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gelateria Nico",
+      "cat": "eat",
+      "area": "Dorsoduro",
+      "address": "Fondamenta Zattere al Ponte Longo 922, 30123 Venice, Italy",
+      "coords": "45.429609, 12.326144",
+      "what": "Ice cream shop in Dorsoduro.",
+      "why": "On the Zattere, for gianduiotto. Serving since 1937.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.gelaterianico.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gelateria-nico",
+      "google": {
+        "query": "Gelateria Nico, Fondamenta Zattere al Ponte Longo 922, 30123 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dal Moro's",
+      "cat": "eat",
+      "area": "San Marco",
+      "address": "Calle de la Casseleria 5324, 30122 Venice, Italy",
+      "coords": "45.436193, 12.339795",
+      "what": "Italian restaurant in San Marco.",
+      "why": "Fresh pasta in a takeaway box. Viral on TikTok.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "http://dalmorosfreshpastatogo.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dal-moros",
+      "google": {
+        "query": "Dal Moro's, Calle de la Casseleria 5324, 30122 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Scala Contarini del Bovolo",
+      "cat": "do",
+      "area": "San Marco",
+      "address": "Corte Contarini del Bovolo, Venice, Italy",
+      "coords": "45.434810, 12.334546",
+      "what": "Spiral staircase tower with a view.",
+      "why": "A hidden spiral staircase.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "scala-contarini-del-bovolo",
+      "google": {
+        "query": "Scala Contarini del Bovolo, Corte Contarini del Bovolo, Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Antico Forno",
+      "cat": "eat",
+      "area": "San Polo",
+      "address": "San Polo 973, 30125 Venice, Italy",
+      "coords": "45.438167, 12.333531",
+      "what": "Restaurant in San Polo.",
+      "why": "Near the Rialto, for pizza by the slice.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "antico-forno",
+      "google": {
+        "query": "Antico Forno, San Polo 973, 30125 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Vino Vero",
+      "cat": "drink",
+      "area": "Cannaregio",
+      "address": "Cannaregio 2497, 30121 Venice, Italy",
+      "coords": "45.444049, 12.333091",
+      "what": "Bar in Cannaregio.",
+      "why": "A canal-side natural wine bar full of Venetians at 7pm.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://vinovero.wine/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "vino-vero",
+      "google": {
+        "query": "Vino Vero, Cannaregio 2497, 30121 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Rialto Market",
+      "cat": "do",
+      "area": "San Polo",
+      "address": "Campo della Pescaria, Venice, Italy",
+      "coords": "45.439594, 12.334576",
+      "what": "Market in San Polo.",
+      "why": "Go in the morning, then have cicchetti in the stalls around it.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-rialto-market.jpg",
+          "alt": "Rialto Market",
+          "credit": "Deror avi",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:CDP_IMG_4092.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "rialto-market",
+      "google": {
+        "query": "Rialto Market, Campo della Pescaria, Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1921148"
+    },
+    {
+      "name": "Rosa Salva",
+      "cat": "eat",
+      "area": "San Marco",
+      "address": "Calle Fiubera 950, 30124 Venice, Italy",
+      "coords": "45.435222, 12.337831",
+      "what": "Café in San Marco.",
+      "why": "The most renowned pastry shop in the city. The best fritole (Venetian doughnuts) during Carnival.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://shop.rosasalva.it/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "rosa-salva",
+      "google": {
+        "query": "Rosa Salva, Calle Fiubera 950, 30124 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Suso",
+      "cat": "eat",
+      "area": "San Marco",
+      "address": "Sotoportego de la Bissa, Venice, Italy",
+      "coords": "45.437806, 12.336977",
+      "what": "Sweet treats in San Marco.",
+      "why": "Near the Rialto, for gelato.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "suso",
+      "google": {
+        "query": "Suso, Sotoportego de la Bissa, Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Osteria al Squero",
+      "cat": "eat",
+      "area": "Dorsoduro",
+      "address": "Fondamenta Nani, Venice, Italy",
+      "coords": "45.430092, 12.326178",
+      "what": "Restaurant in Dorsoduro.",
+      "why": "Cicchetti by the gondola yard.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "osteria-al-squero",
+      "google": {
+        "query": "Osteria al Squero, Fondamenta Nani, Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "St Mark's Basilica",
+      "cat": "do",
+      "area": "San Marco",
+      "address": "Piazzetta San Marco, Venice, Italy",
+      "coords": "45.434555, 12.339837",
+      "what": "Church in Venice, Italy.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.basilicasanmarco.it/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-st-marks-basilica.jpg",
+          "alt": "St Mark's Basilica",
+          "credit": "Nino Barbieri",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Venice_-_St._Marc%27s_Basilica_01.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "st-marks-basilica",
+      "google": {
+        "query": "St Mark's Basilica, Piazzetta San Marco, Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q172988"
+    },
+    {
+      "name": "Ca' d'Oro alla Vedova",
+      "cat": "eat",
+      "area": "Cannaregio",
+      "address": "Calle del Pistor 3912, 30121 Venice, Italy",
+      "coords": "45.441372, 12.334552",
+      "what": "Restaurant in Cannaregio.",
+      "why": "The famous meatballs.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ca-doro-alla-vedova",
+      "google": {
+        "query": "Ca' d'Oro alla Vedova, Calle del Pistor 3912, 30121 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Al Timon",
+      "cat": "drink",
+      "area": "Cannaregio",
+      "address": "Fondamenta dei Ormesini 2754, 30121 Venice, Italy",
+      "coords": "45.445561, 12.328437",
+      "what": "Bar in Cannaregio.",
+      "why": "On Misericordia, with seats on a boat moored outside.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "al-timon",
+      "google": {
+        "query": "Al Timon, Fondamenta dei Ormesini 2754, 30121 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Doge's Palace",
+      "cat": "do",
+      "area": "San Marco",
+      "address": "Piazzetta San Marco, Venice, Italy",
+      "coords": "45.434213, 12.340337",
+      "what": "Palace in Venice, Italy.",
+      "why": "Book the Secret Itineraries tour.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-doges-palace.jpg",
+          "alt": "Doge's Palace",
+          "credit": "Didier Descouens",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:(Venice)_Doge%27s_Palace_facing_the_sea.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "doges-palace",
+      "google": {
+        "query": "Doge's Palace, Piazzetta San Marco, Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q189883"
+    },
+    {
+      "name": "Torrefazione Cannaregio",
+      "cat": "eat",
+      "area": "Cannaregio",
+      "address": "Fondamenta degli Ormesini 2804, 30121 Venice, Italy",
+      "coords": "45.445709, 12.327864",
+      "what": "Café in Cannaregio.",
+      "why": "A local coffee roaster.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "torrefazione-cannaregio",
+      "google": {
+        "query": "Torrefazione Cannaregio, Fondamenta degli Ormesini 2804, 30121 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Squero di San Trovaso",
+      "cat": "do",
+      "area": "Dorsoduro",
+      "address": "Campo San Trovaso 1097, 30123 Venice, Italy",
+      "coords": "45.430339, 12.325862",
+      "what": "Traditional boatyard complex for building gondolas in Venice, Italy.",
+      "why": "A working gondola repair yard.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "http://www.squerosantrovaso.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-squero-di-san-trovaso.jpg",
+          "alt": "Squero di San Trovaso",
+          "credit": "Jorge Franganillo",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Venezia_-_Dorsoduro_-_Squero_di_San_Trovaso.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "squero-di-san-trovaso",
+      "google": {
+        "query": "Squero di San Trovaso, Campo San Trovaso 1097, 30123 Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q741242"
+    },
+    {
+      "name": "Cantine del Vino già Schiavi",
+      "cat": "drink",
+      "area": "Dorsoduro",
+      "address": "Fondamenta Nani 992, 30123 Venice, Italy",
+      "coords": "45.430898, 12.326667",
+      "what": "Bar in Dorsoduro.",
+      "why": "A family bacaro since 1944. Stand on the bridge with your crostini, across from the gondola repair yard.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.cantinaschiavi.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cantine-del-vino-gia-schiavi",
+      "google": {
+        "query": "Cantine del Vino già Schiavi, Fondamenta Nani 992, 30123 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Jewish Ghetto",
+      "cat": "do",
+      "area": "Cannaregio",
+      "address": "Campo de Gheto Novo, Venice, Italy",
+      "coords": "45.445386, 12.327238",
+      "what": "",
+      "why": "The world's oldest.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-jewish-ghetto",
+      "google": {
+        "query": "The Jewish Ghetto, Campo de Gheto Novo, Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dal Nono Colussi",
+      "cat": "eat",
+      "area": "Dorsoduro",
+      "address": "Calle Lunga de San Barnaba, Venice, Italy",
+      "coords": "45.432669, 12.323792",
+      "what": "Pastry shop in Dorsoduro.",
+      "why": "Focaccia veneziana (a sweet bread) and fried kraffen.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dal-nono-colussi",
+      "google": {
+        "query": "Dal Nono Colussi, Calle Lunga de San Barnaba, Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Peggy Guggenheim Collection",
+      "cat": "do",
+      "area": "Dorsoduro",
+      "address": "Corte Venier dai Leoni, Venice, Italy",
+      "coords": "45.430802, 12.331541",
+      "what": "Modern art museum on the Grand Canal in Venice.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.guggenheim-venice.it/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-peggy-guggenheim-collection.jpg",
+          "alt": "Peggy Guggenheim Collection",
+          "credit": "Abxbay",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pal_Venier_dei_Leone.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "peggy-guggenheim-collection",
+      "google": {
+        "query": "Peggy Guggenheim Collection, Corte Venier dai Leoni, Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1049033"
+    },
+    {
+      "name": "Cantina Do Mori",
+      "cat": "drink",
+      "area": "San Polo",
+      "address": "San Polo 429, 30125 Venice, Italy",
+      "coords": "45.438956, 12.333963",
+      "what": "Bar in San Polo.",
+      "why": "Near the Rialto. Said to date from 1462, and a Casanova favourite.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cantina-do-mori",
+      "google": {
+        "query": "Cantina Do Mori, San Polo 429, 30125 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "San Giorgio Maggiore bell tower",
+      "cat": "do",
+      "area": "Isola San Giorgio",
+      "address": "San Giorgio, Venice, Italy",
+      "coords": "45.429367, 12.343307",
+      "what": "Basilica on the Island of San Giorgio Maggiore in Venice.",
+      "why": "A better view than St Mark's. A short boat ride.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-san-giorgio-maggiore-bell-tower.jpg",
+          "alt": "San Giorgio Maggiore bell tower",
+          "credit": "Didier Descouens",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Giorgio_Maggiore_(Venice).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "san-giorgio-maggiore-bell-tower",
+      "google": {
+        "query": "San Giorgio Maggiore bell tower, San Giorgio, Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q713558"
+    },
+    {
+      "name": "Caffè Florian",
+      "cat": "eat",
+      "area": "San Marco",
+      "address": "Piazza San Marco 57, 30124 Venice, Italy",
+      "coords": "45.433601, 12.338283",
+      "what": "Café in San Marco.",
+      "why": "On St Mark's Square. The oldest café in Italy. Pricey, so stand at the back bar.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.caffeflorian.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "caffe-florian",
+      "google": {
+        "query": "Caffè Florian, Piazza San Marco 57, 30124 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Zattere",
+      "cat": "do",
+      "area": "Dorsoduro",
+      "address": "Fondamenta Zattere al Ponte Longo, Venice, Italy",
+      "coords": "45.430231, 12.323229",
+      "what": "",
+      "why": "Watch the sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "zattere",
+      "google": {
+        "query": "Zattere, Fondamenta Zattere al Ponte Longo, Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "MQ10",
+      "cat": "drink",
+      "area": "Cannaregio",
+      "address": "Cannaregio 1020, 30121 Venice, Italy",
+      "coords": "45.445143, 12.322613",
+      "what": "Bar in Cannaregio.",
+      "why": "A canal-side aperitivo in the sun.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mq10",
+      "google": {
+        "query": "MQ10, Cannaregio 1020, 30121 Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Punta della Dogana",
+      "cat": "do",
+      "area": "Dorsoduro",
+      "address": "Fondamenta Salute, Venice, Italy",
+      "coords": "45.430718, 12.336271",
+      "what": "Art museum in the old customs house.",
+      "why": "Watch the sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "website": "https://www.pinaultcollection.com/palazzograssi/en",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-punta-della-dogana.jpg",
+          "alt": "Punta della Dogana",
+          "credit": "Jean-Pol GRANDMONT",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:0_Venise,_Canal_della_Giudecca,_Dogana,_Santa._Maria_della_Salute_et_Canal_Grande.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "punta-della-dogana",
+      "google": {
+        "query": "Punta della Dogana, Fondamenta Salute, Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2931413"
+    },
+    {
+      "name": "Campo Santa Margherita",
+      "cat": "drink",
+      "area": "Dorsoduro",
+      "address": "Campo Santa Margherita, Venice, Italy",
+      "coords": "45.434305, 12.323448",
+      "what": "Square in Dorsoduro.",
+      "why": "The student square that stays lively late. Order a Spritz al Select, the Venetian version.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-campo-santa-margherita.jpg",
+          "alt": "Campo Santa Margherita",
+          "credit": "Didier Descouens",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Campo_Santa_Margherita_(Venice).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "campo-santa-margherita",
+      "google": {
+        "query": "Campo Santa Margherita, Campo Santa Margherita, Venice, Italy"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Burano",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Burano, Venice, Italy",
+      "coords": "45.485356, 12.417538",
+      "what": "Island in the Venetian Lagoon, Italy.",
+      "why": "The island of brightly painted houses. Have lunch at Trattoria da Romano.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-burano.jpg",
+          "alt": "Burano",
+          "credit": "Kasa Fue",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Burano_Vendig_Aug_2021_4.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "burano",
+      "google": {
+        "query": "Burano, Burano, Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q52439"
+    },
+    {
+      "name": "Murano",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Murano, Venice, Italy",
+      "coords": "45.458460, 12.352971",
+      "what": "Series of islands in the Venetian Lagoon, Italy.",
+      "why": "Glassblowing.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-murano.jpg",
+          "alt": "Murano",
+          "credit": "Anton Nosik",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Venice_2013,_Anton_Nossik,_009.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "murano",
+      "google": {
+        "query": "Murano, Murano, Venice, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q52437"
+    },
+    {
+      "name": "Lido",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Lido, Venezia, Italy",
+      "coords": "45.416459, 12.370612",
+      "what": "Settlement on island Lido de Venezia.",
+      "why": "The beach island.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lido",
+      "google": {
+        "query": "Lido, Lido, Venezia, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q18503363"
+    },
+    {
+      "name": "Verona",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Verona, Italy",
+      "coords": "45.442498, 10.985738",
+      "what": "City west of Venice.",
+      "why": "Romeo and Juliet's city.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/venice-verona.jpg",
+          "alt": "Verona",
+          "credit": "Andrea Bertozzi",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Loggia_del_Consiglio.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "verona",
+      "google": {
+        "query": "Verona, Verona, Italy"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q16314"
+    }
+  ]
+}

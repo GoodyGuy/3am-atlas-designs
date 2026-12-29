@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" class="home">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option 6: The 3AM Atlas | Mady's travel map</title>
+<meta name="description" content="Spin the globe, pick a city, and see every hostel, restaurant and day trip Mady recommends, pinned on a map you can explore.">
+<meta name="theme-color" content="#FFB53E">
+<link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../core/css/base.css">
+<link rel="stylesheet" href="../core/css/scene.css">
+<link rel="stylesheet" href="../core/css/home.css">
+<link rel="stylesheet" href="../core/css/adapter.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t6">
+<div id="app" class="app state-world">
+  <div class="sky"></div>
+  <canvas id="globe" aria-label="A globe you can drag to spin. City pins open that city's map." role="img"></canvas>
+  <div class="grip" aria-hidden="true"></div>
+  <div class="orbit" aria-hidden="true"></div>
+  <div id="citymap" aria-label="Street map"></div>
+  <div class="hills"></div>
+  <div class="markers"></div>
+
+  <header class="top"></header>
+
+  <main class="hero">
+    <button class="who" type="button" data-to="meet"><img src="../core/img/mady.jpg" alt="" width="46" height="46"><span><b>Hi, I’m Mady</b><small>This is my travel map</small></span></button>
+    <h1></h1>
+    <p></p>
+    <div class="picker" id="pick-hero"></div>
+  </main>
+  <div class="citybar"><div class="picker" id="pick-city"></div></div>
+
+  <div class="legend" aria-label="Pin colours"></div>
+  <div class="hint">Drag to spin. Click a pin to zoom in.</div>
+  <button class="more" type="button" data-to="meet">Meet Mady</button>
+
+  <aside class="side panel" aria-label="Places in this city"></aside>
+  <article class="card panel" aria-live="polite"></article>
+  <div class="areabar"><span><b></b><small>Pick a city to land</small></span><button class="btn" type="button">Back to the globe</button></div>
+  <div class="mapctl"></div>
+  <div class="attrib"><span class="pre">Map data </span>&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a></div>
+<div class="rays6" aria-hidden="true"></div><div class="fly6" aria-hidden="true"><svg viewBox="-190 -40 250 70"><path d="M-60-2H-186" stroke="#FFF3D6" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15"/><path d="M-4-7-23-30h11L17-8z" fill="#B3261E"/><path d="M-4-7-23-30h11l3 3.600L-6-7z" fill="#8E1B16"/>
+  <path d="M-52-6-64-29h12c3 0 5 1 7 4l13 18z" fill="#B3261E"/><path d="M-52-6-64-29h5l13 23z" fill="#8E1B16"/>
+  <path d="M-62-3C-54-10-40-11-20-11H26c15 0 25 6 25 11.500S41 11 26 11h-52C-44 11-56 5-62-3z" fill="#E33B2E"/>
+  <path d="M-55 3.500C-46 9-37 11-26 11h52c14 0 23.500-4.500 24.900-9.500C44 5 36 5.500 26 5.500h-52c-12 0-21 0-29-2z" fill="#B3261E"/>
+  <path d="M31-10.700c8 .8 14 3.700 17.200 7.200H35c-2.500 0-4-1.500-4-3.500z" fill="#FFE9BE"/>
+  <g fill="#FFE9BE"><circle cx="20" cy="-3.500" r="2.300"/><circle cx="11" cy="-3.500" r="2.300"/><circle cx="2" cy="-3.500" r="2.300"/><circle cx="-7" cy="-3.500" r="2.300"/><circle cx="-16" cy="-3.500" r="2.300"/><circle cx="-25" cy="-3.500" r="2.300"/></g>
+  <rect x="-13" y="13" width="19" height="9" rx="4.500" fill="#FFC93C"/><path d="M1.500 13a4.500 4.500 0 0 1 0 9z" fill="#E09A12"/>
+  <path d="M14 3-14 33h-13L-9 3z" fill="#E33B2E"/><path d="M-9 3-27 33h5L-3 3z" fill="#B3261E"/><path d="M-9.300 28-14 33h-13l3-5z" fill="#B3261E"/>
+  <path d="M-46 0-63 11h-8L-60 0z" fill="#B3261E"/></svg></div>
+  <div class="fx"></div>
+</div>
+
+<div class="below" id="below">
+<section class="wall6"><h2>The wall</h2><div class="hang6"><a class="p-lisbon" href="#/lisbon/alfama"><img src="poster-lisbon.svg" alt="Drawn poster of Lisbon: the yellow tram up to alfama" loading="lazy"><b>Lisbon</b><span>The yellow tram up to Alfama</span></a><a class="p-venice" href="#/venice/2-gondola-santa-sofia-traghetto"><img src="poster-venice.svg" alt="Drawn poster of Venice: the 2€ gondola across the grand canal" loading="lazy"><b>Venice</b><span>The 2€ gondola across the Grand Canal</span></a><a class="p-edinburgh" href="#/edinburgh/edinburgh-castle"><img src="poster-edinburgh.svg" alt="Drawn poster of Edinburgh: the castle on the rock" loading="lazy"><b>Edinburgh</b><span>The castle on the rock</span></a><a class="p-stockholm" href="#/stockholm/stortorget"><img src="poster-stockholm.svg" alt="Drawn poster of Stockholm: the coloured houses on stortorget" loading="lazy"><b>Stockholm</b><span>The coloured houses on Stortorget</span></a><a class="p-lagos" href="#/lagos/ponta-da-piedade"><img src="poster-lagos.svg" alt="Drawn poster of Lagos: the sea arches at ponta da piedade" loading="lazy"><b>Lagos</b><span>The sea arches at Ponta da Piedade</span></a><a class="own6" href="plan.html"><b>Print your own trip</b><span>Pick a city and how long you have. The planner lines up the days.</span></a></div></section><section class="bars6"><h2>Every city, one tap away</h2><div><a href="#/alicante" style="--c:#E33B2E;--f:#FFF3D6"><b>Alicante</b><span>Spain</span></a><a href="#/amsterdam" style="--c:#1F5FB8;--f:#FFF3D6"><b>Amsterdam</b><span>Netherlands</span></a><a href="#/barcelona" style="--c:#FFB53E;--f:#1B2A5C"><b>Barcelona</b><span>Spain</span></a><a href="#/budapest" style="--c:#0F8C8F;--f:#FFF3D6"><b>Budapest</b><span>Hungary</span></a><a href="#/edinburgh" style="--c:#5B2A83;--f:#FFF3D6"><b>Edinburgh</b><span>United Kingdom</span></a><a href="#/ericeira" style="--c:#FF6B3D;--f:#FFF3D6"><b>Ericeira</b><span>Portugal</span></a><a href="#/granada" style="--c:#2F7D4F;--f:#FFF3D6"><b>Granada</b><span>Spain</span></a><a href="#/krakow" style="--c:#C2255C;--f:#FFF3D6"><b>Krakow</b><span>Poland</span></a><a href="#/lagos" style="--c:#1B2A5C;--f:#FFF3D6"><b>Lagos</b><span>Portugal</span></a><a href="#/lisbon" style="--c:#F2C230;--f:#1B2A5C"><b>Lisbon</b><span>Portugal</span></a><a href="#/london" style="--c:#E33B2E;--f:#FFF3D6"><b>London</b><span>United Kingdom</span></a><a href="#/madrid" style="--c:#1F5FB8;--f:#FFF3D6"><b>Madrid</b><span>Spain</span></a><a href="#/malaga" style="--c:#FFB53E;--f:#1B2A5C"><b>Málaga</b><span>Spain</span></a><a href="#/porto" style="--c:#0F8C8F;--f:#FFF3D6"><b>Porto</b><span>Portugal</span></a><a href="#/prague" style="--c:#5B2A83;--f:#FFF3D6"><b>Prague</b><span>Czechia</span></a><a href="#/seville" style="--c:#FF6B3D;--f:#FFF3D6"><b>Seville</b><span>Spain</span></a><a href="#/stockholm" style="--c:#2F7D4F;--f:#FFF3D6"><b>Stockholm</b><span>Sweden</span></a><a href="#/toronto" style="--c:#C2255C;--f:#FFF3D6"><b>Toronto</b><span>Canada</span></a><a href="#/venice" style="--c:#1B2A5C;--f:#FFF3D6"><b>Venice</b><span>Italy</span></a></div></section><section class="mady6" id="meet"><div class="duo"><img src="../core/img/mady.jpg" alt="Mady" loading="lazy"></div><div><h2>Mady made this wall</h2><p>I have backpacked through 30+ countries, and this map is where I keep the places I would send a friend to. By day I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.</p><div class="acts"><a class="btn" href="work-with-me.html">Work with me</a><a class="btn quiet" href="about.html">More about me</a></div></div></section><p class="cred">Globe: Natural Earth. Posters drawn for this site.</p>
+</div>
+<footer class="site"></footer>
+<noscript><p style="padding:24px">This map needs JavaScript. You can still read <a href="destinations.html">the list of destinations</a>.</p></noscript>
+
+<script src="../core/vendor/d3-array.min.js"></script>
+<script src="../core/vendor/d3-geo.min.js"></script>
+<script src="../core/vendor/topojson-client.min.js"></script>
+<script src="../core/vendor/world.js"></script>
+<script src="../core/vendor/maplibre-gl.js"></script>
+<script src="../core/js/lands.js"></script>
+<script src="../core/js/globes.js"></script>
+<script src="../core/js/theme-kit.js"></script>
+<script src="theme.js"></script>
+<script type="module" src="../core/js/home.js"></script>
+</body>
+</html>

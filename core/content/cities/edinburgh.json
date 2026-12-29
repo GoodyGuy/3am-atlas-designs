@@ -1,0 +1,1299 @@
+{
+  "name": "Edinburgh",
+  "country": "United Kingdom",
+  "status": "live",
+  "note": "",
+  "blurb": "Old pubs, steep closes, a castle and hills to climb for sunset.",
+  "centre": "55.9500, -3.1950",
+  "places": [
+    {
+      "name": "St Christopher's Inn Edinburgh",
+      "cat": "stay",
+      "area": "Old Town",
+      "address": "9-13 Market Street, Edinburgh EH1 1DE, United Kingdom",
+      "coords": "55.950924, -3.190269",
+      "what": "Hostel in the Old Town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.st-christophers.co.uk/edinburgh/original-hostel",
+      "affiliate": {
+        "url": "https://www.st-christophers.co.uk/",
+        "code": "INNMR55",
+        "isSample": false
+      },
+      "id": "st-christophers-inn-edinburgh",
+      "google": {
+        "query": "St Christopher's Inn Edinburgh, 9-13 Market Street, Edinburgh EH1 1DE, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Arthur's Seat",
+      "cat": "do",
+      "area": "Duddingston Village",
+      "address": "Piper's Walk, Edinburgh, United Kingdom",
+      "coords": "55.944069, -3.161603",
+      "what": "Mountain in Edinburgh, Scotland, UK.",
+      "why": "Climb it for sunrise or sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-arthurs-seat.jpg",
+          "alt": "Arthur's Seat",
+          "credit": "David Monniaux",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Arthur_Seat_dsc06165.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "arthurs-seat",
+      "google": {
+        "query": "Arthur's Seat, Piper's Walk, Edinburgh, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q712311"
+    },
+    {
+      "name": "Oink",
+      "cat": "eat",
+      "area": "Royal Mile",
+      "address": "82 Canongate, Edinburgh EH8 8BZ, United Kingdom",
+      "coords": "55.952022, -3.176892",
+      "what": "Hog roast rolls on the Royal Mile.",
+      "why": "Hog roast rolls on the Royal Mile.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.oinkhogroast.co.uk/shops/canongate/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "oink",
+      "google": {
+        "query": "Oink, 82 Canongate, Edinburgh EH8 8BZ, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Bow Bar",
+      "cat": "drink",
+      "area": "Old Town",
+      "address": "80 West Bow, Edinburgh EH1 2HH, United Kingdom",
+      "coords": "55.948423, -3.194137",
+      "what": "Pub in the Old Town.",
+      "why": "On Victoria Street, for whisky in a proper old pub.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.thebowbar.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-bow-bar",
+      "google": {
+        "query": "The Bow Bar, 80 West Bow, Edinburgh EH1 2HH, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Calton Hill",
+      "cat": "do",
+      "area": "Calton Hill",
+      "address": "Calton Hill Drive, Edinburgh, United Kingdom",
+      "coords": "55.955265, -3.182498",
+      "what": "Mountain in Edinburgh, Scotland, UK.",
+      "why": "Watch the sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-calton-hill.jpg",
+          "alt": "Calton Hill",
+          "credit": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Calton_Hill_-_aerial_-_2025-04-18_02.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "calton-hill",
+      "google": {
+        "query": "Calton Hill, Calton Hill Drive, Edinburgh, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1199959"
+    },
+    {
+      "name": "Edinburgh Larder",
+      "cat": "eat",
+      "area": "Old Town",
+      "address": "15 Blackfriars Street, Edinburgh EH1 1NB, United Kingdom",
+      "coords": "55.950099, -3.186012",
+      "what": "Café in the Old Town.",
+      "why": "On Blackfriars Street. A locals' favourite in the Old Town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.edinburghlarder.co.uk/edinburgh-larder-cafe",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "edinburgh-larder",
+      "google": {
+        "query": "Edinburgh Larder, 15 Blackfriars Street, Edinburgh EH1 1NB, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mary's Milk Bar",
+      "cat": "eat",
+      "area": "Lauriston",
+      "address": "19 Grassmarket, Edinburgh EH1 2HS, United Kingdom",
+      "coords": "55.946836, -3.197394",
+      "what": "Ice cream shop in Lauriston.",
+      "why": "On the Grassmarket, for gelato and hot chocolate floats.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.marysmilkbar.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "marys-milk-bar",
+      "google": {
+        "query": "Mary's Milk Bar, 19 Grassmarket, Edinburgh EH1 2HS, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Gilded Saloon",
+      "cat": "eat",
+      "area": "Quartermile",
+      "address": "47 Lothian Street, Edinburgh EH1 1HB, United Kingdom",
+      "coords": "55.946177, -3.189268",
+      "what": "Pub in Quartermile.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-gilded-saloon",
+      "google": {
+        "query": "The Gilded Saloon, 47 Lothian Street, Edinburgh EH1 1HB, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Edinburgh Castle",
+      "cat": "do",
+      "area": "The Mound",
+      "address": "Castlehill, Edinburgh EH1 2NG, United Kingdom",
+      "coords": "55.948677, -3.200435",
+      "what": "Castle in Edinburgh, Scotland, UK.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.edinburghcastle.scot/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-edinburgh-castle.jpg",
+          "alt": "Edinburgh Castle",
+          "credit": "Stephencdickson",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_the_Grassmarket.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "edinburgh-castle",
+      "google": {
+        "query": "Edinburgh Castle, Castlehill, Edinburgh EH1 2NG, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q212065"
+    },
+    {
+      "name": "Matto",
+      "cat": "eat",
+      "area": "Morningside",
+      "address": "370-372 Morningside Road, Edinburgh EH10 5HS, United Kingdom",
+      "coords": "55.926511, -3.209401",
+      "what": "Pizza place in Morningside.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://mattopizza.co.uk/morningside/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "matto",
+      "google": {
+        "query": "Matto, 370-372 Morningside Road, Edinburgh EH10 5HS, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The White Hart Inn",
+      "cat": "drink",
+      "area": "The Mound",
+      "address": "34 Grassmarket, Edinburgh EH1 2JU, United Kingdom",
+      "coords": "55.947514, -3.196761",
+      "what": "Pub in The Mound.",
+      "why": "On the Grassmarket, with a cellar from 1516. Billed as the most haunted pub in the city.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.belhaven.co.uk/pubs/midlothian/white-hart",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-white-hart-inn",
+      "google": {
+        "query": "The White Hart Inn, 34 Grassmarket, Edinburgh EH1 2JU, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Advocate's Close",
+      "cat": "do",
+      "area": "Old Town",
+      "address": "Advocate's Close, Edinburgh, United Kingdom",
+      "coords": "55.950487, -3.191608",
+      "what": "Alleyway in Edinburgh, Scotland, UK.",
+      "why": "Explore the closes (alleys) off the Royal Mile, like this one. Pick up tablet (a crumbly Scottish fudge) and shortbread to take home.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "advocates-close",
+      "google": {
+        "query": "Advocate's Close, Advocate's Close, Edinburgh, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q65050316"
+    },
+    {
+      "name": "Urban Angel",
+      "cat": "eat",
+      "area": "New Town",
+      "address": "121 Hanover Street, Edinburgh EH2 1DJ, United Kingdom",
+      "coords": "55.954778, -3.197613",
+      "what": "Brunch spot in the New Town.",
+      "why": "A basement café in the New Town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.urban-angel.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "urban-angel",
+      "google": {
+        "query": "Urban Angel, 121 Hanover Street, Edinburgh EH2 1DJ, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lovecrumbs (now Greenhouse West Port)",
+      "cat": "eat",
+      "area": "Lauriston",
+      "address": "155 West Port, Edinburgh EH3 9DP, United Kingdom",
+      "coords": "55.945965, -3.201827",
+      "what": "Cake in Lauriston.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lovecrumbs",
+      "google": {
+        "query": "Greenhouse West Port, 155 West Port, Edinburgh EH3 9DP, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Makars Gourmet Mash Bar",
+      "cat": "eat",
+      "area": "Old Town",
+      "address": "12 Bank Street, Edinburgh EH1 2LN, United Kingdom",
+      "coords": "55.949924, -3.193104",
+      "what": "Scottish restaurant in the Old Town.",
+      "why": "Haggis, neeps and tatties.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "makars-gourmet-mash-bar",
+      "google": {
+        "query": "Makars Gourmet Mash Bar, 12 Bank Street, Edinburgh EH1 2LN, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Victoria Street",
+      "cat": "do",
+      "area": "Old Town",
+      "address": "Victoria Street, Edinburgh, United Kingdom",
+      "coords": "55.948631, -3.193764",
+      "what": "Street in the Old Town.",
+      "why": "The curved, colourful street said to have inspired Diagon Alley.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-victoria-street.jpg",
+          "alt": "Victoria Street",
+          "credit": "Daniel Kraft",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Victora_Street_20211019.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "victoria-street",
+      "google": {
+        "query": "Victoria Street, Victoria Street, Edinburgh, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q12268861"
+    },
+    {
+      "name": "Dishoom",
+      "cat": "eat",
+      "area": "New Town",
+      "address": "3A St Andrew Square, Edinburgh EH2 2BD, United Kingdom",
+      "coords": "55.953543, -3.192513",
+      "what": "Indian restaurant in the New Town.",
+      "why": "Bombay café food. The breakfast naan is a must.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.dishoom.com/edinburgh/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dishoom",
+      "google": {
+        "query": "Dishoom, 3A St Andrew Square, Edinburgh EH2 2BD, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sandy Bell's",
+      "cat": "drink",
+      "area": "Quartermile",
+      "address": "25 Forrest Road, Edinburgh EH1 2QH, United Kingdom",
+      "coords": "55.946081, -3.191290",
+      "what": "Pub in Quartermile.",
+      "why": "Live folk music every night.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-sandy-bells.jpg",
+          "alt": "Sandy Bell's",
+          "credit": "Richard Webb",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sandy_Bells_(geograph_5580267).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "sandy-bells",
+      "google": {
+        "query": "Sandy Bell's, 25 Forrest Road, Edinburgh EH1 2QH, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Circus Lane",
+      "cat": "do",
+      "area": "Stockbridge",
+      "address": "Circus Lane, Edinburgh, United Kingdom",
+      "coords": "55.957667, -3.204813",
+      "what": "Cobbled mews street in Stockbridge.",
+      "why": "In Stockbridge. The prettiest mews street, and a TikTok favourite.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "circus-lane",
+      "google": {
+        "query": "Circus Lane, Circus Lane, Edinburgh, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "New Town Deli",
+      "cat": "eat",
+      "area": "Stockbridge",
+      "address": "Henderson Row, Edinburgh, United Kingdom",
+      "coords": "55.960189, -3.203810",
+      "what": "Brunch spot in Stockbridge.",
+      "why": "On Henderson Row. A hidden gem café.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "new-town-deli",
+      "google": {
+        "query": "New Town Deli, Henderson Row, Edinburgh, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Basement Gelato",
+      "cat": "eat",
+      "area": "West End",
+      "address": "31 Queensferry Street, Edinburgh EH2 4QS, United Kingdom",
+      "coords": "55.950959, -3.209749",
+      "what": "Gelato in the West End.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "basement-gelato",
+      "google": {
+        "query": "Basement Gelato, 31 Queensferry Street, Edinburgh EH2 4QS, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Scran & Scallie",
+      "cat": "eat",
+      "area": "Stockbridge",
+      "address": "1 Comely Bank Road, Edinburgh EH4 1DT, United Kingdom",
+      "coords": "55.959143, -3.214567",
+      "what": "Restaurant in Stockbridge.",
+      "why": "In Stockbridge, for a gastropub Sunday roast.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.scranandscallie.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-scran-and-scallie",
+      "google": {
+        "query": "The Scran & Scallie, 1 Comely Bank Road, Edinburgh EH4 1DT, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dean Village",
+      "cat": "do",
+      "area": "Dean Village",
+      "address": "Dean Village, Edinburgh, United Kingdom",
+      "coords": "55.952259, -3.218221",
+      "what": "Neighbourhood in Dean Village.",
+      "why": "Walk along the Water of Leith.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-dean-village.jpg",
+          "alt": "Dean Village",
+          "credit": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Water_of_Leith_at_Dean_Village_-_2025-04-19_06.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "dean-village",
+      "google": {
+        "query": "Dean Village, Dean Village, Edinburgh, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q5246524"
+    },
+    {
+      "name": "Dogstar",
+      "cat": "eat",
+      "area": "Leith",
+      "address": "Leith, Edinburgh EH6 6LA, United Kingdom",
+      "coords": "55.978059, -3.180674",
+      "what": "Restaurant in Leith.",
+      "why": "A Scottish neighbourhood restaurant.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://dogstarleith.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dogstar",
+      "google": {
+        "query": "Dogstar, Leith, Edinburgh EH6 6LA, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bramble",
+      "cat": "drink",
+      "area": "New Town",
+      "address": "16A Queen Street, Edinburgh EH2 1JE, United Kingdom",
+      "coords": "55.954852, -3.197570",
+      "what": "Bar in the New Town.",
+      "why": "A dark, candlelit hidden bar with some of the best cocktails in town.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.bramblebar.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bramble",
+      "google": {
+        "query": "Bramble, 16A Queen Street, Edinburgh EH2 1JE, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Stockbridge Market",
+      "cat": "do",
+      "area": "Stockbridge",
+      "address": "Saunders Street, Edinburgh EH3 6TQ, United Kingdom",
+      "coords": "55.957629, -3.208443",
+      "what": "Market in Stockbridge.",
+      "why": "Sundays.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.stockbridgemarket.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "stockbridge-market",
+      "google": {
+        "query": "Stockbridge Market, Saunders Street, Edinburgh EH3 6TQ, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bobby's Toasties",
+      "cat": "eat",
+      "area": "Quartermile",
+      "address": "4 Greyfriars Place, Edinburgh EH1 2QQ, United Kingdom",
+      "coords": "55.946606, -3.191246",
+      "what": "Brunch spot in Quartermile.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bobbys-toasties",
+      "google": {
+        "query": "Bobby's Toasties, 4 Greyfriars Place, Edinburgh EH1 2QQ, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Company Bakery",
+      "cat": "eat",
+      "area": "Musselburgh",
+      "address": "Station Road, Musselburgh, United Kingdom",
+      "coords": "55.938658, -3.060615",
+      "what": "Sweet pastries in Musselburgh.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "company-bakery",
+      "google": {
+        "query": "Company Bakery, Station Road, Musselburgh, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Witchery by the Castle",
+      "cat": "eat",
+      "area": "The Mound",
+      "address": "352 Castlehill, Edinburgh EH1 2NF, United Kingdom",
+      "coords": "55.948807, -3.195626",
+      "what": "Restaurant in The Mound.",
+      "why": "A candlelit, gothic dinner.",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.thewitchery.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-witchery-by-the-castle",
+      "google": {
+        "query": "The Witchery by the Castle, 352 Castlehill, Edinburgh EH1 2NF, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "National Museum of Scotland",
+      "cat": "do",
+      "area": "Old Town",
+      "address": "Chambers Street, Edinburgh EH1 1JF, United Kingdom",
+      "coords": "55.947058, -3.189543",
+      "what": "Combined museum in Edinburgh.",
+      "why": "The free rooftop terrace.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.nms.ac.uk/national-museum-of-scotland",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-national-museum-of-scotland.jpg",
+          "alt": "National Museum of Scotland",
+          "credit": "Maccoinnich",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Scotland.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "national-museum-of-scotland",
+      "google": {
+        "query": "National Museum of Scotland, Chambers Street, Edinburgh EH1 1JF, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1633842"
+    },
+    {
+      "name": "Thamel",
+      "cat": "eat",
+      "area": "Broughton",
+      "address": "7-11 East London Street, Edinburgh EH7 4BN, United Kingdom",
+      "coords": "55.959225, -3.190327",
+      "what": "Indian food in Broughton.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.thamel.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "thamel",
+      "google": {
+        "query": "Thamel, 7-11 East London Street, Edinburgh EH7 4BN, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Star Bar",
+      "cat": "drink",
+      "area": "New Town",
+      "address": "1 Northumberland Place, Edinburgh EH3 6LQ, United Kingdom",
+      "coords": "55.957351, -3.195518",
+      "what": "Pub in the New Town.",
+      "why": "A hidden New Town dive bar with a beer garden.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-star-bar",
+      "google": {
+        "query": "The Star Bar, 1 Northumberland Place, Edinburgh EH3 6LQ, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Greyfriars Kirkyard",
+      "cat": "do",
+      "area": "Quartermile",
+      "address": "Candlemaker Row, Edinburgh, United Kingdom",
+      "coords": "55.946838, -3.192718",
+      "what": "Graveyard surrounding Greyfriars Kirk in Edinburgh, Scotland, UK.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-greyfriars-kirkyard.jpg",
+          "alt": "Greyfriars Kirkyard",
+          "credit": "Kim Traynor",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Greyfriars_Kirkyard,_east_wall.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "greyfriars-kirkyard",
+      "google": {
+        "query": "Greyfriars Kirkyard, Candlemaker Row, Edinburgh, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2876448"
+    },
+    {
+      "name": "The Haven",
+      "cat": "eat",
+      "area": "Newhaven",
+      "address": "9 Anchorfield, Edinburgh EH6 4JG, United Kingdom",
+      "coords": "55.979645, -3.187965",
+      "what": "Café in Newhaven.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.instagram.com/thehavencafe/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-haven",
+      "google": {
+        "query": "The Haven, 9 Anchorfield, Edinburgh EH6 4JG, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Coro Chocolate Café",
+      "cat": "eat",
+      "area": "The Mound",
+      "address": "13 Frederick Street, Edinburgh EH2 2EY, United Kingdom",
+      "coords": "55.952090, -3.199516",
+      "what": "Chocolate everything in The Mound.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "coro-chocolate-cafe",
+      "google": {
+        "query": "Coro Chocolate Café, 13 Frederick Street, Edinburgh EH2 2EY, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Raeburn",
+      "cat": "eat",
+      "area": "Stockbridge",
+      "address": "112 Raeburn Place, Edinburgh EH4 1HG, United Kingdom",
+      "coords": "55.959499, -3.214825",
+      "what": "Pub in Stockbridge.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.theraeburn.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-raeburn",
+      "google": {
+        "query": "The Raeburn, 112 Raeburn Place, Edinburgh EH4 1HG, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mary King's Close",
+      "cat": "do",
+      "area": "Old Town",
+      "address": "Mary King's Close, Edinburgh, United Kingdom",
+      "coords": "55.950234, -3.190555",
+      "what": "Underground streets and tourist attraction in Edinburgh, Scotland.",
+      "why": "Do this or a ghost tour of the underground vaults.",
+      "whyIsSample": false,
+      "when": "evening",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mary-kings-close",
+      "google": {
+        "query": "Mary King's Close, Mary King's Close, Edinburgh, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1084992"
+    },
+    {
+      "name": "Chez Jules",
+      "cat": "eat",
+      "area": "New Town",
+      "address": "109 Hanover Street, Edinburgh EH2 1DJ, United Kingdom",
+      "coords": "55.954664, -3.197554",
+      "what": "Restaurant in the New Town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.chezjulesbistro.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "chez-jules",
+      "google": {
+        "query": "Chez Jules, 109 Hanover Street, Edinburgh EH2 1DJ, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Edinburgh Gin, The Arches",
+      "cat": "drink",
+      "area": "Canongate",
+      "address": "29a East Market Street, Edinburgh EH8 8FS, United Kingdom",
+      "coords": "55.951343, -3.184569",
+      "what": "The distillery bar in Canongate.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.edinburghgin.com/visit",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "edinburgh-gin-the-arches",
+      "google": {
+        "query": "Edinburgh Gin, The Arches, 29a East Market Street, Edinburgh EH8 8FS, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Princes Street Gardens",
+      "cat": "do",
+      "area": "The Mound",
+      "address": "South Ramp, Edinburgh, United Kingdom",
+      "coords": "55.951408, -3.193612",
+      "what": "Park in The Mound.",
+      "why": "The Christmas market, in December.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "princes-street-gardens",
+      "google": {
+        "query": "Princes Street Gardens, South Ramp, Edinburgh, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Room & Rumours",
+      "cat": "eat",
+      "area": "Canongate",
+      "address": "17 East Market Street, Edinburgh EH8 8FS, United Kingdom",
+      "coords": "55.951416, -3.185125",
+      "what": "Café in Canongate.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "room-and-rumours",
+      "google": {
+        "query": "Room & Rumours, 17 East Market Street, Edinburgh EH8 8FS, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Wee Buddha",
+      "cat": "eat",
+      "area": "New Town",
+      "address": "2b Jamaica Street, Edinburgh EH3 6HH, United Kingdom",
+      "coords": "55.955907, -3.202806",
+      "what": "Restaurant in the New Town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "wee-buddha",
+      "google": {
+        "query": "Wee Buddha, 2b Jamaica Street, Edinburgh EH3 6HH, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La P'tite Folie",
+      "cat": "drink",
+      "area": "West End",
+      "address": "9 Randolph Place, Edinburgh EH3 7TE, United Kingdom",
+      "coords": "55.951499, -3.209869",
+      "what": "Wine bar in the West End.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.laptitefolie.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-ptite-folie",
+      "google": {
+        "query": "La P'tite Folie, 9 Randolph Place, Edinburgh EH3 7TE, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "KUL Coffee",
+      "cat": "eat",
+      "area": "Leith Walk",
+      "address": "15 Elm Row, Edinburgh EH7 4AA, United Kingdom",
+      "coords": "55.958723, -3.183388",
+      "what": "Brunch spot in Leith Walk.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "kui-coffee",
+      "google": {
+        "query": "KUL Coffee, 15 Elm Row, Edinburgh EH7 4AA, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Three Sisters",
+      "cat": "drink",
+      "area": "Old Town",
+      "address": "139 Cowgate, Edinburgh EH1 1JS, United Kingdom",
+      "coords": "55.948120, -3.190111",
+      "what": "Club and karaoke in the Old Town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://thethreesistersbar.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-three-sisters",
+      "google": {
+        "query": "The Three Sisters, 139 Cowgate, Edinburgh EH1 1JS, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Margot",
+      "cat": "eat",
+      "area": "Bruntsfield",
+      "address": "7-8 Barclay Terrace, Edinburgh EH10 4HP, United Kingdom",
+      "coords": "55.939603, -3.204054",
+      "what": "Café in Bruntsfield.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.margotedinburgh.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "margot",
+      "google": {
+        "query": "Margot, 7-8 Barclay Terrace, Edinburgh EH10 4HP, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sneaky Pete's",
+      "cat": "drink",
+      "area": "Old Town",
+      "address": "73 Cowgate, Edinburgh EH1 1JW, United Kingdom",
+      "coords": "55.948171, -3.191479",
+      "what": "Club in the Old Town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://sneakypetes.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sneaky-petes",
+      "google": {
+        "query": "Sneaky Pete's, 73 Cowgate, Edinburgh EH1 1JW, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Manahatta",
+      "cat": "drink",
+      "area": "The Mound",
+      "address": "28 Rose Street, Edinburgh EH2 2QA, United Kingdom",
+      "coords": "55.952867, -3.195964",
+      "what": "Cocktail bar in The Mound.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "manahatta",
+      "google": {
+        "query": "Manahatta, 28 Rose Street, Edinburgh EH2 2QA, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Swanston Farm",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "City of Edinburgh, Scotland, United Kingdom",
+      "coords": "55.893219, -3.217021",
+      "what": "A day trip from Edinburgh.",
+      "why": "See the highland cows.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "swanston-farm",
+      "google": {
+        "query": "Swanston Farm, City of Edinburgh, Scotland, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q7653753"
+    },
+    {
+      "name": "Loch Ness and the Highlands",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Lewiston, Highland, United Kingdom",
+      "coords": "57.324109, -4.441989",
+      "what": "Castle that sits beside Loch Ness.",
+      "why": "On a day tour.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.historicenvironment.scot/visit/all/urquhart-castle/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-loch-ness-and-the-highlands.jpg",
+          "alt": "Loch Ness and the Highlands",
+          "credit": "LornaMCampbell",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Urquhart_Castle_5.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "loch-ness-and-the-highlands",
+      "google": {
+        "query": "Loch Ness and the Highlands, Lewiston, Highland, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q913981"
+    },
+    {
+      "name": "Stirling Castle",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Stirling, United Kingdom",
+      "coords": "56.124031, -3.948011",
+      "what": "Castle in Stirling, Scotland, UK.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.stirlingcastle.scot",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-stirling-castle.jpg",
+          "alt": "Stirling Castle",
+          "credit": "Finlay McWalter",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Stirlingcastle.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "stirling-castle",
+      "google": {
+        "query": "Stirling Castle, Stirling, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q756268"
+    },
+    {
+      "name": "St Andrews",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "St Andrews, Fife, United Kingdom",
+      "coords": "56.340368, -2.795044",
+      "what": "A day trip from Edinburgh.",
+      "why": "The old town and the beach.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-st-andrews.jpg",
+          "alt": "St Andrews",
+          "credit": "Son of Groucho from Scotland",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Views_from_St_Rule%27s_Tower_5_(3587729533).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "st-andrews",
+      "google": {
+        "query": "St Andrews, St Andrews, Fife, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q207736"
+    },
+    {
+      "name": "North Berwick",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "North Berwick, East Lothian, United Kingdom",
+      "coords": "56.058118, -2.720913",
+      "what": "A day trip from Edinburgh.",
+      "why": "A seaside town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-north-berwick.jpg",
+          "alt": "North Berwick",
+          "credit": "Kim Traynor",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:North_Berwick_West_Bay.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "north-berwick",
+      "google": {
+        "query": "North Berwick, North Berwick, East Lothian, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1012054"
+    },
+    {
+      "name": "Glasgow",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Glasgow, Glasgow City, United Kingdom",
+      "coords": "55.861155, -4.250169",
+      "what": "A day trip from Edinburgh.",
+      "why": "Under an hour by train.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-glasgow.jpg",
+          "alt": "Glasgow",
+          "credit": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Glasgow_-_aerial_-_2025-04-17_12.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "glasgow",
+      "google": {
+        "query": "Glasgow, Glasgow, Glasgow City, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q4093"
+    },
+    {
+      "name": "The Kelpies",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Falkirk, United Kingdom",
+      "coords": "56.019136, -3.755499",
+      "what": "Sculpture by Andy Scott.",
+      "why": "Giant horse-head sculptures.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/edinburgh-the-kelpies.jpg",
+          "alt": "The Kelpies",
+          "credit": "Steven Straiton",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Kelpies_at_The_Helix_in_Falkirk,_Scotland,_June_2014.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "the-kelpies",
+      "google": {
+        "query": "The Kelpies, Falkirk, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q16988858"
+    }
+  ]
+}

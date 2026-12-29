@@ -1,0 +1,998 @@
+{
+  "name": "Lagos",
+  "country": "Portugal",
+  "status": "live",
+  "note": "Surf and cliffs",
+  "blurb": "Golden cliffs, sea caves and a small old town that stays up late, on Portugal’s Algarve coast.",
+  "centre": "37.1020, -8.6740",
+  "places": [
+    {
+      "name": "Top City Hostel",
+      "cat": "stay",
+      "area": "Old town",
+      "address": "Rua Mendonça Pessanha 27, Lagos, Portugal",
+      "coords": "37.100392, -8.672495",
+      "what": "Hostel in the old town.",
+      "why": "Nice, with a rooftop pool.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "top-city-hostel",
+      "google": {
+        "query": "Top City Hostel, Rua Mendonça Pessanha 27, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cloud 9 Hostel",
+      "cat": "stay",
+      "area": "Old town",
+      "address": "Rua Soeiro da Costa 9, 8600-282 Lagos, Portugal",
+      "coords": "37.100778, -8.671826",
+      "what": "Hostel in the old town.",
+      "why": "Budget conscious, next to Top City.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cloud-9-hostel",
+      "google": {
+        "query": "Cloud 9 Hostel, Rua Soeiro da Costa 9, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Rising Cock",
+      "cat": "stay",
+      "area": "Old town",
+      "address": "Travessa do Forno, Lagos, Portugal",
+      "coords": "37.098823, -8.672548",
+      "what": "Hostel in the old town.",
+      "why": "Budget conscious.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "rising-cock",
+      "google": {
+        "query": "Rising Cock, Travessa do Forno, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Meia Praia",
+      "cat": "do",
+      "area": "Bairro Primeiro de Maio",
+      "address": "Estrada da Meia Praia, Lagos, Portugal",
+      "coords": "37.109609, -8.655380",
+      "what": "Beach in Lagos, Portugal.",
+      "why": "For beach hopping.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "meia-praia",
+      "google": {
+        "query": "Meia Praia, Estrada da Meia Praia, Lagos, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q20059078"
+    },
+    {
+      "name": "Poke Lagos",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "8600-282 Lagos, Portugal",
+      "coords": "37.106052, -8.674923",
+      "what": "Poke bowls in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://pokelagos.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "poke-lagos",
+      "google": {
+        "query": "Poke Lagos, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Joe's Garage",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua Primeiro de Maio 78, 8600-282 Lagos, Portugal",
+      "coords": "37.100402, -8.673357",
+      "what": "Pub in the old town.",
+      "why": "My favourite bar and club in the city.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "joes-garage",
+      "google": {
+        "query": "Joe's Garage, Rua Primeiro de Maio 78, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Praia da Dona Ana",
+      "cat": "do",
+      "area": "Torraltinha",
+      "address": "Alameda Doutor Juíz Armando Soares Ribeiro, Lagos, Portugal",
+      "coords": "37.091328, -8.669499",
+      "what": "Viewpoint in Torraltinha.",
+      "why": "For beach hopping.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "praia-da-dona-ana",
+      "google": {
+        "query": "Praia da Dona Ana, Alameda Doutor Juíz Armando Soares Ribeiro, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Studio Coffee Roasters",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Soeiro da Costa 20, 8600-624 Lagos, Portugal",
+      "coords": "37.100700, -8.671971",
+      "what": "Café in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://thestudio.coffee/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-studio-coffee-roasters",
+      "google": {
+        "query": "The Studio Coffee Roasters, Rua Soeiro da Costa 20, 8600-624 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pastelaria Gombá",
+      "cat": "eat",
+      "area": "Bairro Operário",
+      "address": "Rua Dom Vasco da Gama, Lagos, Portugal",
+      "coords": "37.107528, -8.677167",
+      "what": "Bakery in Bairro Operário.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pastelaria-gomba",
+      "google": {
+        "query": "Pastelaria Gombá, Rua Dom Vasco da Gama, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Garden",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Lançarote Freitas 27, 8600-605 Lagos, Portugal",
+      "coords": "37.099190, -8.672704",
+      "what": "Restaurant in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://facebook.com/thegardenlagos",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-garden",
+      "google": {
+        "query": "The Garden, Rua Lançarote Freitas 27, 8600-605 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Marina de Lagos",
+      "cat": "do",
+      "area": "Albardeira",
+      "address": "Rua Texeira da Mota, Lagos, Portugal",
+      "coords": "37.109902, -8.674589",
+      "what": "",
+      "why": "Kayak tours through the caves and boat trips to the Benagil caves.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.marinadelagos.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "marina-de-lagos",
+      "google": {
+        "query": "Marina de Lagos, Rua Texeira da Mota, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gorilla Lagos",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Travessa dos Tanoeiros 7, 8600-282 Lagos, Portugal",
+      "coords": "37.100681, -8.671770",
+      "what": "Asian fusion in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gorilla-lagos",
+      "google": {
+        "query": "Gorilla Lagos, Travessa dos Tanoeiros 7, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Three Monkeys",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua Lançarote Freitas, Lagos, Portugal",
+      "coords": "37.099574, -8.672598",
+      "what": "Bar in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "three-monkeys",
+      "google": {
+        "query": "Three Monkeys, Rua Lançarote Freitas, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ponta da Piedade",
+      "cat": "do",
+      "area": "Porto de Mós",
+      "address": "Estrada da Ponta da Piedade, Lagos, Portugal",
+      "coords": "37.079195, -8.667784",
+      "what": "Portuguese rock formation.",
+      "why": "Walk the Ponta da Piedade trail.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lagos-ponta-da-piedade.jpg",
+          "alt": "Ponta da Piedade",
+          "credit": "Jose A.",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ponta_da_Piedade_(Portugal)_(49079280062).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "ponta-da-piedade",
+      "google": {
+        "query": "Ponta da Piedade, Estrada da Ponta da Piedade, Lagos, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2103673"
+    },
+    {
+      "name": "Twin Fin",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Gil Vicente 36, 8600-282 Lagos, Portugal",
+      "coords": "37.099647, -8.673496",
+      "what": "Café in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.twinfincafe.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "twin-fin",
+      "google": {
+        "query": "Twin Fin, Rua Gil Vicente 36, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Padaria Central",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Primeiro de Maio 27, 8600-315 Lagos, Portugal",
+      "coords": "37.101688, -8.673879",
+      "what": "Bakery in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://padariacentral.pt/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "padaria-central",
+      "google": {
+        "query": "Padaria Central, Rua Primeiro de Maio 27, 8600-315 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Casinha do Petisco",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua da Oliveira 51, 8600-282 Lagos, Portugal",
+      "coords": "37.100929, -8.673753",
+      "what": "Restaurant in the old town.",
+      "why": "Cash only.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casinha-do-petisco",
+      "google": {
+        "query": "Casinha do Petisco, Rua da Oliveira 51, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Praia do Camilo",
+      "cat": "do",
+      "area": "Torraltinha",
+      "address": "Estrada da Ponta da Piedade, Lagos, Portugal",
+      "coords": "37.087326, -8.668430",
+      "what": "Beach in Lagos, Algarve, Portugal.",
+      "why": "Go for the famous staircase.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lagos-praia-do-camilo.jpg",
+          "alt": "Praia do Camilo",
+          "credit": "Nize Nicolai Schäfer",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:PraiadoCamilo2010.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "praia-do-camilo",
+      "google": {
+        "query": "Praia do Camilo, Estrada da Ponta da Piedade, Lagos, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q10352972"
+    },
+    {
+      "name": "Pepperino Pizzeria",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Marreiros Neto 55, 8600-282 Lagos, Portugal",
+      "coords": "37.101067, -8.674067",
+      "what": "Pizza in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pepperino-pizzeria",
+      "google": {
+        "query": "Pepperino Pizzeria, Rua Marreiros Neto 55, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Stevie Ray's",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua da Senhora da Graça, Lagos, Portugal",
+      "coords": "37.101158, -8.671323",
+      "what": "Pub in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "stevie-rays",
+      "google": {
+        "query": "Stevie Ray's, Rua da Senhora da Graça, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Rocha Negra viewpoint",
+      "cat": "do",
+      "area": "São Gonçalo de Lagos",
+      "address": "Estrada da Atalaia, Lagos, Portugal",
+      "coords": "37.085286, -8.716409",
+      "what": "Clifftop viewpoint near Lagos.",
+      "why": "In Luz. A dark cliff created by volcanic activity 70 million years ago.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "rocha-negra-viewpoint",
+      "google": {
+        "query": "Rocha Negra viewpoint, Estrada da Atalaia, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pom Pom Bagels",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Luís de Azevedo, Lagos, Portugal",
+      "coords": "37.100106, -8.672878",
+      "what": "Bakery in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pom-pom-bagels",
+      "google": {
+        "query": "Pom Pom Bagels, Rua Luís de Azevedo, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gloosi",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua 25 de Abril 1974 18, 8600-282 Lagos, Portugal",
+      "coords": "37.101921, -8.672365",
+      "what": "Gelato in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "goosi-gelato",
+      "google": {
+        "query": "Gloosi, Rua 25 de Abril 1974 18, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Beats & Burritos",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Mendonça Pessanha 17, 8600-282 Lagos, Portugal",
+      "coords": "37.100586, -8.672560",
+      "what": "Burritos in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "beats-and-burritos",
+      "google": {
+        "query": "Beats & Burritos, Rua Mendonça Pessanha 17, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Green Room (now Guanabana)",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua da Oliveira, Lagos, Portugal",
+      "coords": "37.101222, -8.674014",
+      "what": "Mexican restaurant in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-green-room",
+      "google": {
+        "query": "Guanabana, Rua da Oliveira, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Amuras Bar",
+      "cat": "drink",
+      "area": "Albardeira",
+      "address": "Rua Texeira da Mota, Lagos, Portugal",
+      "coords": "37.108865, -8.673044",
+      "what": "Bar in Albardeira.",
+      "why": "A more intimate cocktail bar.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "amuras-bar",
+      "google": {
+        "query": "Amuras Bar, Rua Texeira da Mota, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Goji Lounge Café",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Marreiros Neto, Lagos, Portugal",
+      "coords": "37.100910, -8.674293",
+      "what": "Brunch spot in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "goji-lounge-cafe",
+      "google": {
+        "query": "Goji Lounge Café, Rua Marreiros Neto, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Taquelim Gonçalves",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua da Porta de Portugal, Lagos, Portugal",
+      "coords": "37.103391, -8.673016",
+      "what": "Café in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "taquelim-goncalves",
+      "google": {
+        "query": "Taquelim Gonçalves, Rua da Porta de Portugal, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pomò",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Infante de Sagres 56, 8600-282 Lagos, Portugal",
+      "coords": "37.101333, -8.674981",
+      "what": "Italian restaurant in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://pomolagos.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pomo",
+      "google": {
+        "query": "Pomò, Rua Infante de Sagres 56, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Atasca-te",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Marreiros Neto 46, 8600-754 Lagos, Portugal",
+      "coords": "37.101422, -8.673777",
+      "what": "Portuguese restaurant in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "atasca-te",
+      "google": {
+        "query": "Atasca-te, Rua Marreiros Neto 46, 8600-754 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Travia Wine Bar",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua Marreiros Neto 41, 8600-282 Lagos, Portugal",
+      "coords": "37.101610, -8.673320",
+      "what": "Bar in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "travia-wine-bar",
+      "google": {
+        "query": "Travia Wine Bar, Rua Marreiros Neto 41, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Abigail's Cafe",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Henrique Correira da Silva, Lagos, Portugal",
+      "coords": "37.099925, -8.671034",
+      "what": "Café in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://abigailsportugal.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "abigails-cafe",
+      "google": {
+        "query": "Abigail's Cafe, Rua Henrique Correira da Silva, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "All Things Dough",
+      "cat": "eat",
+      "area": "Cerro das Mós",
+      "address": "Rua Cidade de Torres Vedras, Lagos, Portugal",
+      "coords": "37.108814, -8.676830",
+      "what": "A vegan bakery in Cerro das Mós.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.allthingsdough.pt",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "all-things-dough",
+      "google": {
+        "query": "All Things Dough, Rua Cidade de Torres Vedras, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Empanadas & Co",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Infante de Sagres 140, 8600-743 Lagos, Portugal",
+      "coords": "37.101013, -8.677036",
+      "what": "Empanadas in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "empanadas-and-co",
+      "google": {
+        "query": "Empanadas & Co, Rua Infante de Sagres 140, 8600-743 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "O Camilo",
+      "cat": "eat",
+      "area": "Torraltinha",
+      "address": "Estrada da Ponta da Piedade, Lagos, Portugal",
+      "coords": "37.086898, -8.669724",
+      "what": "Restaurant in Torraltinha.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://camilorestaurante.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "o-camilo",
+      "google": {
+        "query": "O Camilo, Estrada da Ponta da Piedade, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Forbidden Door",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua Primeiro de Maio 6, 8600-282 Lagos, Portugal",
+      "coords": "37.102119, -8.674392",
+      "what": "A hidden speakeasy in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "forbidden-door",
+      "google": {
+        "query": "Forbidden Door, Rua Primeiro de Maio 6, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Black & White Coffee Shop",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Marreiros Neto 40, 8600-754 Lagos, Portugal",
+      "coords": "37.101522, -8.673658",
+      "what": "Café in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "black-and-white-coffee-shop",
+      "google": {
+        "query": "Black & White Coffee Shop, Rua Marreiros Neto 40, 8600-754 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bon Vivant",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua da Vedoria, Lagos, Portugal",
+      "coords": "37.100700, -8.671461",
+      "what": "Bar in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bon-vivant",
+      "google": {
+        "query": "Bon Vivant, Rua da Vedoria, Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Coffee & Waves",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Travessa do Cotovelo 10, 8600-282 Lagos, Portugal",
+      "coords": "37.099263, -8.672278",
+      "what": "Café in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "coffee-and-waves",
+      "google": {
+        "query": "Coffee & Waves, Travessa do Cotovelo 10, 8600-282 Lagos, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Seven Hanging Valleys Trail",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Lagoa, Faro, Portugal",
+      "coords": "37.090137, -8.412943",
+      "what": "A day trip from Lagos.",
+      "why": "Walk the clifftop trail.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "seven-hanging-valleys-trail",
+      "google": {
+        "query": "Seven Hanging Valleys Trail, Lagoa, Faro, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Benagil Cave",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Lagoa, Faro, Portugal",
+      "coords": "37.087210, -8.423732",
+      "what": "A day trip from Lagos.",
+      "why": "Take a boat trip to the caves.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "benagil-cave",
+      "google": {
+        "query": "Benagil Cave, Lagoa, Faro, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Albufeira",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Albufeira, Faro, Portugal",
+      "coords": "37.088241, -8.252634",
+      "what": "A day trip from Lagos.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lagos-albufeira.jpg",
+          "alt": "Albufeira",
+          "credit": "Jose A.",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Albufeira_(Portugal)_(10311600764).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "albufeira",
+      "google": {
+        "query": "Albufeira, Albufeira, Faro, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q373813"
+    },
+    {
+      "name": "Ferragudo",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Ferragudo, Faro, Portugal",
+      "coords": "37.123589, -8.519892",
+      "what": "A day trip from Lagos.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lagos-ferragudo.jpg",
+          "alt": "Ferragudo",
+          "credit": "Francisco Santos (user: xuaxo)",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2007.03.28.pt.lagoa.Ferragudo.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "ferragudo",
+      "google": {
+        "query": "Ferragudo, Ferragudo, Faro, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1023960"
+    },
+    {
+      "name": "Alvor",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Alvor, Faro, Portugal",
+      "coords": "37.129109, -8.592938",
+      "what": "A day trip from Lagos.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lagos-alvor.jpg",
+          "alt": "Alvor",
+          "credit": "Paulo Juntas",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Igreja_Matriz_de_Alvor_-_Torre.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "alvor",
+      "google": {
+        "query": "Alvor, Alvor, Faro, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q449552"
+    },
+    {
+      "name": "Monchique",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Monchique, Faro, Portugal",
+      "coords": "37.317973, -8.555865",
+      "what": "A day trip from Lagos.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/lagos-monchique.jpg",
+          "alt": "Monchique",
+          "credit": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Monchique_-_Portugal_(68381855).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "monchique",
+      "google": {
+        "query": "Monchique, Monchique, Faro, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q957663"
+    }
+  ]
+}

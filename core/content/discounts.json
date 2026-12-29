@@ -1,0 +1,103 @@
+{
+  "items": [
+    {
+      "show": true,
+      "name": "Hostelworld",
+      "kind": "Hostels",
+      "text": "Compare and book hostels anywhere.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/pubref:bio/ar:Homepage/[p_id:1101l596941]/destination:https%3A%2F%2Fwww.hostelworld.com%2F",
+      "city": ""
+    },
+    {
+      "show": true,
+      "name": "St Christopher's Inns",
+      "kind": "Hostels",
+      "text": "Hostels in Barcelona, Amsterdam, London and Edinburgh, all on my map.",
+      "code": "INNMR55",
+      "url": "https://www.st-christophers.co.uk/",
+      "city": "Barcelona"
+    },
+    {
+      "show": true,
+      "name": "City Backpackers Hostel",
+      "kind": "Hostels",
+      "text": "My stay in Stockholm.",
+      "code": "Madyson_Stockholm",
+      "url": "https://www.citybackpackers.se/",
+      "city": "Stockholm"
+    },
+    {
+      "show": true,
+      "name": "GetYourGuide",
+      "kind": "Tours and tickets",
+      "text": "Tours, tickets and day trips.",
+      "code": "MADYSONMYKEL5",
+      "url": "https://www.getyourguide.com/",
+      "city": ""
+    },
+    {
+      "show": true,
+      "name": "Lisbon Boat Party",
+      "kind": "Experiences",
+      "text": "Go, especially at sunset.",
+      "code": "MADYSON5",
+      "url": "https://lisbonboatparty.com/",
+      "city": "Lisbon"
+    },
+    {
+      "show": true,
+      "name": "Roamance eSIM",
+      "kind": "eSIM",
+      "text": "Mobile data for your trip, set up before you land.",
+      "code": "",
+      "url": "https://upf.ai/065vx3ef",
+      "city": ""
+    },
+    {
+      "show": true,
+      "name": "Bounce",
+      "kind": "Luggage storage",
+      "text": "Somewhere to leave your bags between check-out and your next stop.",
+      "code": "MADYBOUNCE",
+      "url": "https://go.bounce.com/MADY6926726306425669",
+      "city": ""
+    },
+    {
+      "show": false,
+      "name": "Worldpackers",
+      "kind": "Work exchange",
+      "text": "Swap a few hours of help for a place to stay.",
+      "code": "MADYSON",
+      "url": "https://www.worldpackers.com/promo/MADYSON?utm_campaign=MADYSON&utm_medium=referral&utm_source=affiliate",
+      "city": ""
+    },
+    {
+      "show": false,
+      "name": "Yes! Hostel",
+      "kind": "Hostels",
+      "text": "Code coming soon.",
+      "code": "",
+      "url": "",
+      "city": "Lisbon"
+    },
+    {
+      "show": false,
+      "name": "Wombat's Hostels",
+      "kind": "Hostels",
+      "text": "Code coming soon.",
+      "code": "",
+      "url": "",
+      "city": "London"
+    },
+    {
+      "show": false,
+      "name": "YellowSquare Hostels",
+      "kind": "Hostels",
+      "text": "Code coming soon.",
+      "code": "",
+      "url": "",
+      "city": ""
+    }
+  ]
+}

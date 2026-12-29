@@ -1,0 +1,1535 @@
+{
+  "name": "London",
+  "country": "United Kingdom",
+  "status": "live",
+  "note": "",
+  "blurb": "Markets, tiny pubs, free museums and queues worth joining.",
+  "centre": "51.5130, -0.1250",
+  "places": [
+    {
+      "name": "St Christopher's Inn London Bridge",
+      "cat": "stay",
+      "area": "London Bridge",
+      "address": "161 Borough High Street, London SE1 1HR, United Kingdom",
+      "coords": "51.502763, -0.091632",
+      "what": "Hostel in London Bridge.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "url": "https://www.st-christophers.co.uk/",
+        "code": "INNMR55",
+        "isSample": false
+      },
+      "id": "st-christophers-inn-london-bridge",
+      "google": {
+        "query": "St Christopher's Inn London Bridge, 161 Borough High Street, London SE1 1HR, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Wombat's City Hostel London",
+      "cat": "stay",
+      "area": "Whitechapel",
+      "address": "7 Dock Street, London E1 8JN, United Kingdom",
+      "coords": "51.510431, -0.068069",
+      "what": "Hostel in Whitechapel.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.wombats-hostels.com/london/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "wombats-city-hostel-london",
+      "google": {
+        "query": "Wombat's City Hostel London, 7 Dock Street, London E1 8JN, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "St Dunstan in the East",
+      "cat": "do",
+      "area": "City of London",
+      "address": "St. Dunstan's Hill, London, United Kingdom",
+      "coords": "51.509681, -0.082514",
+      "what": "Ruins of parish church on St Dunstan's Hill in the City of London, England, UK.",
+      "why": "A bombed church turned into a secret garden near Tower Bridge.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "st-dunstan-in-the-east",
+      "google": {
+        "query": "St Dunstan in the East, St. Dunstan's Hill, London, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q12408518"
+    },
+    {
+      "name": "The Black Pig",
+      "cat": "eat",
+      "area": "Borough Market",
+      "address": "Borough Market Kitchen Winchester Walk, London SE1 9AG, United Kingdom",
+      "coords": "51.505968, -0.090894",
+      "what": "Café in Borough Market.",
+      "why": "At Borough Market. Often called the best sandwich in London.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.theblackpigsandwiches.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-black-pig",
+      "google": {
+        "query": "The Black Pig, Borough Market Kitchen Winchester Walk, London SE1 9AG, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The French House",
+      "cat": "drink",
+      "area": "Soho",
+      "address": "49 Dean Street, London W1D 5BG, United Kingdom",
+      "coords": "51.512739, -0.131714",
+      "what": "Pub in Soho.",
+      "why": "In Soho, where beer only comes in half pints.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.frenchhousesoho.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-french-house",
+      "google": {
+        "query": "The French House, 49 Dean Street, London W1D 5BG, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Leadenhall Market",
+      "cat": "do",
+      "area": "Leadenhall Market",
+      "address": "Gracechurch Street, London EC3V 1LT, United Kingdom",
+      "coords": "51.512729, -0.083569",
+      "what": "Covered market in London, located on Gracechurch Street.",
+      "why": "The Victorian market from Harry Potter.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://leadenhallmarket.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-leadenhall-market.jpg",
+          "alt": "Leadenhall Market",
+          "credit": "Diliff",
+          "license": "CC BY 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "leadenhall-market",
+      "google": {
+        "query": "Leadenhall Market, Gracechurch Street, London EC3V 1LT, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q961148"
+    },
+    {
+      "name": "Milk Beach",
+      "cat": "eat",
+      "area": "Soho",
+      "address": "14 Greek Street, London W1D 4DP, United Kingdom",
+      "coords": "51.514239, -0.130763",
+      "what": "Brunch spot in Soho.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "milk-beach",
+      "google": {
+        "query": "Milk Beach, 14 Greek Street, London W1D 4DP, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bread Ahead",
+      "cat": "eat",
+      "area": "Borough Market",
+      "address": "Cathedral Street, London SE1 9DE, United Kingdom",
+      "coords": "51.505968, -0.090417",
+      "what": "Bakery in Borough Market.",
+      "why": "At Borough Market, for custard doughnuts.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.breadahead.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bread-ahead",
+      "google": {
+        "query": "Bread Ahead, Cathedral Street, London SE1 9DE, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Kappacasein",
+      "cat": "eat",
+      "area": "Borough Market",
+      "address": "1 Stoney Street, London, United Kingdom",
+      "coords": "51.504981, -0.090977",
+      "what": "Restaurant in Borough Market.",
+      "why": "At Borough Market, for toasties and raclette.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "kappacasein",
+      "google": {
+        "query": "Kappacasein, 1 Stoney Street, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Neal's Yard",
+      "cat": "do",
+      "area": "Seven Dials",
+      "address": "Neal's Yard, London, United Kingdom",
+      "coords": "51.514428, -0.126414",
+      "what": "Street in Seven Dials.",
+      "why": "The colourful courtyard in Covent Garden.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "neals-yard",
+      "google": {
+        "query": "Neal's Yard, Neal's Yard, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bun House",
+      "cat": "eat",
+      "area": "Chinatown",
+      "address": "26-27 Lisle Street, London WC2H 7BA, United Kingdom",
+      "coords": "51.511751, -0.129881",
+      "what": "Chinese restaurant in Chinatown.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://bun.house/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bun-house",
+      "google": {
+        "query": "Bun House, 26-27 Lisle Street, London WC2H 7BA, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ye Olde Mitre",
+      "cat": "drink",
+      "area": "Hatton Garden",
+      "address": "1 Ely Court, London EC1N 6SJ, United Kingdom",
+      "coords": "51.518429, -0.107399",
+      "what": "Pub in Hatton Garden.",
+      "why": "A tiny pub hidden down an alley in Holborn.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.yeoldemitreholborn.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ye-olde-mitre",
+      "google": {
+        "query": "Ye Olde Mitre, 1 Ely Court, London EC1N 6SJ, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sir John Soane's Museum",
+      "cat": "do",
+      "area": "Holborn",
+      "address": "13 Lincoln's Inn Fields, London WC2A 3BP, United Kingdom",
+      "coords": "51.517075, -0.117469",
+      "what": "Museum in London.",
+      "why": "A free time capsule of art and antiquities.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.soane.org/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sir-john-soanes-museum",
+      "google": {
+        "query": "Sir John Soane's Museum, 13 Lincoln's Inn Fields, London WC2A 3BP, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2060860"
+    },
+    {
+      "name": "Willows",
+      "cat": "eat",
+      "area": "Clapham Old Town",
+      "address": "11 The Polygon, London, United Kingdom",
+      "coords": "51.463459, -0.141141",
+      "what": "Café in Clapham Old Town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "willows",
+      "google": {
+        "query": "Willows, 11 The Polygon, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Tiny Mammoth",
+      "cat": "eat",
+      "area": "Spitalfields",
+      "address": "7a Lamb Street, London E1 6EA, United Kingdom",
+      "coords": "51.520050, -0.075676",
+      "what": "Café in Spitalfields.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tiny-mammoth",
+      "google": {
+        "query": "Tiny Mammoth, 7a Lamb Street, London E1 6EA, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Noci",
+      "cat": "eat",
+      "area": "Islington",
+      "address": "4-6 Islington Green, London N1 2XA, United Kingdom",
+      "coords": "51.536593, -0.102945",
+      "what": "Italian restaurant in Islington.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://nocirestaurant.co.uk",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "noci",
+      "google": {
+        "query": "Noci, 4-6 Islington Green, London N1 2XA, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Daunt Books",
+      "cat": "do",
+      "area": "Marylebone",
+      "address": "83-84 Marylebone High Street, London W1U 4QW, United Kingdom",
+      "coords": "51.520423, -0.152248",
+      "what": "Bookshop in Marylebone.",
+      "why": "In Marylebone. A beautiful Edwardian bookshop.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://dauntbooks.co.uk/shops/marylebone",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "daunt-books",
+      "google": {
+        "query": "Daunt Books, 83-84 Marylebone High Street, London W1U 4QW, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dan Dan",
+      "cat": "eat",
+      "area": "Borough Market",
+      "address": "34-36 Southwark Street, London, United Kingdom",
+      "coords": "51.504858, -0.093080",
+      "what": "Noodles in Borough Market.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dan-dan",
+      "google": {
+        "query": "Dan Dan, 34-36 Southwark Street, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Lamb & Flag",
+      "cat": "drink",
+      "area": "Covent Garden",
+      "address": "33 Rose Street, London WC2E 9EB, United Kingdom",
+      "coords": "51.511745, -0.125675",
+      "what": "Pub in Covent Garden.",
+      "why": "In Covent Garden. One of the oldest pubs in the West End.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.lambandflagcoventgarden.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-the-lamb-and-flag.jpg",
+          "alt": "The Lamb & Flag",
+          "credit": "Ewan Munro from London, UK",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lamb_and_Flag,_Covent_Garden,_WC2_(3578392482).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "the-lamb-and-flag",
+      "google": {
+        "query": "The Lamb & Flag, 33 Rose Street, London WC2E 9EB, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Columbia Road Flower Market",
+      "cat": "do",
+      "area": "Shoreditch",
+      "address": "Ezra Street, London, United Kingdom",
+      "coords": "51.529354, -0.069428",
+      "what": "Market in Shoreditch.",
+      "why": "Sundays.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-columbia-road-flower-market.jpg",
+          "alt": "Columbia Road Flower Market",
+          "credit": "Jorge Royan",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:London_-_Columbia_Flower_Market_-_2164.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "columbia-road-flower-market",
+      "google": {
+        "query": "Columbia Road Flower Market, Ezra Street, London, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3683798"
+    },
+    {
+      "name": "Boxcar",
+      "cat": "eat",
+      "area": "Marylebone",
+      "address": "7a Wyndham Place, London, United Kingdom",
+      "coords": "51.519516, -0.161583",
+      "what": "Café in Marylebone.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "boxcar",
+      "google": {
+        "query": "Boxcar, 7a Wyndham Place, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mello",
+      "cat": "eat",
+      "area": "Seven Dials",
+      "address": "Earlham Street, London, United Kingdom",
+      "coords": "51.513973, -0.125219",
+      "what": "Sweet treats in Seven Dials.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mello",
+      "google": {
+        "query": "Mello, Earlham Street, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dumpling Shack",
+      "cat": "eat",
+      "area": "Spitalfields",
+      "address": "6b Lamb Street, London E1 6EA, United Kingdom",
+      "coords": "51.519984, -0.075774",
+      "what": "Restaurant in Spitalfields.",
+      "why": "Prawn wontons in chilli oil.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dumpling-shack",
+      "google": {
+        "query": "Dumpling Shack, 6b Lamb Street, London E1 6EA, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Portobello Road Market",
+      "cat": "do",
+      "area": "Notting Hill",
+      "address": "Portobello Road, London, United Kingdom",
+      "coords": "51.516086, -0.205117",
+      "what": "Market in Notting Hill.",
+      "why": "Notting Hill's pastel houses, and the market on Saturdays.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-portobello-road-market.jpg",
+          "alt": "Portobello Road Market",
+          "credit": "Papertree at English Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Portobello_Road,_Notting_Hill.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "portobello-road-market",
+      "google": {
+        "query": "Portobello Road Market, Portobello Road, London, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1813941"
+    },
+    {
+      "name": "M. Manze",
+      "cat": "eat",
+      "area": "Bermondsey",
+      "address": "87 Tower Bridge Road, London SE1 4TW, United Kingdom",
+      "coords": "51.496338, -0.082749",
+      "what": "Restaurant in Bermondsey.",
+      "why": "Traditional pie and mash.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.manze.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "m-manze",
+      "google": {
+        "query": "M. Manze, 87 Tower Bridge Road, London SE1 4TW, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gordon's Wine Bar",
+      "cat": "drink",
+      "area": "Covent Garden",
+      "address": "47 Villiers Street, London WC2N 6NE, United Kingdom",
+      "coords": "51.507917, -0.123318",
+      "what": "Bar in Covent Garden.",
+      "why": "By Embankment. A candlelit cellar and the oldest wine bar in London.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.gordonswinebar.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gordons-wine-bar",
+      "google": {
+        "query": "Gordon's Wine Bar, 47 Villiers Street, London WC2N 6NE, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Little Venice",
+      "cat": "do",
+      "area": "Maida Vale",
+      "address": "London, United Kingdom",
+      "coords": "51.521195, -0.182404",
+      "what": "District of London around the junction of the Paddington Arm of the Grand Union Canal and the Regent's Canal.",
+      "why": "A canal walk with more locals than tourists.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-little-venice.jpg",
+          "alt": "Little Venice",
+          "credit": "Matthias v.d. Elbe",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Little_Venice_in_March.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "little-venice",
+      "google": {
+        "query": "Little Venice, London, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2916164"
+    },
+    {
+      "name": "Eggslut",
+      "cat": "eat",
+      "area": "Bloomsbury",
+      "address": "19 Percy Street, London W1T 1DY, United Kingdom",
+      "coords": "51.518532, -0.132553",
+      "what": "Brunch spot in Bloomsbury.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.eggslut.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-eggslut.jpg",
+          "alt": "Eggslut",
+          "credit": "No Swan So Fine",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:15_to_19_Percy_Street,_Fitzrovia,_September_2021.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "eggslut",
+      "google": {
+        "query": "Eggslut, 19 Percy Street, London W1T 1DY, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Myka",
+      "cat": "eat",
+      "area": "Marylebone",
+      "address": "14 St Christopher's Place, London W1U 1NP, United Kingdom",
+      "coords": "51.515821, -0.150350",
+      "what": "Yogurt in Marylebone.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "myka",
+      "google": {
+        "query": "Myka, 14 St Christopher's Place, London W1U 1NP, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pho London Bridge",
+      "cat": "eat",
+      "area": "Borough Market",
+      "address": "Joiner Street, London, United Kingdom",
+      "coords": "51.505534, -0.086556",
+      "what": "Restaurant in Borough Market.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pho-london-bridge",
+      "google": {
+        "query": "Pho London Bridge, Joiner Street, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Artist's Garden",
+      "cat": "do",
+      "area": "Temple",
+      "address": "Temple, London, United Kingdom",
+      "coords": "51.512999, -0.110048",
+      "what": "Roof garden in Temple.",
+      "why": "A hidden roof garden on top of Temple station.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-artists-garden",
+      "google": {
+        "query": "The Artist's Garden, Temple, London, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3624241"
+    },
+    {
+      "name": "Marugame Udon",
+      "cat": "eat",
+      "area": "Covent Garden",
+      "address": "449 Strand, London WC2R 0QU, United Kingdom",
+      "coords": "51.508716, -0.125688",
+      "what": "Udon in Covent Garden.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "marugame-udon",
+      "google": {
+        "query": "Marugame Udon, 449 Strand, London WC2R 0QU, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cahoots",
+      "cat": "drink",
+      "area": "Soho",
+      "address": "13 Kingly Court, London, United Kingdom",
+      "coords": "51.512436, -0.138523",
+      "what": "Bar in Soho.",
+      "why": "A speakeasy set in an old tube carriage in Soho.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cahoots",
+      "google": {
+        "query": "Cahoots, 13 Kingly Court, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "British Museum",
+      "cat": "do",
+      "area": "Bloomsbury",
+      "address": "Great Russell Street, London WC1B 3DG, United Kingdom",
+      "coords": "51.519312, -0.126877",
+      "what": "National museum in London, United Kingdom.",
+      "why": "A free museum.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.britishmuseum.org",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-british-museum.jpg",
+          "alt": "British Museum",
+          "credit": "Ham",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2_(cropped).JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "british-museum",
+      "google": {
+        "query": "British Museum, Great Russell Street, London WC1B 3DG, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q6373"
+    },
+    {
+      "name": "Juliet's Quality Foods",
+      "cat": "eat",
+      "area": "Tooting",
+      "address": "110 Mitcham Road, London SW17 9NG, United Kingdom",
+      "coords": "51.425398, -0.164861",
+      "what": "Brunch spot in Tooting.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "juliets-quality-foods",
+      "google": {
+        "query": "Juliet's Quality Foods, 110 Mitcham Road, London SW17 9NG, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Rise & Bun",
+      "cat": "eat",
+      "area": "Soho",
+      "address": "14 Golden Square, London W1F 9JG, United Kingdom",
+      "coords": "51.511395, -0.136672",
+      "what": "Sweet treats in Soho.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "rise-and-bun",
+      "google": {
+        "query": "Rise & Bun, 14 Golden Square, London W1F 9JG, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bao",
+      "cat": "eat",
+      "area": "Marylebone",
+      "address": "56 James Street, London, United Kingdom",
+      "coords": "51.515806, -0.150789",
+      "what": "Taiwanese steamed buns in Marylebone.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bao",
+      "google": {
+        "query": "Bao, 56 James Street, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Natural History Museum",
+      "cat": "do",
+      "area": "South Kensington",
+      "address": "Cromwell Road, London SW7 5BD, United Kingdom",
+      "coords": "51.496455, -0.176022",
+      "what": "Museum in London, England, UK.",
+      "why": "A free museum.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.nhm.ac.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "natural-history-museum",
+      "google": {
+        "query": "Natural History Museum, Cromwell Road, London SW7 5BD, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q309388"
+    },
+    {
+      "name": "Bangers",
+      "cat": "eat",
+      "area": "Shoreditch",
+      "address": "5 Leonard Circus, London, United Kingdom",
+      "coords": "51.524466, -0.083951",
+      "what": "Restaurant in Shoreditch.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.bangerslondon.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bangers",
+      "google": {
+        "query": "Bangers, 5 Leonard Circus, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bar Termini",
+      "cat": "drink",
+      "area": "Seven Dials",
+      "address": "7 Old Compton Street, London W1D 5JE, United Kingdom",
+      "coords": "51.513669, -0.129783",
+      "what": "Tiny-bar negronis in Seven Dials.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bar-termini",
+      "google": {
+        "query": "Bar Termini, 7 Old Compton Street, London W1D 5JE, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Tate Modern",
+      "cat": "do",
+      "area": "Bankside",
+      "address": "Bankside, London SE1 9TG, United Kingdom",
+      "coords": "51.507429, -0.099386",
+      "what": "Modern art gallery located in Bankside, London, England.",
+      "why": "A free museum.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.tate.org.uk/visit/tate-modern",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tate-modern",
+      "google": {
+        "query": "Tate Modern, Bankside, London SE1 9TG, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q193375"
+    },
+    {
+      "name": "Regency Café",
+      "cat": "eat",
+      "area": "Westminster",
+      "address": "17-19 Regency Street, London SW1P 4BY, United Kingdom",
+      "coords": "51.494003, -0.132098",
+      "what": "Café in Westminster.",
+      "why": "The classic Westminster greasy spoon, for a full English.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://regencycafe.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-regency-cafe.jpg",
+          "alt": "Regency Café",
+          "credit": "The wub",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Regency_Cafe,_Westminster_(1).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "regency-cafe",
+      "google": {
+        "query": "Regency Café, 17-19 Regency Street, London SW1P 4BY, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Coco Melt",
+      "cat": "eat",
+      "area": "Soho",
+      "address": "132 Wardour Street, London W1F 8ZW, United Kingdom",
+      "coords": "51.514378, -0.134530",
+      "what": "Café in Soho.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "coco-melt",
+      "google": {
+        "query": "Coco Melt, 132 Wardour Street, London W1F 8ZW, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Kin + Deum",
+      "cat": "eat",
+      "area": "London Bridge",
+      "address": "2 Crucifix Lane, London SE1 3JW, United Kingdom",
+      "coords": "51.502237, -0.082060",
+      "what": "Thai restaurant in London Bridge.",
+      "why": "The best Thai.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.kindeum.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "kin-deum",
+      "google": {
+        "query": "Kin + Deum, 2 Crucifix Lane, London SE1 3JW, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "V&A",
+      "cat": "do",
+      "area": "South Kensington",
+      "address": "Cromwell Road, London SW7 2RL, United Kingdom",
+      "coords": "51.496911, -0.172115",
+      "what": "Museum in London, England, United Kingdom.",
+      "why": "A free museum.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.vam.ac.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-v-and-a.jpg",
+          "alt": "V&A",
+          "credit": "Diliff",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Victoria_%26_Albert_Museum_Entrance,_London,_UK_-_Diliff.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "v-and-a",
+      "google": {
+        "query": "V&A, Cromwell Road, London SW7 2RL, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q213322"
+    },
+    {
+      "name": "Senza Fondo",
+      "cat": "eat",
+      "area": "Shoreditch",
+      "address": "1 Rufus Street, London N1 6PE, United Kingdom",
+      "coords": "51.526966, -0.081418",
+      "what": "Italian restaurant in Shoreditch.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.senzafondo.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "senza-fondo",
+      "google": {
+        "query": "Senza Fondo, 1 Rufus Street, London N1 6PE, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Belushi's",
+      "cat": "drink",
+      "area": "London Bridge",
+      "address": "161-165 Borough High Street, London SE1 1HR, United Kingdom",
+      "coords": "51.502820, -0.091802",
+      "what": "Bar in London Bridge.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://belushis.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "belushis",
+      "google": {
+        "query": "Belushi's, 161-165 Borough High Street, London SE1 1HR, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Primrose Hill",
+      "cat": "do",
+      "area": "Primrose Hill",
+      "address": "St Edmund's Terrace, London, United Kingdom",
+      "coords": "51.539061, -0.161640",
+      "what": "Hill and park in the London Borough of Camden, England, UK.",
+      "why": "Watch the sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-primrose-hill.jpg",
+          "alt": "Primrose Hill",
+          "credit": "Louise Ireland",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Primrose_Hill,_London_-16Sept2010.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "primrose-hill",
+      "google": {
+        "query": "Primrose Hill, St Edmund's Terrace, London, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q149942"
+    },
+    {
+      "name": "Nessa",
+      "cat": "eat",
+      "area": "St. James's",
+      "address": "86 Brewer Street, London W1B 5DW, United Kingdom",
+      "coords": "51.510651, -0.137245",
+      "what": "Brunch spot in St. James's.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "nessa",
+      "google": {
+        "query": "Nessa, 86 Brewer Street, London W1B 5DW, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Roll Boys",
+      "cat": "eat",
+      "area": "Soho",
+      "address": "St Giles Square, London, United Kingdom",
+      "coords": "51.515643, -0.129796",
+      "what": "Sweet treats in Soho.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "roll-boys",
+      "google": {
+        "query": "Roll Boys, St Giles Square, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Flat Iron",
+      "cat": "eat",
+      "area": "Soho",
+      "address": "9 Denmark Street, London WC2H 8LS, United Kingdom",
+      "coords": "51.515136, -0.129538",
+      "what": "A cheap steak in Soho.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://flatironsteak.co.uk/restaurant/tottenham-court-road/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "flat-iron",
+      "google": {
+        "query": "Flat Iron, 9 Denmark Street, London WC2H 8LS, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Carnaby Street",
+      "cat": "do",
+      "area": "Soho",
+      "address": "Ganton Street, London, United Kingdom",
+      "coords": "51.513122, -0.138766",
+      "what": "Shopping street in Soho.",
+      "why": "See the Christmas lights here and on Regent Street, in December.",
+      "whyIsSample": false,
+      "when": "evening",
+      "mins": 60,
+      "website": "https://en.wikipedia.org/wiki/Carnaby_Street",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-carnaby-street.jpg",
+          "alt": "Carnaby Street",
+          "credit": "SisterLondon",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Carnaby_London.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "carnaby-street",
+      "google": {
+        "query": "Carnaby Street, Ganton Street, London, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q38778"
+    },
+    {
+      "name": "Dim Sum Duck",
+      "cat": "eat",
+      "area": "King's Cross",
+      "address": "124 King's Cross Road, London WC1X 9DS, United Kingdom",
+      "coords": "51.530218, -0.116426",
+      "what": "Chinese restaurant in King's Cross.",
+      "why": "In King's Cross. A TikTok hit for crispy duck.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dim-sum-duck",
+      "google": {
+        "query": "Dim Sum Duck, 124 King's Cross Road, London WC1X 9DS, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Blues Kitchen",
+      "cat": "drink",
+      "area": "Camden",
+      "address": "111-113 Camden High Street, London NW1 7JN, United Kingdom",
+      "coords": "51.537005, -0.141307",
+      "what": "Bar in Camden.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://theblueskitchen.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-blues-kitchen",
+      "google": {
+        "query": "The Blues Kitchen, 111-113 Camden High Street, London NW1 7JN, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Granger & Co",
+      "cat": "eat",
+      "area": "Notting Hill",
+      "address": "175 Westbourne Grove, London W11 2RS, United Kingdom",
+      "coords": "51.514569, -0.197760",
+      "what": "Brunch spot in Notting Hill.",
+      "why": "In Notting Hill, for ricotta hotcakes.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "granger-and-co",
+      "google": {
+        "query": "Granger & Co, 175 Westbourne Grove, London W11 2RS, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Brasserie Zédel",
+      "cat": "eat",
+      "area": "St. James's",
+      "address": "Sherwood Street, London, United Kingdom",
+      "coords": "51.510598, -0.135550",
+      "what": "French restaurant in St. James's.",
+      "why": "French food in a grand Art Deco hall near Piccadilly.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "brasserie-zedel",
+      "google": {
+        "query": "Brasserie Zédel, Sherwood Street, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Blacklock",
+      "cat": "eat",
+      "area": "Soho",
+      "address": "24 Great Windmill Street, London W1D 7LG, United Kingdom",
+      "coords": "51.511773, -0.134641",
+      "what": "A Sunday roast in Soho.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://theblacklock.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "blacklock",
+      "google": {
+        "query": "Blacklock, 24 Great Windmill Street, London W1D 7LG, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "XOYO",
+      "cat": "drink",
+      "area": "Shoreditch",
+      "address": "32-37 Cowper Street, London, United Kingdom",
+      "coords": "51.525479, -0.085833",
+      "what": "A club in Shoreditch.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.xoyo.co.uk/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "xoyo",
+      "google": {
+        "query": "XOYO, 32-37 Cowper Street, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Fortitude Bakehouse",
+      "cat": "eat",
+      "area": "Bloomsbury",
+      "address": "35 Colonnade, London WC1N 1JA, United Kingdom",
+      "coords": "51.522839, -0.124203",
+      "what": "Café in Bloomsbury.",
+      "why": "The custard and apple morning bun everyone found on TikTok.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.fortitudebakehouse.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "fortitude-bakehouse",
+      "google": {
+        "query": "Fortitude Bakehouse, 35 Colonnade, London WC1N 1JA, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Soho",
+      "cat": "drink",
+      "area": "Soho",
+      "address": "Soho, London, United Kingdom",
+      "coords": "51.514065, -0.135049",
+      "what": "Neighbourhood in Soho.",
+      "why": "Wander through Soho and Covent Garden to pub hop.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-soho.jpg",
+          "alt": "Soho",
+          "credit": "Diliff",
+          "license": "CC BY 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Golden_Square,_Soho,_London_-_September_2006.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "soho",
+      "google": {
+        "query": "Soho, Soho, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Shoreditch",
+      "cat": "drink",
+      "area": "Shoreditch",
+      "address": "Shoreditch, London, United Kingdom",
+      "coords": "51.526669, -0.079893",
+      "what": "Neighbourhood in Shoreditch.",
+      "why": "Head east for cocktail bars.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "shoreditch",
+      "google": {
+        "query": "Shoreditch, Shoreditch, London, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Oxford",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Oxford, Oxfordshire, United Kingdom",
+      "coords": "51.752013, -1.257850",
+      "what": "A day trip from London.",
+      "why": "A university town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-oxford.jpg",
+          "alt": "Oxford",
+          "credit": "Andrew Gray",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Oxford_from_Boars_Hill.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "oxford",
+      "google": {
+        "query": "Oxford, Oxford, Oxfordshire, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q34217"
+    },
+    {
+      "name": "Cambridge",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Cambridge, Cambridgeshire, United Kingdom",
+      "coords": "52.197585, 0.139154",
+      "what": "A day trip from London.",
+      "why": "A university town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-cambridge.jpg",
+          "alt": "Cambridge",
+          "credit": "Andrew Dunn",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:KingsCollegeChapelWest.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cambridge",
+      "google": {
+        "query": "Cambridge, Cambridge, Cambridgeshire, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q21713103"
+    },
+    {
+      "name": "Bath",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Bath, Somerset, United Kingdom",
+      "coords": "51.381386, -2.359696",
+      "what": "A day trip from London.",
+      "why": "The Roman baths and Georgian streets.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bath",
+      "google": {
+        "query": "Bath, Bath, Somerset, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Brighton",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Brighton, Brighton and Hove, United Kingdom",
+      "coords": "50.818025, -0.136639",
+      "what": "A day trip from London.",
+      "why": "The pier and the Lanes.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.brightonpier.co.uk",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "brighton",
+      "google": {
+        "query": "Brighton, Brighton, Brighton and Hove, United Kingdom"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Windsor Castle",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Windsor, Royal Borough of Windsor and Maidenhead, United Kingdom",
+      "coords": "51.483789, -0.604042",
+      "what": "Historic castle, royal residence at Windsor in Berkshire, England, UK.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.rct.uk/visit/windsor-castle",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/london-windsor-castle.jpg",
+          "alt": "Windsor Castle",
+          "credit": "Diliff",
+          "license": "CC BY 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "windsor-castle",
+      "google": {
+        "query": "Windsor Castle, Windsor, Royal Borough of Windsor and Maidenhead, United Kingdom"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q42646"
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "name": "Ericeira",
+  "country": "Portugal",
+  "status": "live",
+  "note": "Surf town",
+  "blurb": "A white-and-blue surf town on the coast north-west of Lisbon.",
+  "centre": "38.9720, -9.4170",
+  "places": [
+    {
+      "name": "WOT Hostel",
+      "cat": "stay",
+      "area": "Old town",
+      "address": "Rua do Paço, Ericeira, Portugal",
+      "coords": "38.965096, -9.416613",
+      "what": "Hotel in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.wotelshub.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "wot-hostel",
+      "google": {
+        "query": "WOT Hostel, Rua do Paço, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Praia dos Pescadores",
+      "cat": "do",
+      "area": "Old town",
+      "address": "Ericeira, Portugal",
+      "coords": "38.964317, -9.419021",
+      "what": "Beach in Ericeira, Portugal.",
+      "why": "Watch the fishermen before 9am, then come back for sunset.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "praia-dos-pescadores",
+      "google": {
+        "query": "Praia dos Pescadores, Ericeira, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q136297704"
+    },
+    {
+      "name": "Tik Tak",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua 5 de Outubro 7, Ericeira, Portugal",
+      "coords": "38.963999, -9.417267",
+      "what": "Portuguese restaurant in the old town.",
+      "why": "Near the main square, for traditional Portuguese food.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tik-tak",
+      "google": {
+        "query": "Tik Tak, Rua 5 de Outubro 7, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Hemingway's",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua do Ericeira 8, Ericeira, Portugal",
+      "coords": "38.962387, -9.417662",
+      "what": "Bar in the old town.",
+      "why": "The busiest bar, with others around it to hop between.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "hemingways",
+      "google": {
+        "query": "Hemingway's, Rua do Ericeira 8, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Praia do Sul",
+      "cat": "do",
+      "area": "Old town",
+      "address": "Ericeira, Portugal",
+      "coords": "38.957631, -9.416017",
+      "what": "Beach in Ericeira, Portugal.",
+      "why": "Watch the sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "praia-do-sul",
+      "google": {
+        "query": "Praia do Sul, Ericeira, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q49323634"
+    },
+    {
+      "name": "GiG (Green is Good)",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Travessa da Misericórdia, Ericeira, Portugal",
+      "coords": "38.965357, -9.418415",
+      "what": "Brunch spot in the old town.",
+      "why": "The most popular brunch spot. Vegetarian and vegan friendly.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gig-green-is-good",
+      "google": {
+        "query": "GiG (Green is Good), Travessa da Misericórdia, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "O Pãozinho das Marias",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Travessa da Fontainha, Ericeira, Portugal",
+      "coords": "38.967621, -9.418929",
+      "what": "Café in the old town.",
+      "why": "Ouriços, Ericeira's own pastry (their answer to the pastel de nata).",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "o-paozinho-das-marias",
+      "google": {
+        "query": "O Pãozinho das Marias, Travessa da Fontainha, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café Joy",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua de Santo António, Ericeira, Portugal",
+      "coords": "38.964607, -9.417903",
+      "what": "Café in the old town.",
+      "why": "On Largo das Ribas, for ocean views. Try the snails.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-joy",
+      "google": {
+        "query": "Café Joy, Rua de Santo António, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ribeira d'Ilhas",
+      "cat": "do",
+      "area": "Alto de Ribeira d'Ilhas",
+      "address": "EN 247, Ericeira, Portugal",
+      "coords": "38.989230, -9.415565",
+      "what": "",
+      "why": "Walk the boardwalk at golden hour. Take a surf lesson: Ericeira is a World Surfing Reserve.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ribeira-dilhas",
+      "google": {
+        "query": "Ribeira d'Ilhas, EN 247, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Secret Oven",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua do Norte 37, 2655-330 Ericeira, Portugal",
+      "coords": "38.966553, -9.418911",
+      "what": "Pizza place in the old town.",
+      "why": "Sourdough pizza you can take down to the beach for sunset.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "secret-oven",
+      "google": {
+        "query": "Secret Oven, Rua do Norte 37, 2655-330 Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Tubo",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Travessa da Esperança 3, Ericeira, Portugal",
+      "coords": "38.963895, -9.417492",
+      "what": "Bar in the old town.",
+      "why": "The post-surf bar with half a VW bus, spilling onto the street with live music.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tubo",
+      "google": {
+        "query": "Tubo, Travessa da Esperança 3, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Praia de São Sebastião",
+      "cat": "do",
+      "area": "Abadia",
+      "address": "Ericeira, Portugal",
+      "coords": "38.972672, -9.420397",
+      "what": "Beach in Ericeira, Portugal.",
+      "why": "Walk the coastal path along the cliffs. Wear proper shoes.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "praia-de-sao-sebastiao",
+      "google": {
+        "query": "Praia de São Sebastião, Ericeira, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q49324019"
+    },
+    {
+      "name": "Brunch Me",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Cinco de Outubro, Ericeira, Portugal",
+      "coords": "38.964742, -9.417370",
+      "what": "Brunch spot in the old town.",
+      "why": "A surprising little oasis inside.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "brunch-me",
+      "google": {
+        "query": "Brunch Me, Rua Cinco de Outubro, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ericeirapão",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua Doutor Eduardo Burnay 63, Ericeira, Portugal",
+      "coords": "38.962265, -9.416527",
+      "what": "Sweet treats in the old town.",
+      "why": "The bakery locals love.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ericeirapao",
+      "google": {
+        "query": "Ericeirapão, Rua Doutor Eduardo Burnay 63, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pepe Verde",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua José Luis Crespo, Ericeira, Portugal",
+      "coords": "38.963301, -9.417602",
+      "what": "Pizza place in the old town.",
+      "why": "Pizza to eat in or take to the beach.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pepe-verde",
+      "google": {
+        "query": "Pepe Verde, Rua José Luis Crespo, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Foz do Lizandro",
+      "cat": "do",
+      "area": "Fonte Boa da Brincosa",
+      "address": "Ericeira, Portugal",
+      "coords": "38.941999, -9.413628",
+      "what": "Beach in Fonte Boa da Brincosa.",
+      "why": "A wide beach where the river meets the sea, calmer for swimming.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/ericeira-foz-do-lizandro.jpg",
+          "alt": "Foz do Lizandro",
+          "credit": "Soares da Silva",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Praia_da_Foz_do_Lizandro.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "foz-do-lizandro",
+      "google": {
+        "query": "Foz do Lizandro, Ericeira, Portugal"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q10352601"
+    },
+    {
+      "name": "Tik Tapas",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua do Ericeira, Ericeira, Portugal",
+      "coords": "38.962181, -9.417683",
+      "what": "Tapas in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tik-tapas",
+      "google": {
+        "query": "Tik Tapas, Rua do Ericeira, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sunset Bamboo",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Travessa do Jogo da Bola, Ericeira, Portugal",
+      "coords": "38.963053, -9.416835",
+      "what": "Bar in the old town.",
+      "why": "A colourful, laid-back bar just off the main bar street. Good for fresh juice and pancakes too.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sunset-bamboo",
+      "google": {
+        "query": "Sunset Bamboo, Travessa do Jogo da Bola, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ericeira old town",
+      "cat": "do",
+      "area": "Old town",
+      "address": "Largo dos Condes da Ericeira, Ericeira, Portugal",
+      "coords": "38.964360, -9.416696",
+      "what": "",
+      "why": "Wander the white-and-blue streets.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ericeira-old-town",
+      "google": {
+        "query": "Ericeira old town, Largo dos Condes da Ericeira, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dear Rose Café",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua de Santo António, Ericeira, Portugal",
+      "coords": "38.964038, -9.417585",
+      "what": "Café in the old town.",
+      "why": "Vegan treats and local art.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dear-rose-cafe",
+      "google": {
+        "query": "Dear Rose Café, Rua de Santo António, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Avó",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua dos Ferreiros 6, Ericeira, Portugal",
+      "coords": "38.965042, -9.417196",
+      "what": "Restaurant in the old town.",
+      "why": "A hidden gem putting a twist on traditional food.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "avo",
+      "google": {
+        "query": "Avó, Rua dos Ferreiros 6, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mar à Vista",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Travessa do Correio, Ericeira, Portugal",
+      "coords": "38.964172, -9.417668",
+      "what": "Seafood restaurant in the old town.",
+      "why": "The locals' favourite seafood spot. Arrive early to get a table.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mar-a-vista",
+      "google": {
+        "query": "Mar à Vista, Travessa do Correio, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mar das Latas",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua Capitão João Lopes, Ericeira, Portugal",
+      "coords": "38.963419, -9.418476",
+      "what": "Bar in the old town.",
+      "why": "A tiny wine and tapas bar for the best sunset seat in town.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mar-das-latas",
+      "google": {
+        "query": "Mar das Latas, Rua Capitão João Lopes, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Tiger & Chick",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua do Caldeira 37a, 2655-249 Ericeira, Portugal",
+      "coords": "38.963709, -9.416863",
+      "what": "Café in the old town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.tigerandchick.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tiger-and-chick",
+      "google": {
+        "query": "Tiger & Chick, Rua do Caldeira 37a, 2655-249 Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mar d'Areia",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua da Fonte do Cabo 49, Ericeira, Portugal",
+      "coords": "38.964661, -9.417238",
+      "what": "Restaurant in the old town.",
+      "why": "Known locally as the best place for grilled fish.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mar-dareia",
+      "google": {
+        "query": "Mar d'Areia, Rua da Fonte do Cabo 49, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Marisqueira Ribamar",
+      "cat": "eat",
+      "area": "Ribamar",
+      "address": "EN 247, Ericeira, Portugal",
+      "coords": "39.005847, -9.420333",
+      "what": "Restaurant in Ribamar.",
+      "why": "In Ribamar, a short walk north. Packed with locals.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "marisqueira-ribamar",
+      "google": {
+        "query": "Marisqueira Ribamar, EN 247, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Santa Marta Lounge Café",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua das Furnas, Ericeira, Portugal",
+      "coords": "38.961023, -9.418845",
+      "what": "Café-bar in the old town.",
+      "why": "Mean Sardine beer (brewed in Ericeira) on a sea-view terrace.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "santa-marta-lounge-cafe",
+      "google": {
+        "query": "Santa Marta Lounge Café, Rua das Furnas, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Casa da Fernanda",
+      "cat": "eat",
+      "area": "Old town",
+      "address": "Rua de Santo António, Ericeira, Portugal",
+      "coords": "38.964672, -9.417942",
+      "what": "Bakery in the old town.",
+      "why": "A café-bakery on the seafront with views of the beach. Go for Ericeira's local pastry (my favourite).",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-da-fernanda",
+      "google": {
+        "query": "Casa da Fernanda, Rua de Santo António, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Boardriders",
+      "cat": "drink",
+      "area": "Abadia",
+      "address": "Largo de São Sebastião 36, Ericeira, Portugal",
+      "coords": "38.969893, -9.420132",
+      "what": "Bar in Abadia.",
+      "why": "The surf shop whose deck fills with live music on Fridays.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "boardriders",
+      "google": {
+        "query": "Boardriders, Largo de São Sebastião 36, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Discoteca Ouriço",
+      "cat": "drink",
+      "area": "Old town",
+      "address": "Rua Capitão João Lopes, Ericeira, Portugal",
+      "coords": "38.962536, -9.418685",
+      "what": "Bar in the old town.",
+      "why": "The club above Praia dos Pescadores, for dancing late.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "discoteca-ourico",
+      "google": {
+        "query": "Discoteca Ouriço, Rua Capitão João Lopes, Ericeira, Portugal"
+      },
+      "whatSource": "OpenStreetMap"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" class="home">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option 7: The 3AM Atlas | Mady's travel map</title>
+<meta name="description" content="Spin the globe, pick a city, and see every hostel, restaurant and day trip Mady recommends, pinned on a map you can explore.">
+<meta name="theme-color" content="#FF3E78">
+<link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../core/css/base.css">
+<link rel="stylesheet" href="../core/css/scene.css">
+<link rel="stylesheet" href="../core/css/home.css">
+<link rel="stylesheet" href="../core/css/adapter.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t7">
+<div id="app" class="app state-world">
+  <div class="sky"></div>
+  <canvas id="globe" aria-label="A globe you can drag to spin. City pins open that city's map." role="img"></canvas>
+  <div class="grip" aria-hidden="true"></div>
+  <div class="orbit" aria-hidden="true"></div>
+  <div id="citymap" aria-label="Street map"></div>
+  <div class="hills"></div>
+  <div class="markers"></div>
+
+  <header class="top"></header>
+
+  <main class="hero">
+    <button class="who" type="button" data-to="meet"><img src="../core/img/mady.jpg" alt="" width="46" height="46"><span><b>Hi, I’m Mady</b><small>This is my travel map</small></span></button>
+    <h1></h1>
+    <p></p>
+    <div class="picker" id="pick-hero"></div>
+  </main>
+  <div class="citybar"><div class="picker" id="pick-city"></div></div>
+
+  <div class="legend" aria-label="Pin colours"></div>
+  <div class="hint">Drag to spin. Click a pin to zoom in.</div>
+  <button class="more" type="button" data-to="meet">Meet Mady</button>
+
+  <aside class="side panel" aria-label="Places in this city"></aside>
+  <article class="card panel" aria-live="polite"></article>
+  <div class="areabar"><span><b></b><small>Pick a city to land</small></span><button class="btn" type="button">Back to the globe</button></div>
+  <div class="mapctl"></div>
+  <div class="attrib"><span class="pre">Map data </span>&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a></div>
+  <div class="mast" aria-hidden="true">The 3AM Atlas</div>
+  <ul class="lines"><li><a class="fly-to" href="#/lisbon/manteigaria-chiado"><b>The best custard tart in Lisbon</b><span>One counter, no debate</span></a></li><li><a href="#suns"><b>Where to watch the sun go down</b><span>Hills, a rooftop and one wine bar</span></a></li><li><a class="fly-to" href="#/malaga/malaga-cathedral"><b>The cathedral roof in Málaga</b><span>Not many visitors know you can</span></a></li></ul>
+  <div class="fx"></div>
+</div>
+
+<div class="below" id="below">
+<section class="toc7"><h2>Contents</h2><ol><li><a href="#/alicante"><b>Alicante</b><span>A castle above the sea, rice dishes and beach days on the Costa Blanca.</span></a></li><li><a href="#/amsterdam"><b>Amsterdam</b><span>Canals, brown cafés, hidden courtyards and very good bakeries.</span></a></li><li><a href="#/barcelona"><b>Barcelona</b><span>Gaudí, the beach, tapas streets and big clubs, all in one city.</span></a></li><li><a href="#/budapest"><b>Budapest</b><span>Ruin bars, thermal baths and the Danube lit up at night.</span></a></li><li><a href="#/edinburgh"><b>Edinburgh</b><span>Old pubs, steep closes, a castle and hills to climb for sunset.</span></a></li><li><a href="#/ericeira"><b>Ericeira</b><span>A white-and-blue surf town on the coast north-west of Lisbon.</span></a></li><li><a href="#/granada"><b>Granada</b><span>The Alhambra, sunset viewpoints and white streets under the Sierra Nevada.</span></a></li><li><a href="#/krakow"><b>Krakow</b><span>Pierogi, candlelit bars in Kazimierz and a grand main square.</span></a></li><li><a href="#/lagos"><b>Lagos</b><span>Golden cliffs, sea caves and a small old town that stays up late, on Portugal’s Algarve coast.</span></a></li><li><a href="#/lisbon"><b>Lisbon</b><span>Seven hills, tiled streets and a sunset from every viewpoint. Mady’s second home.</span></a></li><li><a href="#/london"><b>London</b><span>Markets, tiny pubs, free museums and queues worth joining.</span></a></li><li><a href="#/madrid"><b>Madrid</b><span>Rooftops, parks, tapas and hidden cocktail bars in the Spanish capital.</span></a></li><li><a href="#/malaga"><b>Málaga</b><span>Picasso, tapas counters and grilled sardines on the beach.</span></a></li><li><a href="#/porto"><b>Porto</b><span>Tiled churches, port cellars and sunset over the Douro.</span></a></li><li><a href="#/prague"><b>Prague</b><span>Old pubs, castle views and beer gardens at sunset.</span></a></li><li><a href="#/seville"><b>Seville</b><span>Orange trees, tapas bars, palaces and flamenco in the south of Spain.</span></a></li><li><a href="#/stockholm"><b>Stockholm</b><span>Cardamom buns, island museums and sunset lookouts on Söder.</span></a></li><li><a href="#/toronto"><b>Toronto</b><span>Home base. A city of neighbourhoods, each with its own main street and its own food.</span></a></li><li><a href="#/venice"><b>Venice</b><span>Cicchetti, spritz and quiet canals away from the crowds.</span></a></li></ol></section><section class="suns7" id="suns"><figure><img src="../core/img/places/senhora-do-monte-2.jpg" alt="Lisbon from the Senhora do Monte viewpoint" loading=lazy></figure><div><h2>Where to watch the sun go down</h2><ul><li><a href="#/lisbon/senhora-do-monte"><b>Miradouro da Senhora do Monte, Lisbon</b><span>One of the best miradouros for sunset.</span></a></li><li><a href="#/granada/mirador-de-san-cristobal"><b>Mirador de San Cristóbal, Granada</b><span>Quieter, with the full panorama.</span></a></li><li><a href="#/seville/las-setas-metropol-parasol"><b>Las Setas, Seville</b><span>Watch it on the walkway on top.</span></a></li><li><a href="#/prague/vitkov-hill"><b>Vítkov Hill, Prague</b><span>A crowd-free sunset over the city.</span></a></li><li><a href="#/edinburgh/calton-hill"><b>Calton Hill, Edinburgh</b><span>Watch the sunset.</span></a></li><li><a href="#/ericeira/mar-das-latas"><b>Mar das Latas, Ericeira</b><span>A tiny wine and tapas bar for the best sunset seat in town.</span></a></li><li><a href="#/porto/jardim-do-morro"><b>Jardim do Morro, Porto</b><span>Go for sunset.</span></a></li></ul></div></section><section class="duo7"><article><figure><img src="../core/img/places/manteigaria-chiado-1.jpg" alt="Manteigaria, Lisbon" loading=lazy></figure><h2>The tart, settled</h2><ul><li><a href="#/lisbon/manteigaria-chiado"><b>Manteigaria</b><span>The best pastel de natas. There is one in Porto too.</span></a></li><li><a href="#/lisbon/natelier"><b>N’atelier</b><span>Flavoured pastel de natas.</span></a></li><li><a href="#/lisbon/vegan-nata"><b>Vegan Nata</b><span>Vegan pastel de natas.</span></a></li><li><a href="#/ericeira/o-paozinho-das-marias"><b>O Pãozinho das Marias, Ericeira</b><span>Ouriços, the town’s own pastry and its answer to the pastel de nata.</span></a></li></ul></article><article><figure><img src="../core/img/places/pink-street-1.jpg" alt="Pink Street, Lisbon" loading=lazy></figure><h2>Doors you would walk past</h2><ul><li><a href="#/barcelona/paradiso"><b>Paradiso, Barcelona</b><span>Hidden behind a pastrami bar’s fridge door.</span></a></li><li><a href="#/london/cahoots"><b>Cahoots, London</b><span>Set in an old tube carriage in Soho.</span></a></li><li><a href="#/madrid/fat-cats-cocktail-house"><b>Fat Cats, Madrid</b><span>Decorated like a luxurious 70s Palm Beach mansion.</span></a></li><li><a href="#/prague/anonymous-bar"><b>Anonymous Bar, Prague</b><span>A theatrical cocktail menu.</span></a></li></ul></article></section><section class="ed7" id="meet"><img src="../core/img/mady.jpg" alt="Mady" loading="lazy"><div><h2>From the editor</h2><p>I have backpacked through 30+ countries, and this map is where I keep the places I would send a friend to. I live between Toronto and Portugal, and I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.</p><p class="sig">Mady</p><div class="acts"><a class="btn" href="work-with-me.html">Work with me</a><a class="btn quiet" href="about.html">More about me</a></div></div></section><p class="cred">Earth: NASA Blue Marble. Photos: <a href="https://commons.wikimedia.org/wiki/File:Lisbon_from_Miradouro_da_Senhora_do_Monte.jpg" target="_blank" rel="noopener">Miradouro da Senhora do Monte</a> by Stavros Argyropoulos (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Lisboa_L1190050_(25113863982).jpg" target="_blank" rel="noopener">Manteigaria</a> by tak.wing (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Lisbon_Pink_Street_(24429659302).jpg" target="_blank" rel="noopener">Pink Street</a> by Pedro Ribeiro Simões (CC BY 2.0).</p>
+</div>
+<footer class="site"></footer>
+<noscript><p style="padding:24px">This map needs JavaScript. You can still read <a href="destinations.html">the list of destinations</a>.</p></noscript>
+
+<script src="../core/vendor/d3-array.min.js"></script>
+<script src="../core/vendor/d3-geo.min.js"></script>
+<script src="../core/vendor/topojson-client.min.js"></script>
+<script src="../core/vendor/world.js"></script>
+<script src="../core/vendor/maplibre-gl.js"></script>
+<script src="../core/js/globes.js"></script>
+<script src="../core/js/theme-kit.js"></script>
+<script src="theme.js"></script>
+<script type="module" src="../core/js/home.js"></script>
+</body>
+</html>

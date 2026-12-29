@@ -1,0 +1,1150 @@
+{
+  "name": "Prague",
+  "country": "Czechia",
+  "status": "live",
+  "note": "",
+  "blurb": "Old pubs, castle views and beer gardens at sunset.",
+  "centre": "50.0830, 14.4250",
+  "places": [
+    {
+      "name": "MadHouse Prague",
+      "cat": "stay",
+      "area": "New Town",
+      "address": "Spálená 39, 11000 Prague, Czechia",
+      "coords": "50.081033, 14.419451",
+      "what": "Hostel in the New Town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.themadhouseprague.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "madhouse-prague",
+      "google": {
+        "query": "MadHouse Prague, Spálená 39, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dream Hostel",
+      "cat": "stay",
+      "area": "New Town",
+      "address": "Ve Smečkách 23, 110 00 Prague, Czechia",
+      "coords": "50.079317, 14.427125",
+      "what": "Hostel in the New Town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "dream-hostel",
+      "google": {
+        "query": "Dream Hostel, Ve Smečkách 23, 110 00 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Charles Bridge",
+      "cat": "do",
+      "area": "Lesser Town",
+      "address": "Karlův most, Prague, Czechia",
+      "coords": "50.086472, 14.411369",
+      "what": "Bridge in Prague, Czech Republic.",
+      "why": "Walk it at sunrise, before the crowds.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "charles-bridge",
+      "google": {
+        "query": "Charles Bridge, Karlův most, Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q204871"
+    },
+    {
+      "name": "Sisters Bistro",
+      "cat": "eat",
+      "area": "New Town",
+      "address": "Spálená 75/16, Prague, Czechia",
+      "coords": "50.080886, 14.419884",
+      "what": "Restaurant in the New Town.",
+      "why": "Chlebíčky, the Czech open sandwiches.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.sistersbistro.cz",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sisters-bistro",
+      "google": {
+        "query": "Sisters Bistro, Spálená 75/16, Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lokál U Bílé kuželky",
+      "cat": "drink",
+      "area": "Lesser Town",
+      "address": "Míšeňská 12, 11800 Prague, Czechia",
+      "coords": "50.087682, 14.407501",
+      "what": "Bar in the Lesser Town.",
+      "why": "In Malá Strana. The underground pub locals love.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://lokal-ubilekuzelky.ambi.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lokal-u-bile-kuzelky",
+      "google": {
+        "query": "Lokál U Bílé kuželky, Míšeňská 12, 11800 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Prague Castle",
+      "cat": "do",
+      "area": "Hradčany",
+      "address": "Hradčany 1, 119 00 Prague, Czechia",
+      "coords": "50.090811, 14.401654",
+      "what": "Castle complex in Prague, Czech Republic, dating from the 9th century.",
+      "why": "See the castle and the Golden Lane.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.hrad.cz",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-prague-castle.jpg",
+          "alt": "Prague Castle",
+          "credit": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Castillo_de_Praga,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_209.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "prague-castle",
+      "google": {
+        "query": "Prague Castle, Hradčany 1, 119 00 Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q193369"
+    },
+    {
+      "name": "Café Savoy",
+      "cat": "eat",
+      "area": "Smíchov",
+      "address": "Vítězná 124/5, 15000 Prague, Czechia",
+      "coords": "50.080926, 14.407216",
+      "what": "Brunch spot in Smíchov.",
+      "why": "Good for medovník, the Czech honey cake, too.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://cafesavoy.ambi.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-savoy",
+      "google": {
+        "query": "Café Savoy, Vítězná 124/5, 15000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Angelato",
+      "cat": "eat",
+      "area": "Starý Bubeneč",
+      "address": "Dejvická, Prague, Czechia",
+      "coords": "50.098119, 14.400924",
+      "what": "Café in Starý Bubeneč.",
+      "why": "The best gelato in Prague.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "angelato",
+      "google": {
+        "query": "Angelato, Dejvická, Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Naše maso",
+      "cat": "eat",
+      "area": "Josefov",
+      "address": "Dlouhá 39, 11000 Prague, Czechia",
+      "coords": "50.090798, 14.426856",
+      "what": "Butcher in Josefov.",
+      "why": "A butcher shop where you eat standing up. Try the meatloaf.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://nasemaso.ambi.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "nase-maso",
+      "google": {
+        "query": "Naše maso, Dlouhá 39, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Golden Lane",
+      "cat": "do",
+      "area": "Hradčany",
+      "address": "Golden Lane, Prague, Czechia",
+      "coords": "50.092057, 14.404270",
+      "what": "Row of tiny coloured houses in Prague Castle.",
+      "why": "See it with Prague Castle.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-golden-lane.jpg",
+          "alt": "Golden Lane",
+          "credit": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Callej%C3%B3n_del_oro,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_139.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "golden-lane",
+      "google": {
+        "query": "Golden Lane, Golden Lane, Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1535529"
+    },
+    {
+      "name": "Paprika",
+      "cat": "eat",
+      "area": "New Town",
+      "address": "Rumunská 8/16, 120 00 Prague, Czechia",
+      "coords": "50.073885, 14.432104",
+      "what": "Falafel and hummus in the New Town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://my-paprika.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "paprika",
+      "google": {
+        "query": "Paprika, Rumunská 8/16, 120 00 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "U Zlatého tygra",
+      "cat": "drink",
+      "area": "Old Town",
+      "address": "Husova 228/17, 11000 Prague, Czechia",
+      "coords": "50.085836, 14.418040",
+      "what": "Bar in the Old Town.",
+      "why": "The classic Old Town pub.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.uzlatehotygra.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "u-zlateho-tygra",
+      "google": {
+        "query": "U Zlatého tygra, Husova 228/17, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Astronomical Clock",
+      "cat": "do",
+      "area": "Old Town",
+      "address": "Old Town Square, Prague, Czechia",
+      "coords": "50.086980, 14.420714",
+      "what": "Astronomical clock in Prague, Czech Republic.",
+      "why": "Watch it strike the hour.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "astronomical-clock",
+      "google": {
+        "query": "Astronomical Clock, Old Town Square, Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q729370"
+    },
+    {
+      "name": "Pilot Café Letná",
+      "cat": "eat",
+      "area": "Letná",
+      "address": "Jirečkova, Prague, Czechia",
+      "coords": "50.099593, 14.424312",
+      "what": "Café in Letná.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pilot-cafe-letna",
+      "google": {
+        "query": "Pilot Café Letná, Jirečkova, Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lokál",
+      "cat": "eat",
+      "area": "Josefov",
+      "address": "Dlouhá 33, 11000 Prague, Czechia",
+      "coords": "50.090696, 14.425758",
+      "what": "Restaurant in Josefov.",
+      "why": "Goulash, svíčková and schnitzel.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://lokal-dlouha.ambi.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lokal",
+      "google": {
+        "query": "Lokál, Dlouhá 33, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Strahov Monastery",
+      "cat": "do",
+      "area": "Hradčany",
+      "address": "Strahovské nádvoří 132/1, 11800 Prague, Czechia",
+      "coords": "50.086293, 14.388709",
+      "what": "Monastic library in Czech Republic.",
+      "why": "See the library, then the vineyard view of the castle.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.strahovskyklaster.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-strahov-monastery.jpg",
+          "alt": "Strahov Monastery",
+          "credit": "VitVit",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Strahov_knihovna_2.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "strahov-monastery",
+      "google": {
+        "query": "Strahov Monastery, Strahovské nádvoří 132/1, 11800 Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q12056498"
+    },
+    {
+      "name": "Sugo",
+      "cat": "eat",
+      "area": "Florenc",
+      "address": "Sokolovská 107, 186 00 Prague, Czechia",
+      "coords": "50.092162, 14.443367",
+      "what": "Restaurant in Florenc.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sugo",
+      "google": {
+        "query": "Sugo, Sokolovská 107, 186 00 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "U Fleků",
+      "cat": "drink",
+      "area": "New Town",
+      "address": "Křemencova 1651/11, 11000 Prague, Czechia",
+      "coords": "50.078898, 14.416976",
+      "what": "Bar in the New Town.",
+      "why": "A brewery pouring its own dark beer for centuries.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://ufleku.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-u-fleku.jpg",
+          "alt": "U Fleků",
+          "credit": "Patrick-Emil Zörner (Paddy)",
+          "license": "CC BY-SA 2.0 de",
+          "source": "https://commons.wikimedia.org/wiki/File:Praha_2005-09-19_U_Fleku-00.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "u-fleku",
+      "google": {
+        "query": "U Fleků, Křemencova 1651/11, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Petřín lookout tower",
+      "cat": "do",
+      "area": "Lesser Town",
+      "address": "křížová cesta, Prague, Czechia",
+      "coords": "50.083508, 14.395096",
+      "what": "Tower in Prague.",
+      "why": "Take the funicular up Petřín Hill and climb the tower.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "petrin-lookout-tower",
+      "google": {
+        "query": "Petřín lookout tower, křížová cesta, Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q12256"
+    },
+    {
+      "name": "Tisse Bakery",
+      "cat": "eat",
+      "area": "Vinohrady",
+      "address": "Krkonošská, Prague, Czechia",
+      "coords": "50.079841, 14.446760",
+      "what": "Café in Vinohrady.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tisse-bakery",
+      "google": {
+        "query": "Tisse Bakery, Krkonošská, Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Neapolis Pizza",
+      "cat": "eat",
+      "area": "Vinohrady",
+      "address": "Vinohradská 112, 13000 Prague, Czechia",
+      "coords": "50.077454, 14.456785",
+      "what": "Pizza in Vinohrady.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://neapolis.eu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "neapolis-pizza",
+      "google": {
+        "query": "Neapolis Pizza, Vinohradská 112, 13000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Letná beer garden",
+      "cat": "do",
+      "area": "Letná",
+      "address": "Letenské sady, Prague, Czechia",
+      "coords": "50.095482, 14.422553",
+      "what": "Beer garden in Letná park.",
+      "why": "Watch the sunset over the bridges.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-letna-beer-garden.jpg",
+          "alt": "Letná beer garden",
+          "credit": "Aktron",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Praha,_Hole%C5%A1ovice,_podzim_na_Letn%C3%A9.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "letna-beer-garden",
+      "google": {
+        "query": "Letná beer garden, Letenské sady, Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3500624"
+    },
+    {
+      "name": "Grön",
+      "cat": "eat",
+      "area": "New Town",
+      "address": "Anglická 21, 120 00 Prague, Czechia",
+      "coords": "50.076435, 14.434143",
+      "what": "Healthy food in the New Town.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gron",
+      "google": {
+        "query": "Grön, Anglická 21, 120 00 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Týnská literární kavárna",
+      "cat": "drink",
+      "area": "Josefov",
+      "address": "Týnská 630/6, 11000 Prague, Czechia",
+      "coords": "50.088371, 14.423459",
+      "what": "Bar in Josefov.",
+      "why": "A hidden literary café with a huge courtyard.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.tynskakavarna.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tynska-literarni-kavarna",
+      "google": {
+        "query": "Týnská literární kavárna, Týnská 630/6, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Vítkov Hill",
+      "cat": "do",
+      "area": "Florenc",
+      "address": "U Památníku 1900, 130 00 Prague, Czechia",
+      "coords": "50.088533, 14.450183",
+      "what": "War memorial in Prague.",
+      "why": "A crowd-free sunset over the city.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-vitkov-hill.jpg",
+          "alt": "Vítkov Hill",
+          "credit": "Michal Kmínek",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pam%C3%A1tn%C3%ADk_N%C3%A1rodn%C3%AD_pam%C3%A1tn%C3%ADk_(%C5%BDi%C5%BEkov).JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "vitkov-hill",
+      "google": {
+        "query": "Vítkov Hill, U Památníku 1900, 130 00 Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3333173"
+    },
+    {
+      "name": "Café Louvre",
+      "cat": "eat",
+      "area": "Old Town",
+      "address": "Národní 22, 11000 Prague, Czechia",
+      "coords": "50.082067, 14.418731",
+      "what": "Brunch spot in the Old Town.",
+      "why": "Where Kafka and Einstein drank coffee.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.cafelouvre.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-cafe-louvre.jpg",
+          "alt": "Café Louvre",
+          "credit": "VitVit",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Praha_Caf%C3%A9_Louvre_kav%C3%A1rna.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cafe-louvre",
+      "google": {
+        "query": "Café Louvre, Národní 22, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sumi Garden",
+      "cat": "eat",
+      "area": "Vinohrady",
+      "address": "Slavíkova 18, 13000 Prague, Czechia",
+      "coords": "50.079968, 14.447590",
+      "what": "Sushi in Vinohrady.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.sumigarden.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "sumi-garden",
+      "google": {
+        "query": "Sumi Garden, Slavíkova 18, 13000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Jewish Quarter and Old Jewish Cemetery",
+      "cat": "do",
+      "area": "Josefov",
+      "address": "U Starého hřbitova, Prague, Czechia",
+      "coords": "50.089976, 14.417278",
+      "what": "Cemetery in Prague.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.jewishmuseum.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-jewish-quarter-and-old-jewish-cemetery.jpg",
+          "alt": "Jewish Quarter and Old Jewish Cemetery",
+          "credit": "Photo: Andreas Praefcke",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Praha_Jewish_Cemetery_2003.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "jewish-quarter-and-old-jewish-cemetery",
+      "google": {
+        "query": "Jewish Quarter and Old Jewish Cemetery, U Starého hřbitova, Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q438026"
+    },
+    {
+      "name": "Malostranská beseda",
+      "cat": "eat",
+      "area": "Lesser Town",
+      "address": "Malostranské náměstí 35/21, 11800 Prague, Czechia",
+      "coords": "50.088296, 14.404904",
+      "what": "Pub in the Lesser Town.",
+      "why": "Where the locals go.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.malostranska-beseda.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "malostranska-beseda",
+      "google": {
+        "query": "Malostranská beseda, Malostranské náměstí 35/21, 11800 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café-Bar Duende",
+      "cat": "drink",
+      "area": "Old Town",
+      "address": "Karoliny Světlé 277/30, 11000 Prague, Czechia",
+      "coords": "50.084220, 14.414228",
+      "what": "Bar in the Old Town.",
+      "why": "A tiny bar for free-spirited locals. Try the malinovka.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-bar-duende",
+      "google": {
+        "query": "Café-Bar Duende, Karoliny Světlé 277/30, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Wallenstein Garden",
+      "cat": "do",
+      "area": "Lesser Town",
+      "address": "Valdštejnská, Prague, Czechia",
+      "coords": "50.090175, 14.407568",
+      "what": "Park in Prague 1, Czech Republic.",
+      "why": "A hidden palace garden with peacocks.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-wallenstein-garden.jpg",
+          "alt": "Wallenstein Garden",
+          "credit": "VitVit",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "wallenstein-garden",
+      "google": {
+        "query": "Wallenstein Garden, Valdštejnská, Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q10719191"
+    },
+    {
+      "name": "Skautský institut",
+      "cat": "eat",
+      "area": "Old Town",
+      "address": "Staroměstské náměstí 4/1, 110 00 Prague, Czechia",
+      "coords": "50.086622, 14.419869",
+      "what": "Café in the Old Town.",
+      "why": "A hidden café and reading room right next to the Astronomical Clock.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.skautskyinstitut.cz/staromak/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "skautsky-institut",
+      "google": {
+        "query": "Skautský institut, Staroměstské náměstí 4/1, 110 00 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café Imperial",
+      "cat": "eat",
+      "area": "Florenc",
+      "address": "Na Poříčí 15, 11000 Prague, Czechia",
+      "coords": "50.089818, 14.432650",
+      "what": "Restaurant in Florenc.",
+      "why": "Czech classics in a tiled hall.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.cafeimperial.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-cafe-imperial.jpg",
+          "alt": "Café Imperial",
+          "credit": "DIMSFIKAS",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cafe_Imperial_in_Prague_interior.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cafe-imperial",
+      "google": {
+        "query": "Café Imperial, Na Poříčí 15, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lennon Wall",
+      "cat": "do",
+      "area": "Lesser Town",
+      "address": "Velkopřevorské náměstí, Prague, Czechia",
+      "coords": "50.086239, 14.406815",
+      "what": "Wall in Prague, Czech Republic.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-lennon-wall.jpg",
+          "alt": "Lennon Wall",
+          "credit": "Adam Zivner",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:JohnLennonWall.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "lennon-wall",
+      "google": {
+        "query": "Lennon Wall, Velkopřevorské náměstí, Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1630131"
+    },
+    {
+      "name": "Hemingway Bar",
+      "cat": "drink",
+      "area": "Old Town",
+      "address": "Karoliny Světlé 26, 11000 Prague, Czechia",
+      "coords": "50.084010, 14.414321",
+      "what": "Bar in the Old Town.",
+      "why": "Some of the best cocktails in Europe.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "hemingway-bar",
+      "google": {
+        "query": "Hemingway Bar, Karoliny Světlé 26, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Náplavka farmers' market",
+      "cat": "do",
+      "area": "Vyšehrad",
+      "address": "Novoměstská náplavka, Prague, Czechia",
+      "coords": "50.068800, 14.414436",
+      "what": "Market in Vyšehrad.",
+      "why": "On the riverbank, Saturdays.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.farmarsketrziste.cz/naplavka",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "naplavka-farmers-market",
+      "google": {
+        "query": "Náplavka farmers' market, Novoměstská náplavka, Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Kavárna Slavia",
+      "cat": "eat",
+      "area": "Old Town",
+      "address": "Smetanovo nábřeží 1012/2, 11000 Prague, Czechia",
+      "coords": "50.081541, 14.413244",
+      "what": "Café in the Old Town.",
+      "why": "A classic river-view café.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.cafeslavia.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-kavarna-slavia.jpg",
+          "alt": "Kavárna Slavia",
+          "credit": "VitVit",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_La%C5%BEansk%C3%BDch_celek.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "kavarna-slavia",
+      "google": {
+        "query": "Kavárna Slavia, Smetanovo nábřeží 1012/2, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Vyšehrad",
+      "cat": "do",
+      "area": "Vyšehrad",
+      "address": "K Rotundě, Prague, Czechia",
+      "coords": "50.064210, 14.419770",
+      "what": "Historic fort in Prague.",
+      "why": "The old fortress with river views.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-vysehrad.jpg",
+          "alt": "Vyšehrad",
+          "credit": "Tilman2007",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Praha_2,_Pevnost_Vy%C5%A1ehrad_20170808_014.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "vysehrad",
+      "google": {
+        "query": "Vyšehrad, K Rotundě, Prague, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q616334"
+    },
+    {
+      "name": "Anonymous Bar",
+      "cat": "drink",
+      "area": "Old Town",
+      "address": "Michalská 12, 11000 Prague, Czechia",
+      "coords": "50.085198, 14.420037",
+      "what": "Bar in the Old Town.",
+      "why": "A speakeasy with a theatrical cocktail menu.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.anonymousbar.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "anonymous-bar",
+      "google": {
+        "query": "Anonymous Bar, Michalská 12, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Iveta Fabešová",
+      "cat": "eat",
+      "area": "New Town",
+      "address": "Belgická 270/30, 12000 Prague, Czechia",
+      "coords": "50.073449, 14.436013",
+      "what": "Café in the New Town.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://ivetafabesova.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "iveta-fabesova",
+      "google": {
+        "query": "Iveta Fabešová, Belgická 270/30, 12000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Riegrovy sady beer garden",
+      "cat": "drink",
+      "area": "Vinohrady",
+      "address": "promenáda Pawla Adamowicze, Prague, Czechia",
+      "coords": "50.080179, 14.441236",
+      "what": "Park in Vinohrady.",
+      "why": "In Vinohrady, for sunset with a castle view.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 90,
+      "website": "https://www.prague.eu/en/object/places/508/rieger-gardens-riegrovy-sady",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-riegrovy-sady-beer-garden.jpg",
+          "alt": "Riegrovy sady beer garden",
+          "credit": "Chmee2",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Riegrovy_sady3.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "riegrovy-sady-beer-garden",
+      "google": {
+        "query": "Riegrovy sady beer garden, promenáda Pawla Adamowicze, Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Karlovy lázně",
+      "cat": "drink",
+      "area": "Old Town",
+      "address": "Smetanovo nábřeží 1, 11000 Prague, Czechia",
+      "coords": "50.085395, 14.413865",
+      "what": "Club in the Old Town.",
+      "why": "One of the best clubs. Five floors by Charles Bridge.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.karlovylazne.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-karlovy-lazne.jpg",
+          "alt": "Karlovy lázně",
+          "credit": "cs:ŠJů",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Karlovy_l%C3%A1zn%C4%9B.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "karlovy-lazne",
+      "google": {
+        "query": "Karlovy lázně, Smetanovo nábřeží 1, 11000 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Roxy",
+      "cat": "drink",
+      "area": "Josefov",
+      "address": "Dlouhá 33, 110 00 Prague, Czechia",
+      "coords": "50.090717, 14.425906",
+      "what": "Bar in Josefov.",
+      "why": "One of the best clubs.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "roxy",
+      "google": {
+        "query": "Roxy, Dlouhá 33, 110 00 Prague, Czechia"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Český Krumlov",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Český Krumlov, Czechia",
+      "coords": "48.810653, 14.315059",
+      "what": "A day trip from Prague.",
+      "why": "A fairytale town with a castle.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-cesky-krumlov.jpg",
+          "alt": "Český Krumlov",
+          "credit": "Xth-Floor",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%C4%8Cesk%C3%BD_Krumlov,_historick%C3%A9_j%C3%A1dro.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cesky-krumlov",
+      "google": {
+        "query": "Český Krumlov, Český Krumlov, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q188082"
+    },
+    {
+      "name": "Karlštejn Castle",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Karlštejn, okres Beroun, Czechia",
+      "coords": "49.939361, 14.188254",
+      "what": "Gothic castle in the Czech Republic founded by Charles IV.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.hrad-karlstejn.cz",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-karlstejn-castle.jpg",
+          "alt": "Karlštejn Castle",
+          "credit": "Jürgen Regel, Marian…",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Burg_Karlstein_-_Karl%C5%A1tejn_-_panoramio.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "karlstejn-castle",
+      "google": {
+        "query": "Karlštejn Castle, Karlštejn, okres Beroun, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q266698"
+    },
+    {
+      "name": "Karlovy Vary",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Karlovy Vary, okres Karlovy Vary, Czechia",
+      "coords": "50.230622, 12.870144",
+      "what": "A day trip from Prague.",
+      "why": "The spa town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.karlovyvary.cz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/prague-karlovy-vary.jpg",
+          "alt": "Karlovy Vary",
+          "credit": "rboed*",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Karlovy_Vary_-_2021_2.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "karlovy-vary",
+      "google": {
+        "query": "Karlovy Vary, Karlovy Vary, okres Karlovy Vary, Czechia"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q384544"
+    }
+  ]
+}

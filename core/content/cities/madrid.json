@@ -1,0 +1,1233 @@
+{
+  "name": "Madrid",
+  "country": "Spain",
+  "status": "live",
+  "note": "",
+  "blurb": "Rooftops, parks, tapas and hidden cocktail bars in the Spanish capital.",
+  "centre": "40.4180, -3.7000",
+  "places": [
+    {
+      "name": "The Hat Madrid",
+      "cat": "stay",
+      "area": "Los Austrias",
+      "address": "Calle Imperial 9, 28012 Madrid, Spain",
+      "coords": "40.414279, -3.707080",
+      "what": "Hostel in Los Austrias.",
+      "why": "Social but chiller vibes.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://thehatmadrid.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-hat-madrid",
+      "google": {
+        "query": "The Hat Madrid, Calle Imperial 9, 28012 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "2060 The Newton Hostel",
+      "cat": "stay",
+      "area": "Embajadores",
+      "address": "Calle de la Cabeza 11, 28012 Madrid, Spain",
+      "coords": "40.411843, -3.703482",
+      "what": "Hostel in Embajadores.",
+      "why": "Social, fun vibes.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "newtown-2060",
+      "google": {
+        "query": "2060 The Newton Hostel, Calle de la Cabeza 11, 28012 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Parque de El Retiro",
+      "cat": "do",
+      "area": "Jerónimos",
+      "address": "Paseo Julio Romero de Torres, Madrid, Spain",
+      "coords": "40.414864, -3.682713",
+      "what": "Urban park in Madrid, Spain.",
+      "why": "Rent a rowboat and see the Palacio de Cristal.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-parque-de-el-retiro.jpg",
+          "alt": "Parque de El Retiro",
+          "credit": "pictures Jettcom",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:June_Parc_Retiro_Madrid_-_Mythos_Spain_Photography_2014_-_panoramio_(8).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "parque-de-el-retiro",
+      "google": {
+        "query": "Parque de El Retiro, Paseo Julio Romero de Torres, Madrid, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1131807"
+    },
+    {
+      "name": "Falafeleria",
+      "cat": "eat",
+      "area": "Chueca",
+      "address": "Calle de Santa Bárbara 4, 28004 Madrid, Spain",
+      "coords": "40.424315, -3.701155",
+      "what": "Falafel in Chueca.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "falafeleria",
+      "google": {
+        "query": "Falafeleria, Calle de Santa Bárbara 4, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Pub Crawl Company",
+      "cat": "drink",
+      "area": "Sol",
+      "address": "Puerta del Sol, Madrid, Spain",
+      "coords": "40.416863, -3.703876",
+      "what": "Bar in Sol.",
+      "why": "Join The Pub Crawl Company Madrid's pub crawl.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-pub-crawl-company",
+      "google": {
+        "query": "The Pub Crawl Company, Puerta del Sol, Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Palacio de Cristal",
+      "cat": "do",
+      "area": "Retiro",
+      "address": "Paseo Julio Romero de Torres, Madrid, Spain",
+      "coords": "40.413592, -3.682057",
+      "what": "Glass pavilion in Retiro park. Closed for restoration until 2027; see it from outside.",
+      "why": "See it when you are in Retiro Park.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-palacio-de-cristal.jpg",
+          "alt": "Palacio de Cristal",
+          "credit": "vpogarcia",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Palacio_de_Cristal,_Retiro,_Madrid.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "palacio-de-cristal",
+      "google": {
+        "query": "Palacio de Cristal, Paseo Julio Romero de Torres, Madrid, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2420025"
+    },
+    {
+      "name": "Federal Café",
+      "cat": "eat",
+      "area": "Universidad",
+      "address": "Plaza de las Comendadoras 9, 28015 Madrid, Spain",
+      "coords": "40.427053, -3.709237",
+      "what": "Café in Universidad.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "federal-cafe",
+      "google": {
+        "query": "Federal Café, Plaza de las Comendadoras 9, 28015 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Delish Vegan Doughnuts",
+      "cat": "eat",
+      "area": "Malasaña",
+      "address": "Corredera Alta de San Pablo 12, 28004 Madrid, Spain",
+      "coords": "40.425216, -3.701901",
+      "what": "Vegan in Malasaña.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://delishvegan.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "delish-vegan-doughnuts",
+      "google": {
+        "query": "Delish Vegan Doughnuts, Corredera Alta de San Pablo 12, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "El Niño Pastor",
+      "cat": "eat",
+      "area": "Arapiles",
+      "address": "Calle de Fernández de los Ríos 13, 28015 Madrid, Spain",
+      "coords": "40.434919, -3.706186",
+      "what": "Tapas in Arapiles.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "el-nino-del-pastor",
+      "google": {
+        "query": "El Niño Pastor, Calle de Fernández de los Ríos 13, 28015 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Salvador Bachiller",
+      "cat": "do",
+      "area": "Sol",
+      "address": "Calle de la Montera 37, 28013 Madrid, Spain",
+      "coords": "40.419031, -3.702201",
+      "what": "",
+      "why": "The secret garden.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "salvador-bachiller",
+      "google": {
+        "query": "Salvador Bachiller, Calle de la Montera 37, 28013 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Chuka Ramen Bar",
+      "cat": "eat",
+      "area": "Las Letras",
+      "address": "Calle de Echegaray 9, 28014 Madrid, Spain",
+      "coords": "40.415755, -3.699572",
+      "what": "Ramen in Las Letras.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "chuka-ramen-bar",
+      "google": {
+        "query": "Chuka Ramen Bar, Calle de Echegaray 9, 28014 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Teatro Kapital",
+      "cat": "drink",
+      "area": "Palos de la Frontera",
+      "address": "Calle de Atocha 125, 28012 Madrid, Spain",
+      "coords": "40.409774, -3.693224",
+      "what": "A 7-storey club in Palos de la Frontera.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://teatrokapital.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "teatro-kapital",
+      "google": {
+        "query": "Teatro Kapital, Calle de Atocha 125, 28012 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Royal Palace of Madrid",
+      "cat": "do",
+      "area": "Palacio",
+      "address": "Plaza de la Armería, Madrid, Spain",
+      "coords": "40.416740, -3.713622",
+      "what": "Official residence of the Spanish Royal Family.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.patrimonionacional.es/real-sitio/palacio-real-de-madrid",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-royal-palace-of-madrid.jpg",
+          "alt": "Royal Palace of Madrid",
+          "credit": "Tim Adams",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "royal-palace-of-madrid",
+      "google": {
+        "query": "Royal Palace of Madrid, Plaza de la Armería, Madrid, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q171517"
+    },
+    {
+      "name": "Ojalá",
+      "cat": "eat",
+      "area": "Malasaña",
+      "address": "Calle de San Andrés 1, 28004 Madrid, Spain",
+      "coords": "40.425495, -3.703981",
+      "what": "Brunch spot in Malasaña.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.grupolamusa.com/restaurante-ojala",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ojala",
+      "google": {
+        "query": "Ojalá, Calle de San Andrés 1, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Churrería Madrid 1883",
+      "cat": "eat",
+      "area": "Malasaña",
+      "address": "Calle del Espíritu Santo 8, 28004 Madrid, Spain",
+      "coords": "40.425282, -3.702634",
+      "what": "Churros in Malasaña.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "churreria-madrid-1883",
+      "google": {
+        "query": "Churrería Madrid 1883, Calle del Espíritu Santo 8, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Casa Macareno",
+      "cat": "eat",
+      "area": "Malasaña",
+      "address": "Calle de San Vicente Ferrer 44, 28004 Madrid, Spain",
+      "coords": "40.425906, -3.704832",
+      "what": "Tapas bar in Malasaña.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-macareno",
+      "google": {
+        "query": "Casa Macareno, Calle de San Vicente Ferrer 44, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Plaza Mayor",
+      "cat": "do",
+      "area": "Los Austrias",
+      "address": "Plaza Mayor 27, 28012 Madrid, Spain",
+      "coords": "40.415444, -3.707355",
+      "what": "Old Madrid's main square.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "plaza-mayor",
+      "google": {
+        "query": "Plaza Mayor, Plaza Mayor 27, 28012 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Yerbabuena",
+      "cat": "eat",
+      "area": "Los Austrias",
+      "address": "Calle de Bordadores 3, 28013 Madrid, Spain",
+      "coords": "40.416379, -3.707835",
+      "what": "Vegetarian restaurant in Los Austrias.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "yerbabuena",
+      "google": {
+        "query": "Yerbabuena, Calle de Bordadores 3, 28013 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "F*ck Mondays (Sala Barceló)",
+      "cat": "drink",
+      "area": "Malasaña",
+      "address": "Calle de Barceló 11, 28004 Madrid, Spain",
+      "coords": "40.427051, -3.699731",
+      "what": "Monday club night in Malasaña.",
+      "why": "The Monday club night.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://teatrobarcelo.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-fucking-monday-sala-barcelo.jpg",
+          "alt": "Fucking Monday (Sala Barceló)",
+          "credit": "Asqueladd",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Teatro_Barcel%C3%B3,_Madrid.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "fucking-monday-sala-barcelo",
+      "google": {
+        "query": "F*ck Mondays (Sala Barceló), Calle de Barceló 11, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Puerta del Sol",
+      "cat": "do",
+      "area": "Sol",
+      "address": "Puerta del Sol, Madrid, Spain",
+      "coords": "40.416863, -3.703876",
+      "what": "Square in Madrid, Spain.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-puerta-del-sol.jpg",
+          "alt": "Puerta del Sol",
+          "credit": "Tomás Fano",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_(Madrid)_10.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "puerta-del-sol",
+      "google": {
+        "query": "Puerta del Sol, Puerta del Sol, Madrid, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q427163"
+    },
+    {
+      "name": "Zenith",
+      "cat": "eat",
+      "area": "Sol",
+      "address": "Calle del Desengaño, Madrid, Spain",
+      "coords": "40.421109, -3.704157",
+      "what": "Brunch spot in Sol.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "zenith",
+      "google": {
+        "query": "Zenith, Calle del Desengaño, Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Antigua Pastelería del Pozo",
+      "cat": "eat",
+      "area": "Las Letras",
+      "address": "Calle del Pozo 6, 28012 Madrid, Spain",
+      "coords": "40.416251, -3.701194",
+      "what": "Sweet shop in Las Letras.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://antiguapasteleriadelpozo.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "antigua-pasteleria-del-pozo",
+      "google": {
+        "query": "Antigua Pastelería del Pozo, Calle del Pozo 6, 28012 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Honest Greens",
+      "cat": "eat",
+      "area": "Chueca",
+      "address": "Gran Vía 7, 28013 Madrid, Spain",
+      "coords": "40.419370, -3.698857",
+      "what": "Healthy bowls in Chueca.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://honestgreens.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "honest-greens",
+      "google": {
+        "query": "Honest Greens, Gran Vía 7, 28013 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "El Rastro",
+      "cat": "do",
+      "area": "Embajadores",
+      "address": "Calle de Carlos Arniches 3-5, 28005 Madrid, Spain",
+      "coords": "40.408632, -3.707945",
+      "what": "Madrid's big open-air flea market, every Sunday and public holiday.",
+      "why": "The flea market. Go on a Sunday.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-el-rastro.jpg",
+          "alt": "El Rastro",
+          "credit": "Pablo Alberto Salguero Quiles",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rastro_de_Madrid_(Espa%C3%B1a)_7.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "el-rastro",
+      "google": {
+        "query": "El Rastro, Calle de Carlos Arniches 3-5, 28005 Madrid, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2916187"
+    },
+    {
+      "name": "Mad Mad Vegan",
+      "cat": "eat",
+      "area": "Chueca",
+      "address": "Calle de Pelayo 19, 28004 Madrid, Spain",
+      "coords": "40.422763, -3.698582",
+      "what": "Vegan in Chueca.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://madmadvegan.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mad-mad-vegan",
+      "google": {
+        "query": "Mad Mad Vegan, Calle de Pelayo 19, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ochenta Grados Malasaña",
+      "cat": "drink",
+      "area": "Malasaña",
+      "address": "Calle de Manuela Malasaña 10, 28004 Madrid, Spain",
+      "coords": "40.428712, -3.703588",
+      "what": "Bar in Malasaña.",
+      "why": "For drinks or for dinner.",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "night",
+      "mins": 90,
+      "website": "https://ochentagrados.com/restaurante/malasana/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ochenta-grados-malasana",
+      "google": {
+        "query": "Ochenta Grados Malasaña, Calle de Manuela Malasaña 10, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Atocha station garden",
+      "cat": "do",
+      "area": "Palos de la Frontera",
+      "address": "Intercambiador de Atocha, Madrid, Spain",
+      "coords": "40.405186, -3.689126",
+      "what": "Railway station in Madrid, Spain.",
+      "why": "See the garden inside the station.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-atocha-station-garden.jpg",
+          "alt": "Atocha station garden",
+          "credit": "Roxanna Salceda from United States",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Atocha_(Madrid)_06.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "atocha-station-garden",
+      "google": {
+        "query": "Atocha station garden, Intercambiador de Atocha, Madrid, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q23093"
+    },
+    {
+      "name": "Alma Nomad",
+      "cat": "eat",
+      "area": "Trafalgar",
+      "address": "Calle de Santa Feliciana 10, 28010 Madrid, Spain",
+      "coords": "40.433079, -3.699465",
+      "what": "Bakery in Trafalgar.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "alma-nomad",
+      "google": {
+        "query": "Alma Nomad, Calle de Santa Feliciana 10, 28010 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The baking nuns (Corpus Christi)",
+      "cat": "eat",
+      "area": "Los Austrias",
+      "address": "Plaza del Conde de Miranda 3, 28005 Madrid, Spain",
+      "coords": "40.414693, -3.709950",
+      "what": "Sweet treats in Los Austrias.",
+      "why": "Buy the nuns' sweets through a revolving hatch, near Plaza Mayor.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-baking-nuns-corpus-christi",
+      "google": {
+        "query": "The baking nuns (Corpus Christi), Plaza del Conde de Miranda 3, 28005 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Casa Julio",
+      "cat": "eat",
+      "area": "Universidad",
+      "address": "Calle de la Madera 37, 28004 Madrid, Spain",
+      "coords": "40.424308, -3.703659",
+      "what": "Bar in Universidad.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-julio",
+      "google": {
+        "query": "Casa Julio, Calle de la Madera 37, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Templo de Debod",
+      "cat": "do",
+      "area": "Argüelles",
+      "address": "Calle Profesor Martín Almagro Basch, Madrid, Spain",
+      "coords": "40.424072, -3.717469",
+      "what": "Egyptian temple in Madrid, Spain.",
+      "why": "Watch the sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "templo-de-debod",
+      "google": {
+        "query": "Templo de Debod, Calle Profesor Martín Almagro Basch, Madrid, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1140249"
+    },
+    {
+      "name": "Malacatín",
+      "cat": "eat",
+      "area": "La Latina",
+      "address": "Calle de la Ruda 5, 28005 Madrid, Spain",
+      "coords": "40.410318, -3.707636",
+      "what": "Spanish restaurant in La Latina.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.malacatin.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "malacatin",
+      "google": {
+        "query": "Malacatín, Calle de la Ruda 5, 28005 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "En Babia",
+      "cat": "drink",
+      "area": "Las Letras",
+      "address": "Calle de Núñez de Arce 9, 28012 Madrid, Spain",
+      "coords": "40.415498, -3.701229",
+      "what": "Bar in Las Letras.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "enabia-library",
+      "google": {
+        "query": "En Babia, Calle de Núñez de Arce 9, 28012 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Corral de la Morería",
+      "cat": "do",
+      "area": "La Latina",
+      "address": "Calle de la Morería 17, 28005 Madrid, Spain",
+      "coords": "40.412658, -3.714198",
+      "what": "",
+      "why": "Watch a live flamenco show.",
+      "whyIsSample": false,
+      "when": "evening",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "corral-de-la-moreria",
+      "google": {
+        "query": "Corral de la Morería, Calle de la Morería 17, 28005 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pum Pum Café",
+      "cat": "eat",
+      "area": "Lavapiés",
+      "address": "Calle de Tribulete 6, 28012 Madrid, Spain",
+      "coords": "40.408140, -3.701920",
+      "what": "Café in Lavapiés.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.pumpumcafe.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pum-pum-cafe",
+      "google": {
+        "query": "Pum Pum Café, Calle de Tribulete 6, 28012 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Mallorquina",
+      "cat": "eat",
+      "area": "Sol",
+      "address": "Plaza de la Puerta del Sol 8, 28013 Madrid, Spain",
+      "coords": "40.416628, -3.704773",
+      "what": "Pastry shop in Sol.",
+      "why": "Napolitanas by Puerta del Sol.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://pastelerialamallorquina.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-la-mallorquina.jpg",
+          "alt": "La Mallorquina",
+          "credit": "Zarateman",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_La_Mallorquina_1.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "la-mallorquina",
+      "google": {
+        "query": "La Mallorquina, Plaza de la Puerta del Sol 8, 28013 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mercado de San Miguel",
+      "cat": "eat",
+      "area": "Los Austrias",
+      "address": "Plaza de San Miguel, 28005 Madrid, Spain",
+      "coords": "40.415363, -3.709008",
+      "what": "Tapas grazing in Los Austrias.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-mercado-de-san-miguel.jpg",
+          "alt": "Mercado de San Miguel",
+          "credit": "Juan Antonio Flores Segal from Madrid (Spain)",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mercado_de_San_Miguel_(Madrid)_04.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "mercado-de-san-miguel",
+      "google": {
+        "query": "Mercado de San Miguel, Plaza de San Miguel, 28005 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cardamomo",
+      "cat": "do",
+      "area": "Las Letras",
+      "address": "Calle de Echegaray 15, 28014 Madrid, Spain",
+      "coords": "40.415428, -3.699556",
+      "what": "Theatre in Las Letras.",
+      "why": "Watch a live flamenco show.",
+      "whyIsSample": false,
+      "when": "evening",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cardamomo",
+      "google": {
+        "query": "Cardamomo, Calle de Echegaray 15, 28014 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Takos al Pastor",
+      "cat": "eat",
+      "area": "Sol",
+      "address": "Calle de la Salud 13, 28013 Madrid, Spain",
+      "coords": "40.419252, -3.703432",
+      "what": "Cheap, delicious tacos in Sol.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "takos-al-pastor",
+      "google": {
+        "query": "Takos al Pastor, Calle de la Salud 13, 28013 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Calle 365",
+      "cat": "drink",
+      "area": "Las Letras",
+      "address": "Calle de Echegaray 18, 28014 Madrid, Spain",
+      "coords": "40.415177, -3.699641",
+      "what": "Club in Las Letras.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://calle365madrid.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "calle-365",
+      "google": {
+        "query": "Calle 365, Calle de Echegaray 18, 28014 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Toma Café",
+      "cat": "eat",
+      "area": "Universidad",
+      "address": "Calle de la Palma 49, 28004 Madrid, Spain",
+      "coords": "40.426491, -3.705964",
+      "what": "Café in Universidad.",
+      "why": "The best coffee.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "http://www.tomacafe.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "toma-cafe",
+      "google": {
+        "query": "Toma Café, Calle de la Palma 49, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "99 Cheesecake",
+      "cat": "eat",
+      "area": "Malasaña",
+      "address": "Calle de Don Felipe 4, 28004 Madrid, Spain",
+      "coords": "40.424505, -3.702449",
+      "what": "Cheesecake in Malasaña.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "99-cheesecake",
+      "google": {
+        "query": "99 Cheesecake, Calle de Don Felipe 4, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Chun Li",
+      "cat": "eat",
+      "area": "Chueca",
+      "address": "Calle del Caballero de Gracia 22, 28013 Madrid, Spain",
+      "coords": "40.419297, -3.700010",
+      "what": "Restaurant in Chueca.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "chun-li",
+      "google": {
+        "query": "Chun Li, Calle del Caballero de Gracia 22, 28013 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Poyo Club",
+      "cat": "eat",
+      "area": "Malasaña",
+      "address": "Calle de San Andrés 38, 28004 Madrid, Spain",
+      "coords": "40.428275, -3.703370",
+      "what": "Restaurant in Malasaña.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "yopo-club",
+      "google": {
+        "query": "Poyo Club, Calle de San Andrés 38, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Jack's Library",
+      "cat": "drink",
+      "area": "Justicia",
+      "address": "Calle de Santo Tomé 6, 28004 Madrid, Spain",
+      "coords": "40.423583, -3.695003",
+      "what": "A speakeasy in Justicia.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "jacks-library",
+      "google": {
+        "query": "Jack's Library, Calle de Santo Tomé 6, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Misión Café",
+      "cat": "eat",
+      "area": "Universidad",
+      "address": "Calle de los Reyes 5, 28015 Madrid, Spain",
+      "coords": "40.424240, -3.708689",
+      "what": "Café in Universidad.",
+      "why": "Specialty coffee and pastries.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mision-cafe",
+      "google": {
+        "query": "Misión Café, Calle de los Reyes 5, 28015 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Healthy Poke",
+      "cat": "eat",
+      "area": "Los Austrias",
+      "address": "Calle de Toledo 26, 28005 Madrid, Spain",
+      "coords": "40.413836, -3.707594",
+      "what": "Poke bowls in Los Austrias.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "healthy-poke",
+      "google": {
+        "query": "Healthy Poke, Calle de Toledo 26, 28005 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bad Company 1920",
+      "cat": "drink",
+      "area": "Sol",
+      "address": "Calle de Miguel Moya 4, 28004 Madrid, Spain",
+      "coords": "40.420997, -3.705558",
+      "what": "Bar in Sol.",
+      "why": "Ring the bell and give the password, which changes every month and is posted on their Instagram.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bad-company-1920",
+      "google": {
+        "query": "Bad Company 1920, Calle de Miguel Moya 4, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Playback",
+      "cat": "drink",
+      "area": "Justicia",
+      "address": "Calle de Piamonte 12, 28004 Madrid, Spain",
+      "coords": "40.423050, -3.695117",
+      "what": "Bar in Justicia.",
+      "why": "A secret karaoke bar.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "playback",
+      "google": {
+        "query": "Playback, Calle de Piamonte 12, 28004 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Fat Cats Cocktail House",
+      "cat": "drink",
+      "area": "Cortes",
+      "address": "Calle del Infante 5, 28014 Madrid, Spain",
+      "coords": "40.414336, -3.699042",
+      "what": "Bar in Cortes.",
+      "why": "A speakeasy in Cortes decorated like a luxurious 70s Palm Beach mansion.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "fat-cats-cocktail-house",
+      "google": {
+        "query": "Fat Cats Cocktail House, Calle del Infante 5, 28014 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Salmon Guru",
+      "cat": "drink",
+      "area": "Las Letras",
+      "address": "Calle de Echegaray 21, 28014 Madrid, Spain",
+      "coords": "40.414902, -3.699534",
+      "what": "Wild, creative cocktails in Las Letras.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "salmon-guru",
+      "google": {
+        "query": "Salmon Guru, Calle de Echegaray 21, 28014 Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Toledo",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Toledo, Spain",
+      "coords": "39.855891, -4.024265",
+      "what": "A day trip from Madrid.",
+      "why": "A medieval walled city on a hill.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-toledo.jpg",
+          "alt": "Toledo",
+          "credit": "Dmitry Dzhus from London",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Toledo_(37737041515).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "toledo",
+      "google": {
+        "query": "Toledo, Toledo, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q5836"
+    },
+    {
+      "name": "El Escorial",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "San Lorenzo de El Escorial, Community of Madrid, Spain",
+      "coords": "40.635643, -4.066718",
+      "what": "A day trip from Madrid.",
+      "why": "A huge royal monastery.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "el-escorial",
+      "google": {
+        "query": "El Escorial, San Lorenzo de El Escorial, Community of Madrid, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ávila",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Ávila, Spain",
+      "coords": "40.657195, -4.662668",
+      "what": "A day trip from Madrid.",
+      "why": "The best-preserved city walls in Spain.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/madrid-avila.jpg",
+          "alt": "Ávila",
+          "credit": "Anual",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Avila_001.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "avila",
+      "google": {
+        "query": "Ávila, Ávila, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q15688"
+    }
+  ]
+}

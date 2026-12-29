@@ -1,0 +1,1291 @@
+{
+  "name": "Barcelona",
+  "country": "Spain",
+  "status": "live",
+  "note": "",
+  "blurb": "Gaudí, the beach, tapas streets and big clubs, all in one city.",
+  "centre": "41.3950, 2.1650",
+  "places": [
+    {
+      "name": "St Christopher's Inn Barcelona",
+      "cat": "stay",
+      "area": "Plaça de Catalunya",
+      "address": "Carrer de Bergara 3, 08007 Barcelona, Spain",
+      "coords": "41.386236, 2.167590",
+      "what": "Hostel in Plaça de Catalunya.",
+      "why": "My stay in Barcelona. Use code INNMR55. You can sign up for the booze cruise here too.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.st-christophers.co.uk/barcelona/",
+      "affiliate": {
+        "url": "https://www.st-christophers.co.uk/",
+        "code": "INNMR55",
+        "isSample": false
+      },
+      "id": "st-christophers-inn-barcelona",
+      "google": {
+        "query": "St Christopher's Inn Barcelona, Carrer de Bergara 3, 08007 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Barceloneta Beach",
+      "cat": "do",
+      "area": "La Barceloneta",
+      "address": "Passeig Marítim de la Barceloneta - Oriol Bohigas i Guardiola, Barcelona, Spain",
+      "coords": "41.379381, 2.193398",
+      "what": "Beach in Barcelona, Spain.",
+      "why": "The beach and boardwalk. An ebike tour of Barcelona is worth doing too.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-barceloneta-beach.jpg",
+          "alt": "Barceloneta Beach",
+          "credit": "Kuba Bożanowski from Warsaw, Poland",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Barcelona_(16877599244).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "barceloneta-beach",
+      "google": {
+        "query": "Barceloneta Beach, Passeig Marítim de la Barceloneta - Oriol Bohigas i Guardiola, Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1053014"
+    },
+    {
+      "name": "Macchina Pasta",
+      "cat": "eat",
+      "area": "El Born",
+      "address": "Via Laietana 55, 08003 Barcelona, Spain",
+      "coords": "41.387456, 2.173850",
+      "what": "Pasta in El Born.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "macchina-pasta",
+      "google": {
+        "query": "Macchina Pasta, Via Laietana 55, 08003 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Razzmatazz",
+      "cat": "drink",
+      "area": "El Parc i la Llacuna del Poblenou",
+      "address": "Carrer dels Almogàvers 122, 08018 Barcelona, Spain",
+      "coords": "41.397585, 2.191249",
+      "what": "The biggest club in El Parc i la Llacuna del Poblenou.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.salarazzmatazz.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-razzmatazz.jpg",
+          "alt": "Razzmatazz",
+          "credit": "Zarateman",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Sala_Razzmatazz.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "razzmatazz",
+      "google": {
+        "query": "Razzmatazz, Carrer dels Almogàvers 122, 08018 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Hivernacle, Parc de la Ciutadella",
+      "cat": "do",
+      "area": "Parc de la Ciutadella",
+      "address": "Passeig de Pujades 10I, 08003 Barcelona, Spain",
+      "coords": "41.387659, 2.183929",
+      "what": "Greenhouse in the Parc de la Ciutadella.",
+      "why": "A park with an indoor greenhouse.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-hivernacle-parc-de-la-ciutadella.jpg",
+          "alt": "Hivernacle, Parc de la Ciutadella",
+          "credit": "Amadalvarez",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HivernacleBarcelona.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "hivernacle-parc-de-la-ciutadella",
+      "google": {
+        "query": "Hivernacle, Parc de la Ciutadella, Passeig de Pujades 10I, 08003 Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q47170775"
+    },
+    {
+      "name": "Cometa",
+      "cat": "eat",
+      "area": "Sant Antoni",
+      "address": "Carrer del Parlament 20, 08015 Barcelona, Spain",
+      "coords": "41.375859, 2.162024",
+      "what": "Café in Sant Antoni.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cometa",
+      "google": {
+        "query": "Cometa, Carrer del Parlament 20, 08015 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Rocambolesc",
+      "cat": "eat",
+      "area": "Santa Maria del Pi",
+      "address": "La Rambla 51-59, 08002 Barcelona, Spain",
+      "coords": "41.380248, 2.173807",
+      "what": "Ice cream shop in Santa Maria del Pi.",
+      "why": "One of the best gelato spots.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://rocambolesc.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "rocambolesc",
+      "google": {
+        "query": "Rocambolesc, La Rambla 51-59, 08002 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Honest Greens",
+      "cat": "eat",
+      "area": "La Vila de Gràcia",
+      "address": "Carrer Gran de Gràcia 30, 08012 Barcelona, Spain",
+      "coords": "41.398697, 2.156986",
+      "what": "Healthy bowls in La Vila de Gràcia.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://honestgreens.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "honest-greens",
+      "google": {
+        "query": "Honest Greens, Carrer Gran de Gràcia 30, 08012 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Sagrada Família",
+      "cat": "do",
+      "area": "La Sagrada Família",
+      "address": "Carrer de Sardenya, Barcelona, Spain",
+      "coords": "41.403505, 2.174280",
+      "what": "Basilica under construction since 1882 in Barcelona, Spain.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://sagradafamilia.org/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-sagrada-familia.jpg",
+          "alt": "Sagrada Família",
+          "credit": "Canaan",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "sagrada-familia",
+      "google": {
+        "query": "Sagrada Família, Carrer de Sardenya, Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q48435"
+    },
+    {
+      "name": "Carrer de Tapioles",
+      "cat": "eat",
+      "area": "El Poble-sec",
+      "address": "Carrer de Tapioles, Barcelona, Spain",
+      "coords": "41.374827, 2.165131",
+      "what": "Restaurant in El Poble-sec.",
+      "why": "A street with tons of cheap, local tapas.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "carrer-de-tapioles",
+      "google": {
+        "query": "Carrer de Tapioles, Carrer de Tapioles, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "L'Ovella Negra",
+      "cat": "drink",
+      "area": "El Raval",
+      "address": "Carrer de les Sitges 5, 08001 Barcelona, Spain",
+      "coords": "41.384467, 2.169557",
+      "what": "Pub in El Raval.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lovella-negra",
+      "google": {
+        "query": "L'Ovella Negra, Carrer de les Sitges 5, 08001 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Montjuïc",
+      "cat": "do",
+      "area": "Montjuïc",
+      "address": "Camí del Mar, Barcelona, Spain",
+      "coords": "41.362705, 2.164785",
+      "what": "Hill and castle above the port.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://ajuntament.barcelona.cat/castelldemontjuic/ca",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-montjuic.jpg",
+          "alt": "Montjuïc",
+          "credit": "C messier",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%9C%CE%BF%CE%BD%CE%B6%CE%BF%CF%85%CE%AF%CE%BA_3231_-_3233.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "montjuic",
+      "google": {
+        "query": "Montjuïc, Camí del Mar, Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2500125"
+    },
+    {
+      "name": "Federal Café",
+      "cat": "eat",
+      "area": "Sant Antoni",
+      "address": "Carrer del Parlament 39, 08015 Barcelona, Spain",
+      "coords": "41.376898, 2.162888",
+      "what": "The original location in Sant Antoni.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://federalcafe.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "federal-cafe",
+      "google": {
+        "query": "Federal Café, Carrer del Parlament 39, 08015 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gelaaati di Marco",
+      "cat": "eat",
+      "area": "Sant Just i Pastor",
+      "address": "Carrer de la Llibreteria 7, 08002 Barcelona, Spain",
+      "coords": "41.383198, 2.177297",
+      "what": "Ice cream shop in Sant Just i Pastor.",
+      "why": "One of the best gelato spots.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.gelaaati.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gelaaati-di-marco",
+      "google": {
+        "query": "Gelaaati di Marco, Carrer de la Llibreteria 7, 08002 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bo de B",
+      "cat": "eat",
+      "area": "Ciutat Vella",
+      "address": "Carrer de la Fusteria 14-16, 08002 Barcelona, Spain",
+      "coords": "41.381197, 2.181101",
+      "what": "Restaurant in Ciutat Vella.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bo-de-b",
+      "google": {
+        "query": "Bo de B, Carrer de la Fusteria 14-16, 08002 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Park Güell",
+      "cat": "do",
+      "area": "Gràcia",
+      "address": "Carrer d'Olot, Barcelona, Spain",
+      "coords": "41.414203, 2.151602",
+      "what": "Public park system in Barcelona, Spain.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-park-guell.jpg",
+          "alt": "Park Güell",
+          "credit": "Baikonur",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Reptil_Parc_Guell_Barcelona.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "park-guell",
+      "google": {
+        "query": "Park Güell, Carrer d'Olot, Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q212867"
+    },
+    {
+      "name": "Cervecería Catalana",
+      "cat": "eat",
+      "area": "L'Eixample",
+      "address": "Carrer de Mallorca 236, 08008 Barcelona, Spain",
+      "coords": "41.392403, 2.160901",
+      "what": "Tapas bar in L'Eixample.",
+      "why": "Tapas. Expect a queue.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cerveceria-catalana",
+      "google": {
+        "query": "Cervecería Catalana, Carrer de Mallorca 236, 08008 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Belushi's",
+      "cat": "drink",
+      "area": "Plaça de Catalunya",
+      "address": "Carrer de Bergara 3, 08002 Barcelona, Spain",
+      "coords": "41.386134, 2.167768",
+      "what": "Bar in Plaça de Catalunya.",
+      "why": "For a night out, or the bottomless brunch.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.belushis.com/bars/barcelona",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "belushis",
+      "google": {
+        "query": "Belushi's, Carrer de Bergara 3, 08002 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Casa Batlló",
+      "cat": "do",
+      "area": "Quadrat d'Or",
+      "address": "Passeig de Gràcia 43, 08007 Barcelona, Spain",
+      "coords": "41.391541, 2.164761",
+      "what": "Modernist building in Barcelona.",
+      "why": "This and all the Gaudí buildings.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.casabatllo.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-casa-batllo.jpg",
+          "alt": "Casa Batlló",
+          "credit": "ChristianSchd",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "casa-batllo",
+      "google": {
+        "query": "Casa Batlló, Passeig de Gràcia 43, 08007 Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q461371"
+    },
+    {
+      "name": "Milk Bar & Bistro",
+      "cat": "eat",
+      "area": "Ciutat Vella",
+      "address": "Carrer d'en Gignàs 21, 08002 Barcelona, Spain",
+      "coords": "41.381331, 2.180106",
+      "what": "Brunch spot in Ciutat Vella.",
+      "why": "Brunch in the Gothic Quarter.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://milkbarcelona.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "milk-bar-and-bistro",
+      "google": {
+        "query": "Milk Bar & Bistro, Carrer d'en Gignàs 21, 08002 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "DelaCrem",
+      "cat": "eat",
+      "area": "Quadrat d'Or",
+      "address": "Carrer d'Enric Granados 15, 08007 Barcelona, Spain",
+      "coords": "41.387976, 2.161837",
+      "what": "Ice cream shop in Quadrat d'Or.",
+      "why": "One of the best gelato spots.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://delacrem.cat/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "delacrem",
+      "google": {
+        "query": "DelaCrem, Carrer d'Enric Granados 15, 08007 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Luigi",
+      "cat": "eat",
+      "area": "Quadrat d'Or",
+      "address": "Carrer de Roger de Llúria 50, 08009 Barcelona, Spain",
+      "coords": "41.392829, 2.169511",
+      "what": "Italian in Quadrat d'Or.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.luigiristorante.es/#",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "luigi",
+      "google": {
+        "query": "Luigi, Carrer de Roger de Llúria 50, 08009 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Pedrera (Casa Milà)",
+      "cat": "do",
+      "area": "L'Eixample",
+      "address": "Carrer de Provença 261-265, 08008 Barcelona, Spain",
+      "coords": "41.395399, 2.161878",
+      "what": "Apartment building in Barcelona, designed by Antoni Gaudí.",
+      "why": "One of the Gaudí buildings to see.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.lapedrera.com/ca/home",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-la-pedrera-casa-mila.jpg",
+          "alt": "La Pedrera (Casa Milà)",
+          "credit": "Thomas Ledl",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0,_general_view.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "la-pedrera-casa-mila",
+      "google": {
+        "query": "La Pedrera (Casa Milà), Carrer de Provença 261-265, 08008 Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q207870"
+    },
+    {
+      "name": "TKO Tacos",
+      "cat": "eat",
+      "area": "La Sagrada Família",
+      "address": "Avinguda de Gaudí, Barcelona, Spain",
+      "coords": "41.405561, 2.174575",
+      "what": "Tacos in La Sagrada Família.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "tko-tacos",
+      "google": {
+        "query": "TKO Tacos, Avinguda de Gaudí, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Paradiso",
+      "cat": "drink",
+      "area": "La Ribera",
+      "address": "Carrer de Rere Palau 4, 08003 Barcelona, Spain",
+      "coords": "41.383674, 2.183701",
+      "what": "Bar in La Ribera.",
+      "why": "The speakeasy hidden behind a pastrami bar's fridge door.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "paradiso",
+      "google": {
+        "query": "Paradiso, Carrer de Rere Palau 4, 08003 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Chez Paulette",
+      "cat": "do",
+      "area": "El Palau",
+      "address": "Carrer de la Comtessa de Sobradiel 5, 08002 Barcelona, Spain",
+      "coords": "41.380962, 2.178191",
+      "what": "",
+      "why": "Custom bracelets.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "chez-paulette",
+      "google": {
+        "query": "Chez Paulette, Carrer de la Comtessa de Sobradiel 5, 08002 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Flax & Kale",
+      "cat": "eat",
+      "area": "El Raval",
+      "address": "Carrer dels Tallers 74, 08007 Barcelona, Spain",
+      "coords": "41.385154, 2.165530",
+      "what": "Healthy, plant-forward food in El Raval.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.flaxandkale.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "flax-and-kale",
+      "google": {
+        "query": "Flax & Kale, Carrer dels Tallers 74, 08007 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gelati Dino",
+      "cat": "eat",
+      "area": "La Ribera",
+      "address": "Passeig del Born, Barcelona, Spain",
+      "coords": "41.384132, 2.182612",
+      "what": "Ice cream shop in La Ribera.",
+      "why": "One of the best gelato spots.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gelati-dino",
+      "google": {
+        "query": "Gelati Dino, Passeig del Born, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "C81 Pizzeria",
+      "cat": "eat",
+      "area": "La Barceloneta",
+      "address": "Carrer d'Andrea Dòria, Barcelona, Spain",
+      "coords": "41.380205, 2.190348",
+      "what": "Pizza in La Barceloneta.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "c81-pizzeria",
+      "google": {
+        "query": "C81 Pizzeria, Carrer d'Andrea Dòria, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bunkers del Carmel",
+      "cat": "do",
+      "area": "El Carmel",
+      "address": "Carrer de Marià Labèrnia, Barcelona, Spain",
+      "coords": "41.419262, 2.161542",
+      "what": "Mountain in Spain.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-bunkers-del-carmel.jpg",
+          "alt": "Bunkers del Carmel",
+          "credit": "Toniher",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Vista_Barcelona_des_del_Tur%C3%B3_de_la_Rovira.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "bunkers-del-carmel",
+      "google": {
+        "query": "Bunkers del Carmel, Carrer de Marià Labèrnia, Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q11953660"
+    },
+    {
+      "name": "Galante",
+      "cat": "eat",
+      "area": "Sant Pere, Santa Caterina i la Ribera",
+      "address": "Carrer de la Princesa 53, 08003 Barcelona, Spain",
+      "coords": "41.386973, 2.182216",
+      "what": "Restaurant in Sant Pere, Santa Caterina i la Ribera.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "galante",
+      "google": {
+        "query": "Galante, Carrer de la Princesa 53, 08003 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bar Marsella",
+      "cat": "drink",
+      "area": "El Raval",
+      "address": "Carrer de Sant Pau 65, 08001 Barcelona, Spain",
+      "coords": "41.378242, 2.171243",
+      "what": "Bar in El Raval.",
+      "why": "Absinthe in a bar open since 1820.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bar-marsella",
+      "google": {
+        "query": "Bar Marsella, Carrer de Sant Pau 65, 08001 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Picasso Museum",
+      "cat": "do",
+      "area": "La Ribera",
+      "address": "Carrer de Montcada 19, 08003 Barcelona, Spain",
+      "coords": "41.385097, 2.181236",
+      "what": "Art museum in Barcelona, Spain.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://museupicassobcn.cat",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-picasso-museum.jpg",
+          "alt": "Picasso Museum",
+          "credit": "Pere López",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Palau_Berenguer_d%27Aguilar.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "picasso-museum",
+      "google": {
+        "query": "Picasso Museum, Carrer de Montcada 19, 08003 Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1050032"
+    },
+    {
+      "name": "Nomad Coffee",
+      "cat": "eat",
+      "area": "Sant Pere",
+      "address": "Passatge de Sert 12, 08003 Barcelona, Spain",
+      "coords": "41.388911, 2.177173",
+      "what": "Café in Sant Pere.",
+      "why": "Some of the best specialty coffee.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://nomadcoffee.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "nomad-coffee",
+      "google": {
+        "query": "Nomad Coffee, Passatge de Sert 12, 08003 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pastisseria Hofmann",
+      "cat": "eat",
+      "area": "Sant Gervasi",
+      "address": "Avinguda de Pau Casals 5, 08021 Barcelona, Spain",
+      "coords": "41.393145, 2.143154",
+      "what": "Bakery in Sant Gervasi.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://hofmannpasteleria.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pastisseria-hofmann",
+      "google": {
+        "query": "Pastisseria Hofmann, Avinguda de Pau Casals 5, 08021 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cala del Vermut",
+      "cat": "eat",
+      "area": "La Catedral",
+      "address": "Carrer d'en Copons, Barcelona, Spain",
+      "coords": "41.385511, 2.175156",
+      "what": "Bar in La Catedral.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cala-del-vermut",
+      "google": {
+        "query": "Cala del Vermut, Carrer d'en Copons, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mercat de Sant Antoni",
+      "cat": "do",
+      "area": "Sant Antoni",
+      "address": "Carrer del Comte Borrell 56 B, 08015 Barcelona, Spain",
+      "coords": "41.378623, 2.162049",
+      "what": "Market hall in Sant Antoni.",
+      "why": "The book and coin market on Sundays.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-mercat-de-sant-antoni.jpg",
+          "alt": "Mercat de Sant Antoni",
+          "credit": "Enric",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:134_Mercat_de_Sant_Antoni_(Barcelona),_fa%C3%A7ana_del_c._Comte_Borrell.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "mercat-de-sant-antoni",
+      "google": {
+        "query": "Mercat de Sant Antoni, Carrer del Comte Borrell 56 B, 08015 Barcelona, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3753734"
+    },
+    {
+      "name": "Achaar Bar",
+      "cat": "eat",
+      "area": "El Parc i la Llacuna del Poblenou",
+      "address": "Carrer de Pere IV, Barcelona, Spain",
+      "coords": "41.398502, 2.194041",
+      "what": "Indian restaurant in El Parc i la Llacuna del Poblenou.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "achaar-bar",
+      "google": {
+        "query": "Achaar Bar, Carrer de Pere IV, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Two Schmucks",
+      "cat": "drink",
+      "area": "El Raval",
+      "address": "Carrer de Joaquín Costa, Barcelona, Spain",
+      "coords": "41.383125, 2.165270",
+      "what": "Bar in El Raval.",
+      "why": "A fun, divey cocktail bar.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "two-schmucks",
+      "google": {
+        "query": "Two Schmucks, Carrer de Joaquín Costa, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Marmot",
+      "cat": "eat",
+      "area": "La Sagrada Família",
+      "address": "Carrer del Rosselló, Barcelona, Spain",
+      "coords": "41.404027, 2.171383",
+      "what": "Café in La Sagrada Família.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "marmot",
+      "google": {
+        "query": "Marmot, Carrer del Rosselló, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Granja La Pallaresa",
+      "cat": "eat",
+      "area": "Santa Maria del Pi",
+      "address": "Carrer de Petritxol 11, 08002 Barcelona, Spain",
+      "coords": "41.382895, 2.172804",
+      "what": "Bakery in Santa Maria del Pi.",
+      "why": "Churros and thick hot chocolate.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "granja-la-pallaresa",
+      "google": {
+        "query": "Granja La Pallaresa, Carrer de Petritxol 11, 08002 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Circolo Popolare",
+      "cat": "eat",
+      "area": "Quadrat d'Or",
+      "address": "Passeig de Gràcia 44, 08007 Barcelona, Spain",
+      "coords": "41.391716, 2.165960",
+      "what": "Restaurant in Quadrat d'Or.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "circolo-popolare",
+      "google": {
+        "query": "Circolo Popolare, Passeig de Gràcia 44, 08007 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pimentel",
+      "cat": "eat",
+      "area": "Sant Pere, Santa Caterina i la Ribera",
+      "address": "Carrer d'en Tarròs, Barcelona, Spain",
+      "coords": "41.386135, 2.179956",
+      "what": "Tapas bar in Sant Pere, Santa Caterina i la Ribera.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.barpimentel.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pimental",
+      "google": {
+        "query": "Pimentel, Carrer d'en Tarròs, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Opium",
+      "cat": "drink",
+      "area": "La Vila Olímpica del Poblenou",
+      "address": "Passeig Marítim de la Barceloneta 34, 08003 Barcelona, Spain",
+      "coords": "41.385278, 2.196710",
+      "what": "A beach club in La Vila Olímpica del Poblenou.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "opium",
+      "google": {
+        "query": "Opium, Passeig Marítim de la Barceloneta 34, 08003 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Coffee House",
+      "cat": "eat",
+      "area": "L'Antiga Esquerra de l'Eixample",
+      "address": "Carrer d'Aragó 156, 08011 Barcelona, Spain",
+      "coords": "41.385867, 2.156685",
+      "what": "Brunch spot in L'Antiga Esquerra de l'Eixample.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-coffee-house",
+      "google": {
+        "query": "The Coffee House, Carrer d'Aragó 156, 08011 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Demartini Tiramisu Lab",
+      "cat": "eat",
+      "area": "Sant Pere, Santa Caterina i la Ribera",
+      "address": "Carrer de l'Allada-Vermell, Barcelona, Spain",
+      "coords": "41.387290, 2.180583",
+      "what": "Tiramisu in Sant Pere, Santa Caterina i la Ribera.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "demartini-tiramisu-lab",
+      "google": {
+        "query": "Demartini Tiramisu Lab, Carrer de l'Allada-Vermell, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Shôko",
+      "cat": "drink",
+      "area": "La Vila Olímpica del Poblenou",
+      "address": "Passeig Marítim del Port Olímpic 36, 08005 Barcelona, Spain",
+      "coords": "41.385499, 2.196975",
+      "what": "A beach club in La Vila Olímpica del Poblenou.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://shoko.biz/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "shoko",
+      "google": {
+        "query": "Shôko, Passeig Marítim del Port Olímpic 36, 08005 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Caju",
+      "cat": "eat",
+      "area": "La Ribera",
+      "address": "Carrer de Rere Palau, Barcelona, Spain",
+      "coords": "41.383810, 2.183695",
+      "what": "Ice cream shop in La Ribera.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "caju",
+      "google": {
+        "query": "Caju, Carrer de Rere Palau, Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Spritz",
+      "cat": "drink",
+      "area": "La Catedral",
+      "address": "Carrer de la Tapineria 8, 08002 Barcelona, Spain",
+      "coords": "41.384610, 2.177292",
+      "what": "Bar in La Catedral.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "spritz",
+      "google": {
+        "query": "Spritz, Carrer de la Tapineria 8, 08002 Barcelona, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Montserrat",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Monistrol de Montserrat, Catalonia, Spain",
+      "coords": "41.593362, 1.837481",
+      "what": "Abbey.",
+      "why": "A mountain monastery with great hikes.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://abadiamontserrat.cat/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-montserrat.jpg",
+          "alt": "Montserrat",
+          "credit": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Montserrat_Natural_Park_4.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "montserrat",
+      "google": {
+        "query": "Montserrat, Monistrol de Montserrat, Catalonia, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q771935"
+    },
+    {
+      "name": "Sitges",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Sitges, Garraf, Spain",
+      "coords": "41.235360, 1.811410",
+      "what": "A day trip from Barcelona.",
+      "why": "A lively beach town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-sitges.jpg",
+          "alt": "Sitges",
+          "credit": "Werner Lang (Wela49)",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sitges_-_Ansicht_4.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "sitges",
+      "google": {
+        "query": "Sitges, Sitges, Garraf, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q15551"
+    },
+    {
+      "name": "Girona",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Girona, Gironès, Spain",
+      "coords": "41.979301, 2.819944",
+      "what": "A day trip from Barcelona.",
+      "why": "A colourful old town, and Game of Thrones locations.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-girona.jpg",
+          "alt": "Girona",
+          "credit": "Patronat de Turisme Costa Brava Pirineu de Girona",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Girona_des_de_l_aire_edited.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "girona",
+      "google": {
+        "query": "Girona, Girona, Gironès, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q7038"
+    },
+    {
+      "name": "Tossa de Mar",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Tossa de Mar, la Selva, Spain",
+      "coords": "41.719777, 2.931215",
+      "what": "A day trip from Barcelona.",
+      "why": "A Costa Brava cove town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-tossa-de-mar.jpg",
+          "alt": "Tossa de Mar",
+          "credit": "Jorge Franganillo",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tossa_de_Mar_-_49760880158.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "tossa-de-mar",
+      "google": {
+        "query": "Tossa de Mar, Tossa de Mar, la Selva, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q13006"
+    },
+    {
+      "name": "Cadaqués",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Cadaqués, Upper Empordà, Spain",
+      "coords": "42.289348, 3.275216",
+      "what": "A day trip from Barcelona.",
+      "why": "A Costa Brava cove town.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/barcelona-cadaques.jpg",
+          "alt": "Cadaqués",
+          "credit": "Anthiro 57",
+          "license": "CC BY-SA 3.0 es",
+          "source": "https://commons.wikimedia.org/wiki/File:Cadaques_Pueblo_Marinero.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cadaques",
+      "google": {
+        "query": "Cadaqués, Cadaqués, Upper Empordà, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q11263"
+    }
+  ]
+}

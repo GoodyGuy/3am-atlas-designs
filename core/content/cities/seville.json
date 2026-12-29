@@ -1,0 +1,985 @@
+{
+  "name": "Seville",
+  "country": "Spain",
+  "status": "live",
+  "note": "",
+  "blurb": "Orange trees, tapas bars, palaces and flamenco in the south of Spain.",
+  "centre": "37.3880, -5.9930",
+  "places": [
+    {
+      "name": "Joy Plaza de Armas Hostel",
+      "cat": "stay",
+      "area": "Museo",
+      "address": "Calle Almirante Ulloa 1, 41001 Seville, Spain",
+      "coords": "37.392738, -5.998380",
+      "what": "Hostel in Museo.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "joy-plaza-de-armas-hostel",
+      "google": {
+        "query": "Joy Plaza de Armas Hostel, Calle Almirante Ulloa 1, 41001 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Banda Hostel",
+      "cat": "stay",
+      "area": "El Arenal",
+      "address": "Calle Dos de Mayo 16, 41001 Seville, Spain",
+      "coords": "37.384959, -5.996063",
+      "what": "Hostel in El Arenal.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.labandahostel.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-banda-hostel",
+      "google": {
+        "query": "La Banda Hostel, Calle Dos de Mayo 16, 41001 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Plaza del Cabildo",
+      "cat": "do",
+      "area": "El Arenal",
+      "address": "Plaza del Cabildo, Seville, Spain",
+      "coords": "37.385644, -5.994725",
+      "what": "",
+      "why": "The antique market on Sundays, in a semicircular square hidden by the cathedral. Viral on TikTok.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "plaza-del-cabildo",
+      "google": {
+        "query": "Plaza del Cabildo, Plaza del Cabildo, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "El Rinconcillo",
+      "cat": "eat",
+      "area": "Santa Catalina",
+      "address": "Calle Gerona 40, 41003 Seville, Spain",
+      "coords": "37.393341, -5.988294",
+      "what": "Spanish restaurant in Santa Catalina.",
+      "why": "The oldest tapas bar in Seville, since 1670.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.elrinconcillo.es",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "el-rinconcillo",
+      "google": {
+        "query": "El Rinconcillo, Calle Gerona 40, 41003 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Alameda de Hércules",
+      "cat": "drink",
+      "area": "Feria",
+      "address": "Alameda de Hércules, Seville, Spain",
+      "coords": "37.398895, -5.993740",
+      "what": "Square in Feria.",
+      "why": "The long square locals drink and hang out in at night.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://visitasevilla.es/alameda-de-hercules/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/seville-alameda-de-hercules.jpg",
+          "alt": "Alameda de Hércules",
+          "credit": "Michiel1972",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Alameda_de_H%C3%A9rcules_-_March_2011.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "alameda-de-hercules",
+      "google": {
+        "query": "Alameda de Hércules, Alameda de Hércules, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Plaza de España",
+      "cat": "do",
+      "area": "Parque de María Luisa",
+      "address": "Plaza de España, Seville, Spain",
+      "coords": "37.376925, -5.986747",
+      "what": "Plaza in Seville, Spain.",
+      "why": "Rent a rowboat.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/seville-plaza-de-espana.jpg",
+          "alt": "Plaza de España",
+          "credit": "Carlos Delgado",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "plaza-de-espana",
+      "google": {
+        "query": "Plaza de España, Plaza de España, Seville, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q956018"
+    },
+    {
+      "name": "La Cacharrería",
+      "cat": "eat",
+      "area": "Encarnación-Regina",
+      "address": "Calle Regina, Seville, Spain",
+      "coords": "37.394675, -5.991489",
+      "what": "Cheap, cozy brunch in Encarnación-Regina.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-cacharreria",
+      "google": {
+        "query": "La Cacharrería, Calle Regina, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Fiorentina",
+      "cat": "eat",
+      "area": "El Arenal",
+      "address": "Calle Zaragoza 16A, 41001 Seville, Spain",
+      "coords": "37.388633, -5.998293",
+      "what": "Café in El Arenal.",
+      "why": "Seville's most famous ice cream.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-fiorentina",
+      "google": {
+        "query": "La Fiorentina, Calle Zaragoza 16A, 41001 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bodeguita Romero",
+      "cat": "eat",
+      "area": "El Arenal",
+      "address": "Calle Harinas 10, 41001 Seville, Spain",
+      "coords": "37.387069, -5.995660",
+      "what": "Tapas bar in El Arenal.",
+      "why": "The pringá montadito, a stewed meat sandwich.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://bodeguitaromero.es",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bodeguita-romero",
+      "google": {
+        "query": "Bodeguita Romero, Calle Harinas 10, 41001 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Real Alcázar",
+      "cat": "do",
+      "area": "Santa Cruz",
+      "address": "Patio de Banderas, 41004 Seville, Spain",
+      "coords": "37.383245, -5.990253",
+      "what": "Royal palace in Seville, Spain.",
+      "why": "Book tickets ahead.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.alcazarsevilla.org/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/seville-real-alcazar.jpg",
+          "alt": "Real Alcázar",
+          "credit": "لا روسا",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Patio_de_las_doncellas001.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "real-alcazar",
+      "google": {
+        "query": "Real Alcázar, Patio de Banderas, 41004 Seville, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q498261"
+    },
+    {
+      "name": "Casa Ricardo",
+      "cat": "eat",
+      "area": "San Lorenzo",
+      "address": "Calle Hernán Cortés, Seville, Spain",
+      "coords": "37.397588, -5.995872",
+      "what": "Restaurant in San Lorenzo.",
+      "why": "What locals call the best croquetas.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-ricardo",
+      "google": {
+        "query": "Casa Ricardo, Calle Hernán Cortés, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Calle Betis",
+      "cat": "drink",
+      "area": "Triana Casco Antiguo",
+      "address": "Calle Betis, Seville, Spain",
+      "coords": "37.382843, -6.000197",
+      "what": "Bar in Triana Casco Antiguo.",
+      "why": "In Triana, for riverside terraces looking back at the city.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "calle-betis",
+      "google": {
+        "query": "Calle Betis, Calle Betis, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Giralda",
+      "cat": "do",
+      "area": "Santa Cruz",
+      "address": "Puerta de Palos, Seville, Spain",
+      "coords": "37.386189, -5.992553",
+      "what": "Monument in Seville, Spain.",
+      "why": "Climb it, in the cathedral.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/seville-la-giralda.jpg",
+          "alt": "La Giralda",
+          "credit": "Alberto-g-rovi",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Giralda_de_Sevilla_(3).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "la-giralda",
+      "google": {
+        "query": "La Giralda, Puerta de Palos, Seville, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q834479"
+    },
+    {
+      "name": "Jester",
+      "cat": "eat",
+      "area": "Santa Cruz",
+      "address": "Calle Puerta la Carne 7AA, 41004 Seville, Spain",
+      "coords": "37.385840, -5.986377",
+      "what": "Café in Santa Cruz.",
+      "why": "The best acai bowl.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "jester",
+      "google": {
+        "query": "Jester, Calle Puerta la Carne 7AA, 41004 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mito Gelato",
+      "cat": "eat",
+      "area": "Los Remedios",
+      "address": "Calle Asunción 9, 41010 Seville, Spain",
+      "coords": "37.378735, -5.997555",
+      "what": "Gelato in Los Remedios.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mito-gelato",
+      "google": {
+        "query": "Mito Gelato, Calle Asunción 9, 41010 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bodeguita Casablanca",
+      "cat": "eat",
+      "area": "Santa Cruz",
+      "address": "Calle Adolfo Rodríguez Jurado 12, Seville, Spain",
+      "coords": "37.383728, -5.994099",
+      "what": "Pub in Santa Cruz.",
+      "why": "By the cathedral, always packed with locals.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bodeguita-casablanca",
+      "google": {
+        "query": "Bodeguita Casablanca, Calle Adolfo Rodríguez Jurado 12, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Las Setas (Metropol Parasol)",
+      "cat": "do",
+      "area": "Encarnación-Regina",
+      "address": "Plaza de la Encarnación, Seville, Spain",
+      "coords": "37.393128, -5.991813",
+      "what": "Large wooden structure in Seville.",
+      "why": "Watch the sunset on the walkway on top.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/seville-las-setas-metropol-parasol.jpg",
+          "alt": "Las Setas (Metropol Parasol)",
+          "credit": "Anual",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Setas_2022An006.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "las-setas-metropol-parasol",
+      "google": {
+        "query": "Las Setas (Metropol Parasol), Plaza de la Encarnación, Seville, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3087671"
+    },
+    {
+      "name": "Bar Alfalfa",
+      "cat": "eat",
+      "area": "Alfalfa",
+      "address": "Calle Candilejo 1, Seville, Spain",
+      "coords": "37.389982, -5.990161",
+      "what": "Italian-Asian fusion tapas in Alfalfa.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bar-alfalfa",
+      "google": {
+        "query": "Bar Alfalfa, Calle Candilejo 1, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Jazz Naima",
+      "cat": "drink",
+      "area": "Encarnación-Regina",
+      "address": "Calle Trajano, Seville, Spain",
+      "coords": "37.396562, -5.994600",
+      "what": "Bar in Encarnación-Regina.",
+      "why": "Free live jazz in Alameda.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "jazz-naima",
+      "google": {
+        "query": "Jazz Naima, Calle Trajano, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Barrio Santa Cruz",
+      "cat": "do",
+      "area": "Santa Cruz",
+      "address": "Santa Cruz, Seville, Spain",
+      "coords": "37.385364, -5.991047",
+      "what": "Neighbourhood in Santa Cruz.",
+      "why": "Wander the tiny streets and hidden patios.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/seville-barrio-santa-cruz.jpg",
+          "alt": "Barrio Santa Cruz",
+          "credit": "Vanbasten 23",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_(1).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "barrio-santa-cruz",
+      "google": {
+        "query": "Barrio Santa Cruz, Santa Cruz, Seville, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2421643"
+    },
+    {
+      "name": "Late",
+      "cat": "eat",
+      "area": "Alfalfa",
+      "address": "Calle Pérez Galdós 34, 41004 Seville, Spain",
+      "coords": "37.390431, -5.991273",
+      "what": "Brunch spot in Alfalfa.",
+      "why": "Amazing coffee.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "late",
+      "google": {
+        "query": "Late, Calle Pérez Galdós 34, 41004 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Confitería La Campana",
+      "cat": "eat",
+      "area": "Centro",
+      "address": "Calle Sierpes 1, 41004 Seville, Spain",
+      "coords": "37.392581, -5.994848",
+      "what": "Café in Centro.",
+      "why": "The classic pastry shop, since 1885.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "confiteria-la-campana",
+      "google": {
+        "query": "Confitería La Campana, Calle Sierpes 1, 41004 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Espacio Eslava",
+      "cat": "eat",
+      "area": "San Lorenzo",
+      "address": "Calle Eslava 3, 41002 Seville, Spain",
+      "coords": "37.397549, -5.996924",
+      "what": "Spanish restaurant in San Lorenzo.",
+      "why": "The most hyped tapas spot in the city.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://espacioeslava.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "espacio-eslava",
+      "google": {
+        "query": "Espacio Eslava, Calle Eslava 3, 41002 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Casa de las Dueñas",
+      "cat": "do",
+      "area": "Feria",
+      "address": "Calle Dueñas 5, 41003 Seville, Spain",
+      "coords": "37.395412, -5.989392",
+      "what": "Historical Monument (15th Century).",
+      "why": "A quiet palace with gardens.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.lasduenas.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/seville-casa-de-las-duenas.jpg",
+          "alt": "Casa de las Dueñas",
+          "credit": "Alonso de Mendoza",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Entrada_al_Palacio_de_las_Due%C3%B1as,_Sevilla.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "casa-de-las-duenas",
+      "google": {
+        "query": "Casa de las Dueñas, Calle Dueñas 5, 41003 Seville, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q7126325"
+    },
+    {
+      "name": "Balino Yoga Cafe",
+      "cat": "eat",
+      "area": "Museo",
+      "address": "Calle Julio César 12, 41001 Seville, Spain",
+      "coords": "37.389629, -6.000325",
+      "what": "Restaurant in Museo.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "balino-yoga-cafe",
+      "google": {
+        "query": "Balino Yoga Cafe, Calle Julio César 12, 41001 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Carbonería",
+      "cat": "drink",
+      "area": "San Bartolomé",
+      "address": "Calle Céspedes 21A, 41004 Seville, Spain",
+      "coords": "37.387763, -5.987249",
+      "what": "Bar in San Bartolomé.",
+      "why": "Flamenco in an old coal yard.",
+      "whyIsSample": false,
+      "when": "evening",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-carboneria",
+      "google": {
+        "query": "La Carbonería, Calle Céspedes 21A, 41004 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Triana",
+      "cat": "do",
+      "area": "Triana",
+      "address": "Triana, Seville, Spain",
+      "coords": "37.383452, -6.004067",
+      "what": "Administrative district in Seville, Spain.",
+      "why": "Watch a live flamenco show.",
+      "whyIsSample": false,
+      "when": "evening",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "triana",
+      "google": {
+        "query": "Triana, Triana, Seville, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q957828"
+    },
+    {
+      "name": "Parcería Café",
+      "cat": "eat",
+      "area": "Feria",
+      "address": "Calle Calderón de la Barca 9, 41003 Seville, Spain",
+      "coords": "37.399686, -5.991100",
+      "what": "Café in Feria.",
+      "why": "Specialty coffee and natural wine.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://parceria.cafe/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "parceria-cafe",
+      "google": {
+        "query": "Parcería Café, Calle Calderón de la Barca 9, 41003 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Convento de San Leandro",
+      "cat": "eat",
+      "area": "San Bartolomé",
+      "address": "Plaza de San Ildefonso 1, Seville, Spain",
+      "coords": "37.390624, -5.988546",
+      "what": "Sweet treats in San Bartolomé.",
+      "why": "Convent sweets bought from the nuns through a turning wooden hatch.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "convento-de-san-leandro",
+      "google": {
+        "query": "Convento de San Leandro, Plaza de San Ildefonso 1, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Malinche",
+      "cat": "eat",
+      "area": "Alfalfa",
+      "address": "Calle José Luis Luque 8, Seville, Spain",
+      "coords": "37.392238, -5.991131",
+      "what": "1€ tacos in Alfalfa.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-malinche",
+      "google": {
+        "query": "La Malinche, Calle José Luis Luque 8, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Alimentari e Diversi",
+      "cat": "eat",
+      "area": "Museo",
+      "address": "Calle Julio César, Seville, Spain",
+      "coords": "37.389938, -6.000657",
+      "what": "Italian restaurant in Museo.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://alimentariediversi.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "alimentari-e-diversi",
+      "google": {
+        "query": "Alimentari e Diversi, Calle Julio César, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pura Vida Terraza",
+      "cat": "drink",
+      "area": "Santa Cruz",
+      "address": "Calle Segovias 6, Seville, Spain",
+      "coords": "37.387510, -5.991536",
+      "what": "Bar in Santa Cruz.",
+      "why": "At Hotel Fontecruz Seises. A cane-roofed rooftop with a view of the Giralda.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pura-vida-terraza",
+      "google": {
+        "query": "Pura Vida Terraza, Calle Segovias 6, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "MOYA Brunch",
+      "cat": "eat",
+      "area": "San Bartolomé",
+      "address": "Calle Doncellas 1, 41004 Seville, Spain",
+      "coords": "37.386230, -5.987267",
+      "what": "Big, generous plates in San Bartolomé.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "moya-brunch",
+      "google": {
+        "query": "MOYA Brunch, Calle Doncellas 1, 41004 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bar El Comercio",
+      "cat": "eat",
+      "area": "Alfalfa",
+      "address": "Calle Lineros 9, 41004 Seville, Spain",
+      "coords": "37.390806, -5.992360",
+      "what": "Churros in Alfalfa.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bar-el-comercio",
+      "google": {
+        "query": "Bar El Comercio, Calle Lineros 9, 41004 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gusto",
+      "cat": "eat",
+      "area": "Santa Cruz",
+      "address": "Calle Álvarez Quintero, Seville, Spain",
+      "coords": "37.386875, -5.992944",
+      "what": "Café in Santa Cruz.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gusto",
+      "google": {
+        "query": "Gusto, Calle Álvarez Quintero, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Terraza Hotel Doña María",
+      "cat": "drink",
+      "area": "Santa Cruz",
+      "address": "Calle Don Remondo 19, 41004 Seville, Spain",
+      "coords": "37.386395, -5.991610",
+      "what": "Hotel bar in Santa Cruz.",
+      "why": "A rooftop right by the cathedral.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "terraza-hotel-dona-maria",
+      "google": {
+        "query": "Terraza Hotel Doña María, Calle Don Remondo 19, 41004 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Terraza de EME",
+      "cat": "drink",
+      "area": "Santa Cruz",
+      "address": "Calle Alemanes 27, 41004 Seville, Spain",
+      "coords": "37.386865, -5.992736",
+      "what": "Hotel bar in Santa Cruz.",
+      "why": "A rooftop right by the cathedral.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.emecatedralmercer.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-terraza-de-eme",
+      "google": {
+        "query": "La Terraza de EME, Calle Alemanes 27, 41004 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Antique Theatro",
+      "cat": "drink",
+      "area": "San Lorenzo",
+      "address": "Calle Matemáticos Rey Pastor y Castro, Seville, Spain",
+      "coords": "37.405029, -6.001066",
+      "what": "For clubbing in San Lorenzo.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "antique-theatro",
+      "google": {
+        "query": "Antique Theatro, Calle Matemáticos Rey Pastor y Castro, Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Abba Hotel Rooftop Bar",
+      "cat": "drink",
+      "area": "Alfalfa",
+      "address": "Plaza de la Encarnación 19, 41003 Seville, Spain",
+      "coords": "37.392174, -5.991693",
+      "what": "Hotel bar in Alfalfa.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "abba-hotel-rooftop-bar",
+      "google": {
+        "query": "Abba Hotel Rooftop Bar, Plaza de la Encarnación 19, 41003 Seville, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Córdoba",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Córdoba, Spain",
+      "coords": "37.879026, -4.779453",
+      "what": "Cathedral (former mosque) in Cordoba, Spain.",
+      "why": "The Mezquita and flower-filled patios.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://mezquita-catedraldecordoba.es",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/seville-cordoba.jpg",
+          "alt": "Córdoba",
+          "credit": "Toni Castillo Quero",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cordoba",
+      "google": {
+        "query": "Córdoba, Córdoba, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q33200"
+    },
+    {
+      "name": "Cádiz",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Cádiz, Bay of Cádiz, Spain",
+      "coords": "36.529744, -6.292898",
+      "what": "A day trip from Seville.",
+      "why": "An easy train ride for beaches and fried fish.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cadiz",
+      "google": {
+        "query": "Cádiz, Cádiz, Bay of Cádiz, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q15682"
+    },
+    {
+      "name": "Jerez de la Frontera",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Jerez, Campiña de Jerez, Spain",
+      "coords": "36.681694, -6.137740",
+      "what": "A day trip from Seville.",
+      "why": "Sherry bodegas and horses.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/seville-jerez-de-la-frontera.jpg",
+          "alt": "Jerez de la Frontera",
+          "credit": "n4i Photo from Jerez de la Frontera, Spain",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HDR_Panorama_(8265946396).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "jerez-de-la-frontera",
+      "google": {
+        "query": "Jerez de la Frontera, Jerez, Campiña de Jerez, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q12303"
+    },
+    {
+      "name": "Ronda",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Ronda, Serranía de Ronda, Spain",
+      "coords": "36.740715, -5.165877",
+      "what": "A day trip from Seville.",
+      "why": "The town split by a dramatic gorge.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ronda",
+      "google": {
+        "query": "Ronda, Ronda, Serranía de Ronda, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    }
+  ]
+}

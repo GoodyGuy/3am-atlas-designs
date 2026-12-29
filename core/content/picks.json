@@ -1,0 +1,35 @@
+{
+  "enabled": true,
+  "items": [
+    {
+      "show": true,
+      "label": "Hostel of the month",
+      "title": "St Christopher's Inns",
+      "text": "Barcelona, Amsterdam, London and Edinburgh.",
+      "code": "INNMR55",
+      "url": "https://www.st-christophers.co.uk/",
+      "button": "Book",
+      "city": "Barcelona"
+    },
+    {
+      "show": true,
+      "label": "eSIM of the month",
+      "title": "Roamance eSIM",
+      "text": "Get data on your phone before you land.",
+      "code": "",
+      "url": "https://upf.ai/065vx3ef",
+      "button": "Get the eSIM",
+      "city": ""
+    },
+    {
+      "show": false,
+      "label": "Experience of the month",
+      "title": "Lisbon Boat Party",
+      "text": "Go, especially at sunset.",
+      "code": "MADYSON5",
+      "url": "https://lisbonboatparty.com/",
+      "button": "Book",
+      "city": "Lisbon"
+    }
+  ]
+}

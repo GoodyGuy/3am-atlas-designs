@@ -1,0 +1,1030 @@
+{
+  "name": "Málaga",
+  "country": "Spain",
+  "status": "live",
+  "note": "",
+  "blurb": "Picasso, tapas counters and grilled sardines on the beach.",
+  "centre": "36.7200, -4.4200",
+  "places": [
+    {
+      "name": "Málaga Cathedral",
+      "cat": "do",
+      "area": "Centro Histórico",
+      "address": "Calle Molina Lario 9, 29015 Málaga, Spain",
+      "coords": "36.720179, -4.419410",
+      "what": "Renaissance church in Málaga, Spain.",
+      "why": "Climb onto the roof. Not many visitors know you can.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://malagacatedral.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-malaga-cathedral.jpg",
+          "alt": "Málaga Cathedral",
+          "credit": "Euku",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_M%C3%A1laga,_2016.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "malaga-cathedral",
+      "google": {
+        "query": "Málaga Cathedral, Calle Molina Lario 9, 29015 Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1582758"
+    },
+    {
+      "name": "Bar Orellana",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Calle Moreno Monroy 5, Málaga, Spain",
+      "coords": "36.720469, -4.421029",
+      "what": "Pub in Centro Histórico.",
+      "why": "Maybe the most authentic tapas bar left in the centre.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bar-orellana",
+      "google": {
+        "query": "Bar Orellana, Calle Moreno Monroy 5, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Calle Granada",
+      "cat": "drink",
+      "area": "Centro Histórico",
+      "address": "Calle Granada, Málaga, Spain",
+      "coords": "36.721691, -4.419958",
+      "what": "Street in Centro Histórico.",
+      "why": "Wander here, Calle Comedias and Calle Alcazabilla to bar hop.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "calle-granada",
+      "google": {
+        "query": "Calle Granada, Calle Granada, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Alcazaba",
+      "cat": "do",
+      "area": "Centro Histórico",
+      "address": "Paseo Don Juan Temboury, Málaga, Spain",
+      "coords": "36.721020, -4.415934",
+      "what": "Palatial fortification in Málaga.",
+      "why": "Do the Alcazaba and Gibralfaro castle, then watch the sunset from the mirador.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-alcazaba.jpg",
+          "alt": "Alcazaba",
+          "credit": "Fernando",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Alcazaba_de_M%C3%A1laga_overview.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "alcazaba",
+      "google": {
+        "query": "Alcazaba, Paseo Don Juan Temboury, Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3127243"
+    },
+    {
+      "name": "Next Level Specialty Coffee",
+      "cat": "eat",
+      "area": "Ensanche Centro",
+      "address": "Calle Panaderos 14, 29005 Málaga, Spain",
+      "coords": "36.717767, -4.424315",
+      "what": "Brunch spot in Ensanche Centro.",
+      "why": "On Calle Panaderos, for coffee and brunch.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "next-level-specialty-coffee",
+      "google": {
+        "query": "Next Level Specialty Coffee, Calle Panaderos 14, 29005 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Casa Mira",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Calle Marqués de Larios 5, 29015 Málaga, Spain",
+      "coords": "36.719561, -4.421474",
+      "what": "Ice cream shop in Centro Histórico.",
+      "why": "On Calle Larios, for ice cream and turrón.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-mira",
+      "google": {
+        "query": "Casa Mira, Calle Marqués de Larios 5, 29015 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Lo Güeno",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Calle Strachan, Málaga, Spain",
+      "coords": "36.719595, -4.420472",
+      "what": "Restaurant in Centro Histórico.",
+      "why": "A tiny counter bar serving locals since 1967.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://logueno.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lo-gueno",
+      "google": {
+        "query": "Lo Güeno, Calle Strachan, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Castillo de Gibralfaro",
+      "cat": "do",
+      "area": "Campos Elíseos",
+      "address": "Carril Subida Gibralfaro, Málaga, Spain",
+      "coords": "36.723368, -4.411629",
+      "what": "Hilltop castle above the city.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://alcazabaygibralfaro.malaga.eu/es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-castillo-de-gibralfaro.jpg",
+          "alt": "Castillo de Gibralfaro",
+          "credit": "Olaf Tausch",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_Gibralfaro_02.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "castillo-de-gibralfaro",
+      "google": {
+        "query": "Castillo de Gibralfaro, Carril Subida Gibralfaro, Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1049197"
+    },
+    {
+      "name": "Taberna Cofrade Las Merchanas",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Calle Mosquera, Málaga, Spain",
+      "coords": "36.722755, -4.422323",
+      "what": "Restaurant in Centro Histórico.",
+      "why": "A free tapa with every drink.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "taberna-cofrade-las-merchanas",
+      "google": {
+        "query": "Taberna Cofrade Las Merchanas, Calle Mosquera, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Antigua Casa de Guardia",
+      "cat": "drink",
+      "area": "Ensanche Centro",
+      "address": "Alameda Principal 18, Málaga, Spain",
+      "coords": "36.717813, -4.423311",
+      "what": "Pub in Ensanche Centro.",
+      "why": "Sweet Málaga wine poured from the barrel. A glass of Málaga Virgen with cheese is dessert.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://antiguacasadeguardia.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "antigua-casa-de-guardia",
+      "google": {
+        "query": "Antigua Casa de Guardia, Alameda Principal 18, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mirador de Gibralfaro",
+      "cat": "do",
+      "area": "Campos Elíseos",
+      "address": "Calle Campos Elíseos, Málaga, Spain",
+      "coords": "36.722490, -4.412086",
+      "what": "Viewpoint in Campos Elíseos.",
+      "why": "Watch the sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mirador-de-gibralfaro",
+      "google": {
+        "query": "Mirador de Gibralfaro, Calle Campos Elíseos, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mia Coffee Shop",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Plaza de los Mártires 4, 29008 Málaga, Spain",
+      "coords": "36.722228, -4.422740",
+      "what": "Café in Centro Histórico.",
+      "why": "On Plaza de los Mártires.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mia-coffee-shop",
+      "google": {
+        "query": "Mia Coffee Shop, Plaza de los Mártires 4, 29008 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cortijo de Pepe",
+      "cat": "eat",
+      "area": "La Merced",
+      "address": "Plaza de la Merced 2, 29012 Málaga, Spain",
+      "coords": "36.722895, -4.417824",
+      "what": "Restaurant in La Merced.",
+      "why": "On Plaza de la Merced. No-frills and loved by locals.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.cortijodepepe.es",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cortijo-de-pepe",
+      "google": {
+        "query": "Cortijo de Pepe, Plaza de la Merced 2, 29012 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Málaga letters viewpoint",
+      "cat": "do",
+      "area": "Centro Histórico",
+      "address": "Calle Alcazabilla, Málaga, Spain",
+      "coords": "36.721285, -4.416897",
+      "what": "Ancient Roman theatre in Málaga, Spain.",
+      "why": "Find the hidden stairs by the Roman Theatre up to the Málaga letters viewpoint.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-malaga-letters-viewpoint.jpg",
+          "alt": "Málaga letters viewpoint",
+          "credit": "andynash",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Roman_Malaga.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "malaga-letters-viewpoint",
+      "google": {
+        "query": "Málaga letters viewpoint, Calle Alcazabilla, Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3849447"
+    },
+    {
+      "name": "Casa Lola",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Calle Granada 46, 29015 Málaga, Spain",
+      "coords": "36.722057, -4.419036",
+      "what": "Restaurant in Centro Histórico.",
+      "why": "On Calle Granada, for pinchos. Always busy.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-lola",
+      "google": {
+        "query": "Casa Lola, Calle Granada 46, 29015 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mañana Cocktail Bar",
+      "cat": "drink",
+      "area": "La Merced",
+      "address": "Calle San Juan de Letrán 7, 29012 Málaga, Spain",
+      "coords": "36.723874, -4.418115",
+      "what": "Bar in La Merced.",
+      "why": "Cocktails in the old town.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "manana-cocktail-bar",
+      "google": {
+        "query": "Mañana Cocktail Bar, Calle San Juan de Letrán 7, 29012 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pasaje de Chinitas",
+      "cat": "do",
+      "area": "Centro Histórico",
+      "address": "Pasaje Chinitas, Málaga, Spain",
+      "coords": "36.720826, -4.420787",
+      "what": "Street in Centro Histórico.",
+      "why": "A hidden historic arcade off Plaza de la Constitución.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pasaje-de-chinitas",
+      "google": {
+        "query": "Pasaje de Chinitas, Pasaje Chinitas, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bertani",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Calle San Juan 40, 29005 Málaga, Spain",
+      "coords": "36.719546, -4.423484",
+      "what": "Café in Centro Histórico.",
+      "why": "The city's first specialty coffee shop.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.bertanicafe.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bertani",
+      "google": {
+        "query": "Bertani, Calle San Juan 40, 29005 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "El Tapeo de Cervantes",
+      "cat": "eat",
+      "area": "La Merced",
+      "address": "Calle Cárcer 8, 29012 Málaga, Spain",
+      "coords": "36.723954, -4.419309",
+      "what": "Tapas bar in La Merced.",
+      "why": "Homely and buzzing. Come early or book.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://eltapeodecervantes.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "el-tapeo-de-cervantes",
+      "google": {
+        "query": "El Tapeo de Cervantes, Calle Cárcer 8, 29012 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Picasso Museum",
+      "cat": "do",
+      "area": "Centro Histórico",
+      "address": "Calle San Agustín 8, 29015 Málaga, Spain",
+      "coords": "36.721460, -4.418089",
+      "what": "Art museum.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.museopicassomalaga.org",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-picasso-museum.jpg",
+          "alt": "Picasso Museum",
+          "credit": "Llecco",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:MuseoPicassoMalaga.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "picasso-museum",
+      "google": {
+        "query": "Picasso Museum, Calle San Agustín 8, 29015 Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1368396"
+    },
+    {
+      "name": "La Peregrina Centro",
+      "cat": "eat",
+      "area": "La Merced",
+      "address": "Calle Madre de Dios 37, 29012 Málaga, Spain",
+      "coords": "36.724461, -4.419388",
+      "what": "Seafood restaurant in La Merced.",
+      "why": "Espetos (grilled sardine skewers) and seafood.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-peregrina-centro",
+      "google": {
+        "query": "La Peregrina Centro, Calle Madre de Dios 37, 29012 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café de Estraperlo",
+      "cat": "drink",
+      "area": "Ensanche Centro",
+      "address": "Plaza Poeta Alfonso Canales 4, 29001 Málaga, Spain",
+      "coords": "36.717032, -4.421146",
+      "what": "A laid-back café-bar in Ensanche Centro.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-de-estraperlo",
+      "google": {
+        "query": "Café de Estraperlo, Plaza Poeta Alfonso Canales 4, 29001 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Picasso's birthplace",
+      "cat": "do",
+      "area": "La Merced",
+      "address": "Plaza de la Merced 15, 29012 Málaga, Spain",
+      "coords": "36.724090, -4.417540",
+      "what": "Museum in the house where Picasso was born.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://fundacionpicasso.malaga.eu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-picassos-birthplace.jpg",
+          "alt": "Picasso's birthplace",
+          "credit": "Lupulo2010",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_Casa_Natal_Picasso_Malaga.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "picassos-birthplace",
+      "google": {
+        "query": "Picasso's birthplace, Plaza de la Merced 15, 29012 Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q11681997"
+    },
+    {
+      "name": "Byoko",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Calle Strachan 5, 29015 Málaga, Spain",
+      "coords": "36.719797, -4.421094",
+      "what": "A healthy breakfast in Centro Histórico.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.byoko.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "byoko",
+      "google": {
+        "query": "Byoko, Calle Strachan 5, 29015 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Marisquería Casa Vicente",
+      "cat": "eat",
+      "area": "Ensanche Centro",
+      "address": "Calle del Comisario, Málaga, Spain",
+      "coords": "36.718178, -4.422306",
+      "what": "Restaurant in Ensanche Centro.",
+      "why": "A seafood spot packed with locals at lunch.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "marisqueria-casa-vicente",
+      "google": {
+        "query": "Marisquería Casa Vicente, Calle del Comisario, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Soho district",
+      "cat": "do",
+      "area": "Soho",
+      "address": "Soho, Málaga, Spain",
+      "coords": "36.714695, -4.423292",
+      "what": "Cultural and commercial area in Málaga, Spain.",
+      "why": "Street art.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "soho-district",
+      "google": {
+        "query": "Soho district, Soho, Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q5851678"
+    },
+    {
+      "name": "Beluga",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Plaza de las Flores 3, 29005 Málaga, Spain",
+      "coords": "36.720385, -4.421975",
+      "what": "Restaurant in Centro Histórico.",
+      "why": "Recommended in the Michelin Guide.",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://belugamalaga.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "beluga",
+      "google": {
+        "query": "Beluga, Plaza de las Flores 3, 29005 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Plaza de la Merced",
+      "cat": "drink",
+      "area": "La Merced",
+      "address": "Plaza de la Merced, Málaga, Spain",
+      "coords": "36.723377, -4.417603",
+      "what": "Square in La Merced.",
+      "why": "Late nights, with clubs open until around 4am.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-plaza-de-la-merced.jpg",
+          "alt": "Plaza de la Merced",
+          "credit": "Zangarreon",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Merced_2007.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "plaza-de-la-merced",
+      "google": {
+        "query": "Plaza de la Merced, Plaza de la Merced, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mercado de Atarazanas",
+      "cat": "do",
+      "area": "Ensanche Centro",
+      "address": "Calle Atarazanas, Málaga, Spain",
+      "coords": "36.718430, -4.424061",
+      "what": "Covered food market.",
+      "why": "Local food and a stained-glass window.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-mercado-de-atarazanas.jpg",
+          "alt": "Mercado de Atarazanas",
+          "credit": "Rafa Esteve",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_-_Puerta_de_las_Atarazanas_2019-10-21_03.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "mercado-de-atarazanas",
+      "google": {
+        "query": "Mercado de Atarazanas, Calle Atarazanas, Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q10894370"
+    },
+    {
+      "name": "Casa Aranda",
+      "cat": "eat",
+      "area": "Centro Histórico",
+      "address": "Calle Horno 3, 29005 Málaga, Spain",
+      "coords": "36.721117, -4.423852",
+      "what": "Café in Centro Histórico.",
+      "why": "Churros (here called tejeringos, Málaga's lighter version) and chocolate.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-aranda",
+      "google": {
+        "query": "Casa Aranda, Calle Horno 3, 29005 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Parque de Málaga",
+      "cat": "do",
+      "area": "Centro Histórico",
+      "address": "Paseo del Parque, Málaga, Spain",
+      "coords": "36.719417, -4.416015",
+      "what": "Park in Málaga, Spain.",
+      "why": "Free gardens with hundreds of subtropical plants.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-parque-de-malaga.jpg",
+          "alt": "Parque de Málaga",
+          "credit": "Frog17",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:El_Parque_de_M%C3%A1laga.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "parque-de-malaga",
+      "google": {
+        "query": "Parque de Málaga, Paseo del Parque, Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q6062671"
+    },
+    {
+      "name": "Plaza de Uncibay",
+      "cat": "drink",
+      "area": "Centro Histórico",
+      "address": "Plaza Uncibay, Málaga, Spain",
+      "coords": "36.722567, -4.420184",
+      "what": "Square in Centro Histórico.",
+      "why": "Late nights, with clubs open until around 4am.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "plaza-de-uncibay",
+      "google": {
+        "query": "Plaza de Uncibay, Plaza Uncibay, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Malagueta beach",
+      "cat": "do",
+      "area": "La Malagueta",
+      "address": "Málaga, Spain",
+      "coords": "36.716404, -4.408314",
+      "what": "Beach in Malaga, Spain.",
+      "why": "Espetos at a chiringuito, at lunchtime when the grills are lit.",
+      "whyIsSample": false,
+      "when": "midday",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-la-malagueta-beach.jpg",
+          "alt": "La Malagueta beach",
+          "credit": "Ricardo Ricote Rodrí…",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:La_Malagueta,_M%C3%A1laga,_Spain_-_panoramio_(4).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "la-malagueta-beach",
+      "google": {
+        "query": "La Malagueta beach, Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q106863668"
+    },
+    {
+      "name": "Málaga port",
+      "cat": "do",
+      "area": "La Malagueta",
+      "address": "Paseo de Levante, Málaga, Spain",
+      "coords": "36.716827, -4.413669",
+      "what": "Waterfront promenade with shops and bars.",
+      "why": "Take a sunset cruise.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "website": "https://www.muelleuno.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-malaga-port.jpg",
+          "alt": "Málaga port",
+          "credit": "Adrian Scottow from London, England",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Port_of_M%C3%A1laga_(22999244322).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "malaga-port",
+      "google": {
+        "query": "Málaga port, Paseo de Levante, Málaga, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q117477770"
+    },
+    {
+      "name": "La Terraza de Valeria",
+      "cat": "drink",
+      "area": "Ensanche Centro",
+      "address": "Plaza Poeta Alfonso Canales 5, 29001 Málaga, Spain",
+      "coords": "36.717130, -4.420908",
+      "what": "Bar in Ensanche Centro.",
+      "why": "Rooftop cocktails by the port.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://terrazavaleria.tucartadigital.com/en/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-terraza-de-valeria",
+      "google": {
+        "query": "La Terraza de Valeria, Plaza Poeta Alfonso Canales 5, 29001 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "AC Hotel Málaga Palacio rooftop",
+      "cat": "drink",
+      "area": "Centro Histórico",
+      "address": "Calle Cortina del Muelle 1, 29015 Málaga, Spain",
+      "coords": "36.719171, -4.419538",
+      "what": "Hotel bar in Centro Histórico.",
+      "why": "Views over the cathedral and the sea.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-ac-hotel-malaga-palacio-rooftop.jpg",
+          "alt": "AC Hotel Málaga Palacio rooftop",
+          "credit": "Tyk",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Antiguo_Hotel_M%C3%A1laga_Palacio.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "ac-hotel-malaga-palacio-rooftop",
+      "google": {
+        "query": "AC Hotel Málaga Palacio rooftop, Calle Cortina del Muelle 1, 29015 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Terraza de Larios",
+      "cat": "drink",
+      "area": "Centro Histórico",
+      "address": "Calle Marqués de Larios 2, 29005 Málaga, Spain",
+      "coords": "36.720681, -4.421866",
+      "what": "An old-town rooftop in Centro Histórico.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://room-matehotels.com/en/larios/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-la-terraza-de-larios.jpg",
+          "alt": "La Terraza de Larios",
+          "credit": "Tyk",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Calle_Larios_2,_M%C3%A1laga_01.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "la-terraza-de-larios",
+      "google": {
+        "query": "La Terraza de Larios, Calle Marqués de Larios 2, 29005 Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Terraza Nómadas",
+      "cat": "drink",
+      "area": "San Felipe Neri",
+      "address": "Calle Guerrero 3, Málaga, Spain",
+      "coords": "36.725388, -4.420792",
+      "what": "An old-town rooftop in San Felipe Neri.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "terraza-nomadas",
+      "google": {
+        "query": "Terraza Nómadas, Calle Guerrero 3, Málaga, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Caminito del Rey",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Ardales, Guadalteba, Spain",
+      "coords": "36.927958, -4.782012",
+      "what": "A day trip from Málaga.",
+      "why": "The famous cliffside walkway. Book ahead.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://www.caminitodelrey.info/en/#2",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "caminito-del-rey",
+      "google": {
+        "query": "Caminito del Rey, Ardales, Guadalteba, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Nerja",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Nerja, La Axarquía, Spain",
+      "coords": "36.746856, -3.879016",
+      "what": "A day trip from Málaga.",
+      "why": "Beaches.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://esnerja.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-nerja.jpg",
+          "alt": "Nerja",
+          "credit": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nerja.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "nerja",
+      "google": {
+        "query": "Nerja, Nerja, La Axarquía, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q13149"
+    },
+    {
+      "name": "Frigiliana",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Frigiliana, La Axarquía, Spain",
+      "coords": "36.790913, -3.895392",
+      "what": "A day trip from Málaga.",
+      "why": "A white hill village.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://esnerja.com/que-ver-y-hacer/frigiliana/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/malaga-frigiliana.jpg",
+          "alt": "Frigiliana",
+          "credit": "Aqwis",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:FrigilianaPano3.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "frigiliana",
+      "google": {
+        "query": "Frigiliana, Frigiliana, La Axarquía, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q944137"
+    },
+    {
+      "name": "Ronda",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Ronda, Serranía de Ronda, Spain",
+      "coords": "36.740715, -5.165877",
+      "what": "A day trip from Málaga.",
+      "why": "The town split by a gorge.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ronda",
+      "google": {
+        "query": "Ronda, Ronda, Serranía de Ronda, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    }
+  ]
+}

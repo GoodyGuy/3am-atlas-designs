@@ -1,0 +1,844 @@
+{
+  "name": "Granada",
+  "country": "Spain",
+  "status": "live",
+  "note": "",
+  "blurb": "The Alhambra, sunset viewpoints and white streets under the Sierra Nevada.",
+  "centre": "37.1770, -3.5920",
+  "places": [
+    {
+      "name": "El Granado Hostel",
+      "cat": "stay",
+      "area": "La Duquesa",
+      "address": "Calle Conde de Tendillas 7, Granada, Spain",
+      "coords": "37.178202, -3.603280",
+      "what": "Hostel in La Duquesa.",
+      "why": "You can book the Monachil hike through the hostel.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://elgranado.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "el-granado-hostel",
+      "google": {
+        "query": "El Granado Hostel, Calle Conde de Tendillas 7, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Alhambra",
+      "cat": "do",
+      "area": "La Antequeruela",
+      "address": "Paseo del Generalife 24, 18010 Granada, Spain",
+      "coords": "37.176056, -3.589042",
+      "what": "Palace and fortress complex in Granada, Andalusia, Spain.",
+      "why": "Book weeks ahead.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/granada-the-alhambra.jpg",
+          "alt": "The Alhambra",
+          "credit": "Jebulon",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "the-alhambra",
+      "google": {
+        "query": "The Alhambra, Paseo del Generalife 24, 18010 Granada, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q47476"
+    },
+    {
+      "name": "Bodegas Castañeda",
+      "cat": "eat",
+      "area": "Sagrario",
+      "address": "Calle Almireceros 3, 18010 Granada, Spain",
+      "coords": "37.176828, -3.596989",
+      "what": "Spanish restaurant in Sagrario.",
+      "why": "The classic, with wine barrels floor to ceiling.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bodegas-castaneda",
+      "google": {
+        "query": "Bodegas Castañeda, Calle Almireceros 3, 18010 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bar Poë",
+      "cat": "drink",
+      "area": "La Magdalena",
+      "address": "Calle Verónica de la Magdalena 40, 18002 Granada, Spain",
+      "coords": "37.174383, -3.603445",
+      "what": "Bar in La Magdalena.",
+      "why": "A tiny tapas bar open from 8pm until late.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bar-poe",
+      "google": {
+        "query": "Bar Poë, Calle Verónica de la Magdalena 40, 18002 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mirador de San Nicolás",
+      "cat": "do",
+      "area": "Albaicín Alto",
+      "address": "Plaza Mirador de San Nicolás 4, 18010 Granada, Spain",
+      "coords": "37.181041, -3.592662",
+      "what": "Viewpoint in Albaicín Alto.",
+      "why": "Sunset at the famous (and busiest) viewpoint.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/granada-mirador-de-san-nicolas.jpg",
+          "alt": "Mirador de San Nicolás",
+          "credit": "Jmdigne",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Grenade_Alhambra_vu_du_mirador_Saint_Nicolas_-_Albaycin.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "mirador-de-san-nicolas",
+      "google": {
+        "query": "Mirador de San Nicolás, Plaza Mirador de San Nicolás 4, 18010 Granada, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q65016208"
+    },
+    {
+      "name": "Gran Café Bib-Rambla",
+      "cat": "eat",
+      "area": "Sagrario",
+      "address": "Plaza de Bib-Rambla, Granada, Spain",
+      "coords": "37.174774, -3.599903",
+      "what": "Café in Sagrario.",
+      "why": "Churros and chocolate on the square.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gran-cafe-bib-rambla",
+      "google": {
+        "query": "Gran Café Bib-Rambla, Plaza de Bib-Rambla, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Casa Ysla",
+      "cat": "eat",
+      "area": "Sagrario",
+      "address": "Calle Joaquín Costa, Granada, Spain",
+      "coords": "37.176237, -3.597022",
+      "what": "Pastry shop in Sagrario.",
+      "why": "Piononos, Granada's little cream-topped cakes.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.pionono.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-ysla",
+      "google": {
+        "query": "Casa Ysla, Calle Joaquín Costa, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Casa Julio",
+      "cat": "eat",
+      "area": "Sagrario",
+      "address": "Plaza de Bib-Rambla, Granada, Spain",
+      "coords": "37.175579, -3.600100",
+      "what": "Restaurant in Sagrario.",
+      "why": "A hidden tiled tavern for fried fish.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "casa-julio",
+      "google": {
+        "query": "Casa Julio, Plaza de Bib-Rambla, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mirador de San Cristóbal",
+      "cat": "do",
+      "area": "Albaicín",
+      "address": "Plaza Mirador de San Cristóbal, Granada, Spain",
+      "coords": "37.183046, -3.596006",
+      "what": "Viewpoint in Albaicín.",
+      "why": "Sunset. Quieter, with the full panorama.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mirador-de-san-cristobal",
+      "google": {
+        "query": "Mirador de San Cristóbal, Plaza Mirador de San Cristóbal, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Bodeguita",
+      "cat": "eat",
+      "area": "San Lázaro",
+      "address": "Plaza de San Lázaro 9, 18012 Granada, Spain",
+      "coords": "37.186755, -3.606563",
+      "what": "Spanish restaurant in San Lázaro.",
+      "why": "A local favourite.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-bodeguita",
+      "google": {
+        "query": "La Bodeguita, Plaza de San Lázaro 9, 18012 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Bar La Hermosa",
+      "cat": "drink",
+      "area": "San Pedro",
+      "address": "Calle Monte de Piedad, Granada, Spain",
+      "coords": "37.178813, -3.590419",
+      "what": "Bar in San Pedro.",
+      "why": "On Carrera del Darro, right by the river.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "bar-la-hermosa",
+      "google": {
+        "query": "Bar La Hermosa, Calle Monte de Piedad, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "San Miguel Alto",
+      "cat": "do",
+      "area": "Albaicín",
+      "address": "Lugar San Miguel Alto, Granada, Spain",
+      "coords": "37.184217, -3.587694",
+      "what": "Viewpoint in Albaicín.",
+      "why": "The highest viewpoint.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "san-miguel-alto",
+      "google": {
+        "query": "San Miguel Alto, Lugar San Miguel Alto, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Café 4 Gatos",
+      "cat": "eat",
+      "area": "Albaicín Bajo",
+      "address": "Placeta Cruz Verde 6, 18010 Granada, Spain",
+      "coords": "37.179108, -3.594966",
+      "what": "Café in Albaicín Bajo.",
+      "why": "In the Albaicín, for tostadas with an Alhambra view.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.cafe4gatos.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cafe-4-gatos",
+      "google": {
+        "query": "Café 4 Gatos, Placeta Cruz Verde 6, 18010 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Convento de San Bernardo",
+      "cat": "eat",
+      "area": "San Pedro",
+      "address": "Calle Gloria 2, 18010 Granada, Spain",
+      "coords": "37.178906, -3.591345",
+      "what": "Sweet treats in San Pedro.",
+      "why": "Convent sweets bought from the nuns through a turning wooden hatch.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "convento-de-san-bernardo",
+      "google": {
+        "query": "Convento de San Bernardo, Calle Gloria 2, 18010 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Taberna La Tana",
+      "cat": "eat",
+      "area": "La Manigua",
+      "address": "Placeta del Agua 3, 18009 Granada, Spain",
+      "coords": "37.172748, -3.596091",
+      "what": "Spanish restaurant in La Manigua.",
+      "why": "In Realejo. An award-winning wine bar with great tapas.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "taberna-la-tana",
+      "google": {
+        "query": "Taberna La Tana, Placeta del Agua 3, 18009 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Albaicín",
+      "cat": "do",
+      "area": "Albaicín",
+      "address": "Albaicín, Granada, Spain",
+      "coords": "37.181569, -3.594667",
+      "what": "Historic neighborhood in Granada, Spain.",
+      "why": "Get lost in the white streets.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/granada-albaicin.jpg",
+          "alt": "Albaicín",
+          "credit": "Miguel303xm",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Albaicin-granada.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "albaicin",
+      "google": {
+        "query": "Albaicín, Albaicín, Granada, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q576339"
+    },
+    {
+      "name": "Los Manueles",
+      "cat": "eat",
+      "area": "San Matías",
+      "address": "Calle Monjas del Carmen 1, 18009 Granada, Spain",
+      "coords": "37.175796, -3.596498",
+      "what": "Spanish restaurant in San Matías.",
+      "why": "Where locals go to celebrate.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.losmanueles.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "los-manueles",
+      "google": {
+        "query": "Los Manueles, Calle Monjas del Carmen 1, 18009 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Cueva de María la Canastera",
+      "cat": "drink",
+      "area": "Sacromonte",
+      "address": "Camino del Sacromonte 89, Granada, Spain",
+      "coords": "37.181957, -3.584143",
+      "what": "Bar in Sacromonte.",
+      "why": "A zambra flamenco show in a Sacromonte cave.",
+      "whyIsSample": false,
+      "when": "evening",
+      "mins": 90,
+      "website": "https://www.marialacanastera.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "cueva-de-maria-la-canastera",
+      "google": {
+        "query": "Cueva de María la Canastera, Camino del Sacromonte 89, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Carmen de los Mártires",
+      "cat": "do",
+      "area": "Barranco del Abogado",
+      "address": "Granada, Spain",
+      "coords": "37.172730, -3.586312",
+      "what": "Gardens on the hill by the Alhambra.",
+      "why": "Free gardens near the Alhambra.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.andalucia.org/en/granada-cultural-tourism-carmen-de-los-martires",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/granada-carmen-de-los-martires.jpg",
+          "alt": "Carmen de los Mártires",
+          "credit": "Cocolisa",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_de_El_Carmen_de_los_M%C3%A1rtires_(Granada).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "carmen-de-los-martires",
+      "google": {
+        "query": "Carmen de los Mártires, Granada, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q5752721"
+    },
+    {
+      "name": "Tetería Ábaco",
+      "cat": "eat",
+      "area": "Albaicín Bajo",
+      "address": "Calle Álamo del Marqués 5, 18010 Granada, Spain",
+      "coords": "37.178558, -3.596836",
+      "what": "Café in Albaicín Bajo.",
+      "why": "Mint tea and Moroccan sweets.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "teteria-abaco",
+      "google": {
+        "query": "Tetería Ábaco, Calle Álamo del Marqués 5, 18010 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Helados San Nicolás",
+      "cat": "eat",
+      "area": "Albaicín",
+      "address": "Camino Nuevo de San Nicolás 28, 18010 Granada, Spain",
+      "coords": "37.180919, -3.592888",
+      "what": "Ice cream shop in Albaicín.",
+      "why": "Ice cream by the viewpoint.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "helados-san-nicolas",
+      "google": {
+        "query": "Helados San Nicolás, Camino Nuevo de San Nicolás 28, 18010 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "La Buena Vida",
+      "cat": "eat",
+      "area": "Sagrario",
+      "address": "Calle Almireceros 12, Granada, Spain",
+      "coords": "37.176783, -3.597167",
+      "what": "Spanish restaurant in Sagrario.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "la-buena-vida",
+      "google": {
+        "query": "La Buena Vida, Calle Almireceros 12, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Hammam Al Ándalus",
+      "cat": "do",
+      "area": "Albaicín",
+      "address": "Calle Santa Ana 16, 18009 Granada, Spain",
+      "coords": "37.177625, -3.593967",
+      "what": "",
+      "why": "Candlelit baths.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://granada.hammamalandalus.com",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "hammam-al-andalus",
+      "google": {
+        "query": "Hammam Al Ándalus, Calle Santa Ana 16, 18009 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "El Trillo",
+      "cat": "eat",
+      "area": "Albaicín Bajo",
+      "address": "Callejón Aljibe de Trillo, Granada, Spain",
+      "coords": "37.179805, -3.593382",
+      "what": "Spanish restaurant in Albaicín Bajo.",
+      "why": "A garden terrace with Alhambra views.",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://www.restaurante-eltrillo.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "el-trillo",
+      "google": {
+        "query": "El Trillo, Callejón Aljibe de Trillo, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Booga Club",
+      "cat": "drink",
+      "area": "Centro",
+      "address": "Calle Almona del Boquerón 10, 18001 Granada, Spain",
+      "coords": "37.180720, -3.600969",
+      "what": "Bar in Centro.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "booga-club",
+      "google": {
+        "query": "Booga Club, Calle Almona del Boquerón 10, 18001 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Realejo",
+      "cat": "do",
+      "area": "Realejo",
+      "address": "Realejo, Granada, Spain",
+      "coords": "37.172883, -3.592315",
+      "what": "Neighbourhood in Realejo.",
+      "why": "Look for El Niño de las Pinturas' street art.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "realejo",
+      "google": {
+        "query": "Realejo, Realejo, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Despiertoo Coffee",
+      "cat": "eat",
+      "area": "Sagrario",
+      "address": "Calle Jáudenes, Granada, Spain",
+      "coords": "37.175559, -3.601320",
+      "what": "Café in Sagrario.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "despiertoo-coffee",
+      "google": {
+        "query": "Despiertoo Coffee, Calle Jáudenes, Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Los Italianos",
+      "cat": "eat",
+      "area": "Sagrario",
+      "address": "Calle Gran Vía de Colón 4, 18001 Granada, Spain",
+      "coords": "37.176241, -3.597633",
+      "what": "Ice cream shop in Sagrario.",
+      "why": "On Gran Vía, for the famous ice cream. Closed in winter.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://www.lositalianos.es/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "los-italianos",
+      "google": {
+        "query": "Los Italianos, Calle Gran Vía de Colón 4, 18001 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Mirador de Morayma",
+      "cat": "eat",
+      "area": "San Pedro",
+      "address": "Calle Pianista García Carrillo 2, 18010 Granada, Spain",
+      "coords": "37.180897, -3.589555",
+      "what": "Restaurant in San Pedro.",
+      "why": "A hidden carmen garden restaurant.",
+      "whyIsSample": false,
+      "price": "€€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://miradordemorayma.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mirador-de-morayma",
+      "google": {
+        "query": "Mirador de Morayma, Calle Pianista García Carrillo 2, 18010 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Granada Cathedral",
+      "cat": "do",
+      "area": "Sagrario",
+      "address": "Plaza de las Pasiegas, 18001 Granada, Spain",
+      "coords": "37.176461, -3.599170",
+      "what": "Granada's cathedral, in the centre.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://catedraldegranada.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/granada-granada-cathedral.jpg",
+          "alt": "Granada Cathedral",
+          "credit": "Berthold Werner",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Spain_Andalusia_Granada_BW_2015-10-25_13-20-43.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "granada-cathedral",
+      "google": {
+        "query": "Granada Cathedral, Plaza de las Pasiegas, 18001 Granada, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q5419362"
+    },
+    {
+      "name": "Mae West",
+      "cat": "drink",
+      "area": "San Antón",
+      "address": "Calle Arabial, 18004 Granada, Spain",
+      "coords": "37.168248, -3.607569",
+      "what": "Club in San Antón.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.maewestgranada.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mae-west",
+      "google": {
+        "query": "Mae West, Calle Arabial, 18004 Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Royal Chapel",
+      "cat": "do",
+      "area": "Sagrario",
+      "address": "Calle Oficios, Granada, Spain",
+      "coords": "37.176298, -3.598621",
+      "what": "Church in Granada, Spain.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/granada-royal-chapel.jpg",
+          "alt": "Royal Chapel",
+          "credit": "Heparina1985",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Royal_Chapel_of_Granada_(Spain).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "royal-chapel",
+      "google": {
+        "query": "Royal Chapel, Calle Oficios, Granada, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q429192"
+    },
+    {
+      "name": "Sacromonte",
+      "cat": "do",
+      "area": "Sacromonte",
+      "address": "Sacromonte, Granada, Spain",
+      "coords": "37.181872, -3.584990",
+      "what": "Neighbourhood in Sacromonte.",
+      "why": "A flamenco show in the caves.",
+      "whyIsSample": false,
+      "when": "evening",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/granada-sacromonte.jpg",
+          "alt": "Sacromonte",
+          "credit": "Jebulon",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Albaicin_2012_San_Nicolas_Sacromonte.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "sacromonte",
+      "google": {
+        "query": "Sacromonte, Sacromonte, Granada, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q2842387"
+    },
+    {
+      "name": "Monachil hike (Los Cahorros)",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Monachil, Comarca de la Vega de Granada, Spain",
+      "coords": "37.125350, -3.518844",
+      "what": "A day trip from Granada.",
+      "why": "Book it through El Granado Hostel or do it on your own.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "monachil-hike-los-cahorros",
+      "google": {
+        "query": "Monachil hike (Los Cahorros), Monachil, Comarca de la Vega de Granada, Spain"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Las Alpujarras",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Pampaneira, Comarca de la Alpujarra Granadina, Spain",
+      "coords": "36.964497, -3.386775",
+      "what": "A day trip from Granada.",
+      "why": "White villages in the mountains.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/granada-las-alpujarras.jpg",
+          "alt": "Las Alpujarras",
+          "credit": "Mark Chinnick",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pampaneira,_en_Granada_(Espa%C3%B1a).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "las-alpujarras",
+      "google": {
+        "query": "Las Alpujarras, Pampaneira, Comarca de la Alpujarra Granadina, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q605273"
+    },
+    {
+      "name": "Córdoba",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Córdoba, Spain",
+      "coords": "37.879026, -4.779453",
+      "what": "Cathedral (former mosque) in Cordoba, Spain.",
+      "why": "The Mezquita.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "website": "https://mezquita-catedraldecordoba.es",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/granada-cordoba.jpg",
+          "alt": "Córdoba",
+          "credit": "Toni Castillo Quero",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "cordoba",
+      "google": {
+        "query": "Córdoba, Córdoba, Spain"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q33200"
+    }
+  ]
+}

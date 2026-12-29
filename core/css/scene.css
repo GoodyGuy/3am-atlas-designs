@@ -1,0 +1,54 @@
+/* The scenery every page shares (decor.js): sky pieces, stars, and the camp on the hills.
+   --u is the size of one drawing unit; each page sets it for its own scene. */
+/* Sky pieces. --u is one unit of the 1600 x 900 design frame, so the scene covers any window the way a photo would.
+   Every piece moves by transform only: slow, and never repainted. */
+.sk { position: absolute; left: calc(50% + (var(--x) - 800) * var(--u)); top: calc(50% + (var(--y) - 450) * var(--u)); width: calc(var(--w) * var(--u)); height: calc(var(--h) * var(--u)); will-change: transform; }
+.sk svg { width: 100%; height: 100%; overflow: visible; }
+.sk.cloud { left: 0; transform: translateX(calc(var(--p) * (100vw + 100%) - 100%)); animation: sk-cloud var(--t) linear infinite; animation-delay: calc(var(--p) * var(--t) * -1); }
+@keyframes sk-cloud { from { transform: translateX(-100%); } to { transform: translateX(100vw); } }
+.sk.balloon { animation: sk-drift var(--t) ease-in-out infinite alternate; }
+.sk.balloon svg { transform-origin: 50% 18%; animation: sk-bob var(--b) ease-in-out infinite alternate; }
+@keyframes sk-drift { from { transform: translate(calc(-22 * var(--u)), calc(8 * var(--u))); } to { transform: translate(calc(26 * var(--u)), calc(-14 * var(--u))); } }
+@keyframes sk-bob { from { transform: translateY(calc(5 * var(--u))) rotate(-2.2deg); } to { transform: translateY(calc(-7 * var(--u))) rotate(2.2deg); } }
+.sk.plane { left: 0; transform: translate(58vw, -1vh); animation: sk-plane 76s linear infinite; animation-delay: -22s; }
+.sk.plane svg { transform: rotate(-4deg); }
+@keyframes sk-plane { 0% { transform: translate(-102%, 8vh); } 58%, 100% { transform: translate(104vw, -9vh); } }
+.sk.birds { left: 0; transform: translate(37vw, 0); animation: sk-birds 150s linear infinite; animation-delay: -84s; }
+@keyframes sk-birds { from { transform: translate(104vw, 4vh); } to { transform: translate(-110%, -4vh); } }
+.sk.birds path { transform-box: fill-box; transform-origin: 50% 100%; animation: sk-flap .95s ease-in-out infinite alternate; }
+.sk.birds g g:nth-child(2) path { animation-delay: -.35s; }
+.sk.birds g g:nth-child(3) path { animation-delay: -.6s; }
+@keyframes sk-flap { from { transform: scaleY(1); } to { transform: scaleY(.25); } }
+/* the camp on the hills, the far mountains and the stars (decor.js) */
+.peaks { position: absolute; left: 0; bottom: calc(84 * var(--u)); width: 100%; height: calc(260 * var(--u)); }
+.peaks { transition: opacity .5s; }
+.state-flying .peaks { opacity: 0; }
+.falling { position: absolute; left: 30%; top: 6%; width: 120px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #FFF3C900, #FFF3C9); opacity: 0; transform: rotate(24deg); animation: falling 17s linear infinite 5s; }
+@keyframes falling { 0% { opacity: 0; transform: rotate(24deg) translateX(-60px); } 1.2% { opacity: .9; } 5%, 100% { opacity: 0; transform: rotate(24deg) translateX(300px); } }
+.prop { --pw: calc(var(--w) * var(--u)); position: absolute; left: calc(var(--dx) * 1%); top: calc(var(--dy) * 1%); width: var(--pw); height: calc(var(--pw) * var(--r)); margin: calc(var(--pw) * var(--r) * var(--oy) / -100 + 2px) 0 0 calc(var(--pw) * var(--ox) / -100); overflow: visible; pointer-events: none; transform-origin: calc(var(--ox) * 1%) calc(var(--oy) * 1%); transform: translateY(var(--sink, 0px)) rotate(var(--tilt, 0deg)); }
+.prop.slim { display: none; }
+.prop .flame { transform-origin: 0 0; animation: flame .9s ease-in-out infinite alternate; }
+.prop.van, .prop.bike { margin-top: calc(var(--pw) * var(--r) * var(--oy) / -100 + 4px); will-change: transform; }
+.prop.bike { margin-top: calc(var(--pw) * var(--r) * var(--oy) / -100 + 2px); }
+.prop .roll { animation: roll 2.6s linear infinite; }
+@keyframes roll { to { transform: rotate(360deg); } }
+.prop .glow { animation: glow 1.7s ease-in-out infinite alternate; }
+.prop .flag { transform-origin: -27px -119px; animation: flag 1.5s ease-in-out infinite alternate; }
+@keyframes flame { from { transform: scale(1, .92) skewX(-2deg); } to { transform: scale(.95, 1.06) skewX(3deg); } }
+@keyframes glow { from { opacity: .45; } to { opacity: .8; } }
+@keyframes flag { from { transform: scaleX(1) rotate(-3deg); } to { transform: scaleX(.82) rotate(5deg); } }
+.stars { position: absolute; inset: 0; }
+.stars i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: #E8DEFF; opacity: .6; }
+.stars svg { position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2); opacity: .85; }
+.stars .moon { left: 35.5%; top: 14.5%; --s: calc(170 * var(--u)); opacity: 1; }
+.stars .tw { animation: twinkle 3.6s ease-in-out infinite alternate; }
+.stars .tw.b { animation-duration: 5.2s; animation-delay: -2s; }
+@keyframes twinkle { from { opacity: .3; transform: scale(.75); } to { opacity: .95; transform: scale(1); } }
+@media (max-width: 999px) {
+  .prop.wide, .stars .wide { display: none; }
+  .prop.slim { display: block; }
+  .prop { --pw: calc(var(--mw) * var(--pu, .8px)); left: calc(var(--mx) * 1%); top: calc(var(--my) * 1%); }
+}
+/* scrolled out of view: nothing needs to move */
+.page-top.still .sk, .page-top.still .sk *, .page-top.still .prop *, .page-top.still .stars * { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .sk, .sk *, .prop *, .stars *, .falling { animation: none !important; } }

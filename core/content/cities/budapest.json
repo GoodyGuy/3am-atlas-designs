@@ -1,0 +1,1055 @@
+{
+  "name": "Budapest",
+  "country": "Hungary",
+  "status": "live",
+  "note": "",
+  "blurb": "Ruin bars, thermal baths and the Danube lit up at night.",
+  "centre": "47.5030, 19.0550",
+  "places": [
+    {
+      "name": "Wombat's City Hostel",
+      "cat": "stay",
+      "area": "Pest",
+      "address": "Király utca 20, 1061 Budapest, Hungary",
+      "coords": "47.499138, 19.058014",
+      "what": "Hotel in Pest.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "website": "https://www.wombats-hostels.com/budapest/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "wombats-city-hostel",
+      "google": {
+        "query": "Wombat's City Hostel, Király utca 20, 1061 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Maverick Hostel",
+      "cat": "stay",
+      "area": "Jewish Quarter",
+      "address": "Kazinczy utca 24-26, 1075 Budapest, Hungary",
+      "coords": "47.497802, 19.062807",
+      "what": "Hostel in the Jewish Quarter.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "maverick-hostel",
+      "google": {
+        "query": "Maverick Hostel, Kazinczy utca 24-26, 1075 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "The Hive Party Hostel",
+      "cat": "stay",
+      "area": "Pest",
+      "address": "Dob utca 19, 1074 Budapest, Hungary",
+      "coords": "47.497886, 19.061039",
+      "what": "Hostel in Pest.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "the-hive-party-hostel",
+      "google": {
+        "query": "The Hive Party Hostel, Dob utca 19, 1074 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Széchenyi Baths",
+      "cat": "do",
+      "area": "City Park",
+      "address": "Állatkerti körút 9-11, 1146 Budapest, Hungary",
+      "coords": "47.518430, 19.082249",
+      "what": "Public bath.",
+      "why": "The yellow outdoor thermal pools. Go in winter.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.szechenyifurdo.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-szechenyi-baths.jpg",
+          "alt": "Széchenyi Baths",
+          "credit": "Marc Ryckaert (MJJR)",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Budapest_Sz%C3%A9chenyi_Baths_R01.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "szechenyi-baths",
+      "google": {
+        "query": "Széchenyi Baths, Állatkerti körút 9-11, 1146 Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q194783"
+    },
+    {
+      "name": "Vegan Garden",
+      "cat": "eat",
+      "area": "Pest",
+      "address": "Király utca 8-10, 1061 Budapest, Hungary",
+      "coords": "47.498772, 19.056581",
+      "what": "Restaurant in Pest.",
+      "why": "A vegan food court.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://vegangardenbudapest.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "vegan-garden",
+      "google": {
+        "query": "Vegan Garden, Király utca 8-10, 1061 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Szimpla Kert",
+      "cat": "drink",
+      "area": "Jewish Quarter",
+      "address": "Kazinczy utca 14, 1075 Budapest, Hungary",
+      "coords": "47.496930, 19.063313",
+      "what": "Bar in the Jewish Quarter.",
+      "why": "The original ruin bar (since 2002) and still the best. Go to the Sunday farmers' market for breakfast with locals, or Szimpla Bakery for waffles.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://szimpla.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-szimpla-kert.jpg",
+          "alt": "Szimpla Kert",
+          "credit": "Yelkrokoyade",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Romkocsma_Szimpla_Kert_Budapest.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "szimpla-kert",
+      "google": {
+        "query": "Szimpla Kert, Kazinczy utca 14, 1075 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Rudas Baths",
+      "cat": "do",
+      "area": "Tabán",
+      "address": "Döbrentei tér 9, 1013 Budapest, Hungary",
+      "coords": "47.489067, 19.047913",
+      "what": "Thermal bath in Budapest, Hungary.",
+      "why": "The rooftop pool with Danube views.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.rudasfurdo.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-rudas-baths.jpg",
+          "alt": "Rudas Baths",
+          "credit": "Elekes Andor",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rudas_F%C3%BCrd%C5%91.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "rudas-baths",
+      "google": {
+        "query": "Rudas Baths, Döbrentei tér 9, 1013 Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q897824"
+    },
+    {
+      "name": "Vivina Café",
+      "cat": "eat",
+      "area": "Belváros",
+      "address": "Szerb utca 17, 1056 Budapest, Hungary",
+      "coords": "47.489852, 19.058411",
+      "what": "Brunch spot in Belváros.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "vivina-cafe",
+      "google": {
+        "query": "Vivina Café, Szerb utca 17, 1056 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Pichler Chimney Cakes",
+      "cat": "eat",
+      "area": "Belváros",
+      "address": "Kossuth Lajos utca 4, 1053 Budapest, Hungary",
+      "coords": "47.493598, 19.056559",
+      "what": "Ice cream shop in Belváros.",
+      "why": "Kürtőskalács, the chimney cake.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://gelateriapichler.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "pichler-chimney-cakes",
+      "google": {
+        "query": "Pichler Chimney Cakes, Kossuth Lajos utca 4, 1053 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Hummus Bar",
+      "cat": "eat",
+      "area": "Terézváros",
+      "address": "Nagymező utca 10, 1065 Budapest, Hungary",
+      "coords": "47.502511, 19.061326",
+      "what": "Hummus in Terézváros.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.hummusbar.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "hummus-bar",
+      "google": {
+        "query": "Hummus Bar, Nagymező utca 10, 1065 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Fisherman's Bastion",
+      "cat": "do",
+      "area": "Castle District",
+      "address": "Schulek Frigyes lépcső, Budapest, Hungary",
+      "coords": "47.502308, 19.034813",
+      "what": "Hilltop terrace with towers over the Danube.",
+      "why": "Go at sunrise, before the crowds.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.fishermansbastion.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-fishermans-bastion.jpg",
+          "alt": "Fisherman's Bastion",
+          "credit": "TUX",
+          "license": "CC BY-SA 2.5 hu",
+          "source": "https://commons.wikimedia.org/wiki/File:Hal%C3%A1szb%C3%A1stya_%C3%A9p%C3%BClete_d%C3%ADszl%C3%A9pcs%C5%91vel_(103._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_28.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "fishermans-bastion",
+      "google": {
+        "query": "Fisherman's Bastion, Schulek Frigyes lépcső, Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q493117"
+    },
+    {
+      "name": "Tosti",
+      "cat": "eat",
+      "area": "Lipótváros",
+      "address": "Bajcsy-Zsilinszky út 76, 1055 Budapest, Hungary",
+      "coords": "47.509124, 19.054777",
+      "what": "Café in Lipótváros.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "toasti",
+      "google": {
+        "query": "Tosti, Bajcsy-Zsilinszky út 76, 1055 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Füge Udvar",
+      "cat": "drink",
+      "area": "Erzsébetváros",
+      "address": "Klauzál utca 19, 1072 Budapest, Hungary",
+      "coords": "47.498243, 19.066491",
+      "what": "Club in Erzsébetváros.",
+      "why": "A ruin bar for pool, table tennis and arcade games.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://fugeudvar.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "fuge-udvar",
+      "google": {
+        "query": "Füge Udvar, Klauzál utca 19, 1072 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gellért Hill",
+      "cat": "do",
+      "area": "Tabán",
+      "address": "Citadella sétány, Budapest, Hungary",
+      "coords": "47.486916, 19.044562",
+      "what": "Hill in Budapest, Hungary.",
+      "why": "Watch the sunset.",
+      "whyIsSample": false,
+      "when": "sunset",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-gellert-hill.jpg",
+          "alt": "Gellért Hill",
+          "credit": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gellert_hill.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "gellert-hill",
+      "google": {
+        "query": "Gellért Hill, Citadella sétány, Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q577122"
+    },
+    {
+      "name": "Random Bagel",
+      "cat": "eat",
+      "area": "Pest",
+      "address": "Semmelweis utca 19, 1052 Budapest, Hungary",
+      "coords": "47.495467, 19.057568",
+      "what": "Brunch spot in Pest.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "random-bagel",
+      "google": {
+        "query": "Random Bagel, Semmelweis utca 19, 1052 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gelarto Rosa",
+      "cat": "eat",
+      "area": "Lipótváros",
+      "address": "Szent István tér 3, 1051 Budapest, Hungary",
+      "coords": "47.500157, 19.053073",
+      "what": "Ice cream shop in Lipótváros.",
+      "why": "By the Basilica, for the viral rose-shaped gelato.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "gelarto-rosa",
+      "google": {
+        "query": "Gelarto Rosa, Szent István tér 3, 1051 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Frici Papa",
+      "cat": "eat",
+      "area": "Erzsébetváros",
+      "address": "Király utca 55, 1077 Budapest, Hungary",
+      "coords": "47.502370, 19.063729",
+      "what": "Hungarian restaurant in Erzsébetváros.",
+      "why": "Cheap, classic Hungarian food.",
+      "whyIsSample": false,
+      "price": "€",
+      "when": "midday",
+      "mins": 75,
+      "website": "https://www.fricipapa.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "frici-papa",
+      "google": {
+        "query": "Frici Papa, Király utca 55, 1077 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "St Stephen's Basilica",
+      "cat": "do",
+      "area": "Lipótváros",
+      "address": "Szent István tér 1, 1051 Budapest, Hungary",
+      "coords": "47.500784, 19.054010",
+      "what": "Roman Catholic basilica in Budapest, Hungary.",
+      "why": "Climb the dome.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "st-stephens-basilica",
+      "google": {
+        "query": "St Stephen's Basilica, Szent István tér 1, 1051 Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q338665"
+    },
+    {
+      "name": "Gettó Gulyás",
+      "cat": "eat",
+      "area": "Jewish Quarter",
+      "address": "Wesselényi utca 18, 1077 Budapest, Hungary",
+      "coords": "47.497421, 19.062614",
+      "what": "Goulash and paprikash in the Jewish Quarter.",
+      "why": "",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://gettogulyas.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "getto-gulyas",
+      "google": {
+        "query": "Gettó Gulyás, Wesselényi utca 18, 1077 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Kőleves Kert",
+      "cat": "drink",
+      "area": "Pest",
+      "address": "Kazinczy utca 39-41, 1075 Budapest, Hungary",
+      "coords": "47.499030, 19.061445",
+      "what": "Pub in Pest.",
+      "why": "A laid-back garden ruin bar.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://kolevesvendeglo.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "koleves-kert",
+      "google": {
+        "query": "Kőleves Kert, Kazinczy utca 39-41, 1075 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Hungarian Parliament",
+      "cat": "do",
+      "area": "Lipótváros",
+      "address": "Kossuth Lajos tér 1-3, 1055 Budapest, Hungary",
+      "coords": "47.507094, 19.045872",
+      "what": "Neo-Gothic government building and landmark in Budapest, Hungary.",
+      "why": "Take the tour. Book ahead.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://latogatokozpont.parlament.hu",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-hungarian-parliament.jpg",
+          "alt": "Hungarian Parliament",
+          "credit": "Pierre Blaché",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_2023-9.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "hungarian-parliament",
+      "google": {
+        "query": "Hungarian Parliament, Kossuth Lajos tér 1-3, 1055 Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q11819"
+    },
+    {
+      "name": "À la Maison",
+      "cat": "eat",
+      "area": "Pest",
+      "address": "Szervita tér 3, 1052 Budapest, Hungary",
+      "coords": "47.495364, 19.052683",
+      "what": "A proper brunch in Pest.",
+      "why": "",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.alamaisongrand.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "a-la-maison",
+      "google": {
+        "query": "À la Maison, Szervita tér 3, 1052 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Gerbeaud",
+      "cat": "eat",
+      "area": "Pest",
+      "address": "Vörösmarty tér 7-8, 1051 Budapest, Hungary",
+      "coords": "47.497007, 19.050339",
+      "what": "Café in Pest.",
+      "why": "The grand old café since 1858, for Dobos torte.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "website": "https://gerbeaud.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-gerbeaud.jpg",
+          "alt": "Gerbeaud",
+          "credit": "Norbert Aepli, Switzerland (User:Noebu)",
+          "license": "CC BY 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Gerbeaud_Budapest_2005_078.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "gerbeaud",
+      "google": {
+        "query": "Gerbeaud, Vörösmarty tér 7-8, 1051 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Szabad Bisztró",
+      "cat": "eat",
+      "area": "Erzsébetváros",
+      "address": "Király utca 101, 1077 Budapest, Hungary",
+      "coords": "47.506545, 19.071251",
+      "what": "Restaurant in Erzsébetváros.",
+      "why": "Vegan food and local drinks.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "evening",
+      "mins": 75,
+      "website": "https://szabadbisztro.hu",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "szabad-bisztro",
+      "google": {
+        "query": "Szabad Bisztró, Király utca 101, 1077 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Shoes on the Danube Bank",
+      "cat": "do",
+      "area": "Lipótváros",
+      "address": "Id. Antall József rakpart, Budapest, Hungary",
+      "coords": "47.503971, 19.044791",
+      "what": "Memorial in Budapest, Hungary.",
+      "why": "A memorial.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-shoes-on-the-danube-bank.jpg",
+          "alt": "Shoes on the Danube Bank",
+          "credit": "Nikodem Nijaki",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shoes_Danube_Promenade_IMGP1297.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "shoes-on-the-danube-bank",
+      "google": {
+        "query": "Shoes on the Danube Bank, Id. Antall József rakpart, Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q473811"
+    },
+    {
+      "name": "Doboz",
+      "cat": "drink",
+      "area": "Jewish Quarter",
+      "address": "Klauzál utca 10, 1072 Budapest, Hungary",
+      "coords": "47.497795, 19.066750",
+      "what": "Club in the Jewish Quarter.",
+      "why": "A ruin bar for dancing.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://doboz.co.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "doboz",
+      "google": {
+        "query": "Doboz, Klauzál utca 10, 1072 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Tram 2",
+      "cat": "do",
+      "area": "Újlipótváros",
+      "address": "Margaret Bridge, Budapest, Hungary",
+      "coords": "47.513363, 19.047563",
+      "what": "Tram line along the Danube.",
+      "why": "Ride it along the Danube. One of the most scenic tram rides in Europe.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-tram-2.jpg",
+          "alt": "Tram 2",
+          "credit": "Gyurika",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Margithid-pestihidforolnezve.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "tram-2",
+      "google": {
+        "query": "Tram 2, Margaret Bridge, Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q3190658"
+    },
+    {
+      "name": "Massolit Books & Café",
+      "cat": "eat",
+      "area": "Jewish Quarter",
+      "address": "Nagy Diófa utca 30, 1072 Budapest, Hungary",
+      "coords": "47.498547, 19.063953",
+      "what": "Café in the Jewish Quarter.",
+      "why": "In the Jewish Quarter.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "massolit-books-and-cafe",
+      "google": {
+        "query": "Massolit Books & Café, Nagy Diófa utca 30, 1072 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Ruszwurm",
+      "cat": "eat",
+      "area": "Castle District",
+      "address": "Szentháromság utca 7, 1014 Budapest, Hungary",
+      "coords": "47.501269, 19.032904",
+      "what": "Sweet treats in Castle District.",
+      "why": "In the Castle District. The oldest pastry shop in town.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 20,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "ruszwurm",
+      "google": {
+        "query": "Ruszwurm, Szentháromság utca 7, 1014 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Margaret Island",
+      "cat": "do",
+      "area": "Margaret Island",
+      "address": "1007 Budapest, Hungary",
+      "coords": "47.527293, 19.047867",
+      "what": "Island park in the middle of the Danube.",
+      "why": "The Japanese Garden or the baths.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "margaret-island",
+      "google": {
+        "query": "Margaret Island, 1007 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Klub Vittula",
+      "cat": "drink",
+      "area": "Erzsébetváros",
+      "address": "Kertész utca 4, 1073 Budapest, Hungary",
+      "coords": "47.498637, 19.069174",
+      "what": "Bar in Erzsébetváros.",
+      "why": "A tiny, hidden underground bar for locals and cheap shots.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "klub-vittula",
+      "google": {
+        "query": "Klub Vittula, Kertész utca 4, 1073 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Dohány Street Synagogue",
+      "cat": "do",
+      "area": "Jewish Quarter",
+      "address": "Dohány utca 2, 1074 Budapest, Hungary",
+      "coords": "47.496002, 19.060718",
+      "what": "Synagogue in Budapest, Hungary.",
+      "why": "The largest in Europe.",
+      "whyIsSample": false,
+      "when": "afternoon",
+      "mins": 60,
+      "website": "https://www.dohany-zsinagoga.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-dohany-street-synagogue.jpg",
+          "alt": "Dohány Street Synagogue",
+          "credit": "The original uploader was OsvátA at Hungarian Wikipedia.",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Synagogue-Budapest.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "dohany-street-synagogue",
+      "google": {
+        "query": "Dohány Street Synagogue, Dohány utca 2, 1074 Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q754397"
+    },
+    {
+      "name": "New York Café",
+      "cat": "eat",
+      "area": "Erzsébetváros",
+      "address": "Erzsébet körút 9-11, 1073 Budapest, Hungary",
+      "coords": "47.498678, 19.070464",
+      "what": "Café in Erzsébetváros.",
+      "why": "The most beautiful café in the world, for coffee and cake. Expect a queue.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 60,
+      "website": "https://www.newyorkcafe.hu",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "new-york-cafe",
+      "google": {
+        "query": "New York Café, Erzsébet körút 9-11, 1073 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Hospital in the Rock",
+      "cat": "do",
+      "area": "Castle District",
+      "address": "Lovas út 4/C, 1012 Budapest, Hungary",
+      "coords": "47.500787, 19.031418",
+      "what": "Museum in Castle District.",
+      "why": "A secret hospital under Buda Castle.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 90,
+      "website": "https://www.sziklakorhaz.eu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-hospital-in-the-rock.jpg",
+          "alt": "Hospital in the Rock",
+          "credit": "Hospital in the Rock Marketing",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:A_M%C3%BAzeum_bej%C3%A1rata.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "hospital-in-the-rock",
+      "google": {
+        "query": "Hospital in the Rock, Lovas út 4/C, 1012 Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1298262"
+    },
+    {
+      "name": "Mazel Tov",
+      "cat": "drink",
+      "area": "Erzsébetváros",
+      "address": "Akácfa utca 47, 1073 Budapest, Hungary",
+      "coords": "47.500231, 19.065616",
+      "what": "Bar in Erzsébetváros.",
+      "why": "A leafy courtyard bar and restaurant with Middle Eastern food.",
+      "whyIsSample": false,
+      "price": "€€",
+      "when": "night",
+      "mins": 90,
+      "website": "https://mazeltov.hu/en/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "mazel-tov",
+      "google": {
+        "query": "Mazel Tov, Akácfa utca 47, 1073 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Danube night cruise",
+      "cat": "do",
+      "area": "Pest",
+      "address": "Dunakorzó, Budapest, Hungary",
+      "coords": "47.495693, 19.048818",
+      "what": "Boat trip on the Danube.",
+      "why": "A cruise at night when the Parliament is lit up, or the booze cruise.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 60,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "danube-night-cruise",
+      "google": {
+        "query": "Danube night cruise, Dunakorzó, Budapest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q1426272"
+    },
+    {
+      "name": "360 Bar",
+      "cat": "drink",
+      "area": "Terézváros",
+      "address": "Andrássy út 39, 1061 Budapest, Hungary",
+      "coords": "47.503638, 19.061633",
+      "what": "Bar in Terézváros.",
+      "why": "On Andrássy, for rooftop drinks with a view.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://www.360bar.hu/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "360-bar",
+      "google": {
+        "query": "360 Bar, Andrássy út 39, 1061 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "High Note SkyBar",
+      "cat": "drink",
+      "area": "Lipótváros",
+      "address": "Hercegprímás utca 5, 1051 Budapest, Hungary",
+      "coords": "47.499900, 19.053742",
+      "what": "Bar in Lipótváros.",
+      "why": "A rooftop next to St Stephen's Basilica.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "high-note-skybar",
+      "google": {
+        "query": "High Note SkyBar, Hercegprímás utca 5, 1051 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Instant-Fogas",
+      "cat": "drink",
+      "area": "Erzsébetváros",
+      "address": "Akácfa utca 49-51, 1073 Budapest, Hungary",
+      "coords": "47.500560, 19.065161",
+      "what": "Club in Erzsébetváros.",
+      "why": "The best club.",
+      "whyIsSample": false,
+      "when": "night",
+      "mins": 90,
+      "website": "https://instant-fogas.com/",
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "instant-fogas",
+      "google": {
+        "query": "Instant-Fogas, Akácfa utca 49-51, 1073 Budapest, Hungary"
+      },
+      "whatSource": "OpenStreetMap"
+    },
+    {
+      "name": "Szentendre",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Szentendre, Pest, Hungary",
+      "coords": "47.667761, 19.076047",
+      "what": "A day trip from Budapest.",
+      "why": "An artists' town on the Danube.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-szentendre.jpg",
+          "alt": "Szentendre",
+          "credit": "Thaler Tamas",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Szentendre2FotoThalerTamas.JPG",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "szentendre",
+      "google": {
+        "query": "Szentendre, Szentendre, Pest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q390798"
+    },
+    {
+      "name": "Visegrád",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Visegrád, Pest, Hungary",
+      "coords": "47.784581, 18.970337",
+      "what": "A day trip from Budapest.",
+      "why": "A castle on the Danube Bend.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "visegrad",
+      "google": {
+        "query": "Visegrád, Visegrád, Pest, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q548097"
+    },
+    {
+      "name": "Esztergom",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Esztergom, Komárom-Esztergom, Hungary",
+      "coords": "47.799108, 18.736538",
+      "what": "Minor basilica.",
+      "why": "A huge basilica on the Danube Bend.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "photos": [
+        {
+          "src": "../core/img/places/budapest-esztergom.jpg",
+          "alt": "Esztergom",
+          "credit": "Pudelek",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Basilica_in_Esztergom,_Hungary_01.jpg",
+          "from": "Wikimedia Commons"
+        }
+      ],
+      "id": "esztergom",
+      "google": {
+        "query": "Esztergom, Esztergom, Komárom-Esztergom, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q991832"
+    },
+    {
+      "name": "Eger",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Eger, Heves, Hungary",
+      "coords": "47.898989, 20.374367",
+      "what": "A day trip from Budapest.",
+      "why": "The castle, and wine in the Valley of Beautiful Women.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "eger",
+      "google": {
+        "query": "Eger, Eger, Heves, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q167109"
+    },
+    {
+      "name": "Lake Balaton",
+      "cat": "do",
+      "trip": true,
+      "area": "",
+      "address": "Siófok, Somogy, Hungary",
+      "coords": "46.907169, 18.054160",
+      "what": "A day trip from Budapest.",
+      "why": "For summer.",
+      "whyIsSample": false,
+      "when": "morning",
+      "mins": 300,
+      "affiliate": {
+        "isSample": false
+      },
+      "id": "lake-balaton",
+      "google": {
+        "query": "Lake Balaton, Siófok, Somogy, Hungary"
+      },
+      "whatSource": "https://www.wikidata.org/wiki/Q245126"
+    }
+  ]
+}
