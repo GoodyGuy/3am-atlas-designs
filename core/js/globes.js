@@ -10,6 +10,8 @@
     // paint(ctx, path, g): g has lon, lat, R, W, H, x, y (the middle). path(geo) starts and traces a shape.
     drawn(canvas, o, paint, res) { const g = share(base(o), canvas, res), c = canvas.getContext('2d', { willReadFrequently: !!res }); g.resize();
       Object.assign(g, { draw() { this.setup(); this.x = this.W * this.cx; this.y = this.H * this.cy; const p = d3.geoPath(this.proj, c); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, canvas.width, canvas.height); c.setTransform(this.dpr, 0, 0, this.dpr, 0, 0); paint(c, s => { c.beginPath(); p(s); }, this); } }); return g; },
+    // the bare handles, for a globe that draws itself (kit3d.js)
+    raw: (canvas, o) => share(base(o), canvas),
     disc(c, g, r = g.R) { c.beginPath(); c.arc(g.x, g.y, r, 0, 7); },
     grid: null,
     // A satellite Earth (NASA pictures) lit by a sun. look: { day: 0..1, sunLon, sun: [x, y, z], stars }

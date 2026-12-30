@@ -19,3 +19,4 @@ footer.site { border-top-color: var(--line); background: var(--foot, var(--night
 .btn.sun { color: var(--sun-ink); }
 .btn.quiet { color: var(--chip-ink); }
 .hint { color: var(--hint, var(--panel-soft)); }
+@media (max-width: 999px) { .pick-act .pick-city { align-self: start; min-height: 0; } }

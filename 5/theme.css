@@ -18,3 +18,4 @@ footer.site .reach a i{background:#43225A;color:#FFD667}
 .phone5{display:block}.here5{margin-top:24px}.here5 .log5{padding-right:0;overflow:visible}.here5 .log5>:first-child{margin-top:0}.grid5{grid-template-columns:1fr;gap:44px;margin-top:30px}.mady5{grid-template-columns:1fr;gap:28px;padding-top:80px!important}.mady5 img{width:190px}.cred{padding:0 20px 26px}.page-top h1{padding:16px 25px 20px;border-radius:34px 34px 34px 10px}.controls{margin-top:0}}
 @media(max-width:999px) and (max-height:519px) and (orientation:landscape){.app.state-world{min-height:0}.hero{right:auto;width:47%;top:62px}.hero h1.big{font-size:26px;padding:12px 18px}.hero p.b,.quick{display:none!important}}
 @media(prefers-reduced-motion:reduce){.b,.dots i{animation:none}}
+@media(min-width:1000px) and (max-height:760px){.hero .who{padding-bottom:9px}.hero h1.big,.log5 .big{padding:16px 26px 20px}}

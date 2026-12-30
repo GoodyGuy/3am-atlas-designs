@@ -3,7 +3,7 @@
 All options: https://goodyguy.github.io/3am-atlas-designs/
 
 1. **Earth at 3AM** (realistic): https://goodyguy.github.io/3am-atlas-designs/1/
-2. **Real planet, drawn travellers** (realistic and cartoon mixed): https://goodyguy.github.io/3am-atlas-designs/2/
+2. **Real planet, drawn cities** (realistic and cartoon mixed): https://goodyguy.github.io/3am-atlas-designs/2/
 3. **The index** (professional): https://goodyguy.github.io/3am-atlas-designs/3/
 4. **The marked-up map** (my pick): https://goodyguy.github.io/3am-atlas-designs/4/
 5. **The 3AM text** (conversation): https://goodyguy.github.io/3am-atlas-designs/5/

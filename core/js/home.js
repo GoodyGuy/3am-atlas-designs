@@ -146,11 +146,11 @@ function placeNames(pts, reach, frame) {
   return pick;
 }
 // The marker itself. size: the disc's drawn width. Its place in the page is set by whoever shows it.
-function cityFlag(cs, size) {
+function cityFlag(cs, size, onGlobe) {
   const el = document.createElement('button'), one = cs.length === 1, name = one ? cs[0].name : areaName(cs);
   el.type = 'button'; el.className = 'marker' + (one ? '' : ' group'); el.dataset.ids = cs.map(c => c.id).join(' ');
   if (one) { el.dataset.id = cs[0].id; el.setAttribute('aria-label', `Open ${name}, ${cs[0].country}`); } else el.setAttribute('aria-label', `Zoom in to ${name}: ${cs.map(c => c.name).join(', ')}`);
-  el.innerHTML = `<span class="pole" style="--d:${(2.6 + Math.random() * 1.6).toFixed(2)}s;--e:${(-Math.random() * 4).toFixed(2)}s"><svg class="ln" width="1" height="1" aria-hidden="true"><path/></svg><span class="lbl">${esc(name)}</span></span><span class="pi">${discSVG(one ? '' : cs.length, size)}</span>`;
+  el.innerHTML = `<span class="pole" style="--d:${(2.6 + Math.random() * 1.6).toFixed(2)}s;--e:${(-Math.random() * 4).toFixed(2)}s"><svg class="ln" width="1" height="1" aria-hidden="true"><path/></svg><span class="lbl">${esc(name)}</span></span>${onGlobe && TH.standIn ? `<span class="pi mk2">${TH.standIn(cs)}</span>` : `<span class="pi">${discSVG(one ? '' : cs.length, size)}</span>`}`;
   return el;
 }
 function hangName(el, p, o) {
@@ -165,8 +165,8 @@ function buildMarkers() {
   const R = globe.R0, small = compact(), key = [Math.round(R), small].join();
   if (key === markerKey) return;
   markerKey = key; $('.markers').textContent = '';
-  markers = cluster(live, (small ? 34 : 46) / R).map(g => {
-    const size = flagSize(g.cs.length > 1, small), el = cityFlag(g.cs, size);
+  markers = cluster(live, (small ? TH.gap?.[1] || 34 : TH.gap?.[0] || 46) / R).map(g => {
+    const size = flagSize(g.cs.length > 1, small), el = cityFlag(g.cs, size, true);
     $('.markers').append(el);
     return { el, cs: g.cs, lon: g.at[0], lat: g.at[1], size };
   });
@@ -182,7 +182,7 @@ function placeMarkers() {
     if (p.d < 1.25) inView++;
     m.el.style.visibility = show ? '' : 'hidden';
     if (!show) continue;
-    m.el.style.opacity = show.toFixed(2);
+    m.el.style.opacity = show.toFixed(2); if (TH.standIn) m.el.style.zIndex = Math.round(p.y);
     m.el.style.transform = `translate(${p.x.toFixed(1)}px,${p.y.toFixed(1)}px) scale(${(0.66 + 0.34 * Math.cos(p.d)).toFixed(3)})`;
   }
 }
@@ -349,7 +349,7 @@ async function flyToArea(ids) {
 }
 function addSpots(cs) {
   map.setLayoutProperty('label-city', 'visibility', 'none');               // our own names are the ones that matter here
-  const px = g => map.project(g.at), groups = cluster(cs, !compact() ? 9 : Math.min(innerWidth, innerHeight) < 380 ? 30 : 7, (a, b) => { const p = px(a), q = px(b); return Math.hypot(p.x - q.x, p.y - q.y); }), small = compact();
+  const px = g => map.project(g.at), groups = cluster(cs, !compact() ? 14 : 28, (a, b) => { const p = px(a), q = px(b); return Math.hypot(p.x - q.x, p.y - q.y); }), small = compact();
   spots = groups.map((g, i) => {
     const size = flagSize(g.cs.length > 1, small), el = cityFlag(g.cs, size);
     el.classList.add('spot'); el.style.setProperty('--i', i);

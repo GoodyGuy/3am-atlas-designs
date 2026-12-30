@@ -22,3 +22,4 @@ body{font-weight:500}h1,h2,h3,.city-name{font-weight:900;letter-spacing:-.005em;
 @media(max-width:999px) and (max-height:519px) and (orientation:landscape){.app.state-world{min-height:0}.hero{right:auto;width:46%;top:62px}.hero h1{font-size:58px}.hero p{display:none}}
 @media(prefers-reduced-motion:reduce){.rays6,.fly6{animation:none}.fly6{transform:rotate(40deg)}}
 @media(min-width:1000px){.app.state-area .mapctl{bottom:26px}.app.state-area .attrib{bottom:26px;left:var(--gut)}}
+@media(min-width:1000px) and (max-height:760px){.hero .who,.hero p{display:none}.hero h1{font-size:min(8.3vw,14.4vh)}}

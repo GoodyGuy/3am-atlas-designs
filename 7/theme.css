@@ -21,3 +21,4 @@ body{font-size:18px;font-weight:420}h1,h2,h3,.city-name,.mast,.lines b,.toc7 b,.
 .toc7{padding:64px 20px 0!important;grid-template-columns:1fr}.toc7 ol{columns:1}.suns7{grid-template-columns:1fr;margin-top:70px!important}.suns7 figure img{min-height:0;height:auto;aspect-ratio:4/3}.suns7>div{padding:34px 20px 40px}.duo7{grid-template-columns:1fr;gap:64px;padding:64px 20px 0!important}.ed7{grid-template-columns:1fr;gap:30px;margin-top:76px!important;padding:0 20px 56px!important}.cred{padding:0 20px 26px}}
 @media(max-width:999px) and (max-height:519px) and (orientation:landscape){.app.state-world{min-height:0}.mast{font-size:11vw;text-align:left;padding-left:18px;top:50px}.hero{right:auto;width:46%;bottom:18px}.hero p{display:none}}
 @media(min-width:1000px){.app.state-area .attrib{right:auto;left:calc(var(--gut) + 116px);bottom:36px}}
+@media(min-width:1000px) and (max-height:760px){.lines li:nth-child(3),.hero p{display:none}.lines{bottom:170px}}
