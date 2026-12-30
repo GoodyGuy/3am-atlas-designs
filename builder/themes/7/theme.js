@@ -1,0 +1,10 @@
+// Option 7: the magazine. The planet is the cover star, in front of its own masthead; a city opens as a page on the right.
+(() => {
+  window.THEME = { disc: '#FFE34D', core: '#1A0A14', mark: '#FFFFFF', num: 'News', cats: { stay: '#FF3E78', eat: '#E89A00', do: '#1587B8', drink: '#7B3FC4' }, days: ['#FF3E78', '#1587B8', '#E89A00', '#7B3FC4', '#1F9A6B'], tile: ['#FF3E78', '#FFE34D', '#1A0A14', '#FFFFFF', '#FFC2D4', '#1587B8'],
+    view: { lon: -12, lat: 38 },
+    map: { land: '#FFF7F4', ground: '#FFFAF7', block: '#F6EAE6', blockEdge: '#D9C4C2', blockShade: '#EBDAD6', park: '#DDEBD2', wood: '#D0E2C4', sand: '#FCEFD0', green: '#E5F0DA', grass: '#EBF3E2', water: '#FFC2D4', shore: '#F290AE', road: '#FFFFFF', roadEdge: '#E3D2D0', main: '#FFE34D', mainEdge: '#D3AE12', motorway: '#FF3E78', motorwayEdge: '#B71D4E', rail: '#1A0A14', label: '#1A0A14', labelSoft: '#6B5560', halo: '#FFFFFF', waterLabel: '#A11A48', waterHalo: 'rgba(255,255,255,.65)', station: '#1A0A14', path: '#F3E3E0', ferry: '#E07A9A', ice: '#FFFFFF', border: '#A98792', city: '#1A0A14', parkLabel: '#3E6B2E' },
+    globe(canvas, o) { return TG.earth(canvas, o, { day: 1, stars: 0, sun: [-.45, .5, .74] }); },
+    place({ w, h, compact, hero }) { if (KIT.flat()) return { cx: .74, cy: .6, R: h * .4 }; if (!compact) return { cx: .5, cy: .588, R: Math.min(h * .37, w * .235) }; const top = 66 + w * .15, R = Math.min(w * .43, (document.querySelector('.hero').getBoundingClientRect().top - document.querySelector('.app').getBoundingClientRect().top - top) * .5); return { cx: .5, cy: (top + R) / h, R: Math.max(110, R) }; },
+    pads: (card, gut) => ({ left: card ? gut + 420 : 70, right: gut + 400 }),
+    ready(x) { KIT.links(x.home); document.querySelector('.lines a[href="#suns"]').addEventListener('click', e => { e.preventDefault(); document.getElementById('suns').scrollIntoView({ behavior: KIT.calm ? 'auto' : 'smooth' }); }); document.querySelector('.brand').title = 'The 3AM Atlas'; dispatchEvent(new Event('resize')); } };
+})();

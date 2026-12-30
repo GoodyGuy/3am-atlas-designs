@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="home">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option 11: The 3AM Atlas | Mady's travel map</title>
+<meta name="description" content="Spin the globe, pick a city, and see every hostel, restaurant and day trip Mady recommends, pinned on a map you can explore.">
+<meta name="theme-color" content="#4A0F1E">
+<link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../core/css/base.css">
+<link rel="stylesheet" href="../core/css/scene.css">
+<link rel="stylesheet" href="../core/css/home.css">
+<link rel="stylesheet" href="../core/css/adapter.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t11">
+<div id="app" class="app state-world">
+  <div class="sky"></div>
+  <canvas id="globe" aria-label="A globe you can drag to spin. City pins open that city's map." role="img"></canvas>
+  <div class="grip" aria-hidden="true"></div>
+  <div class="orbit" aria-hidden="true"></div>
+  <div id="citymap" aria-label="Street map"></div>
+  <div class="hills"></div>
+  <div class="markers"></div>
+
+  <header class="top"></header>
+
+  <main class="hero">
+    <button class="who" type="button" data-to="meet"><img src="../core/img/mady.jpg" alt="" width="46" height="46"><span><b>Hi, I’m Mady</b><small>This is my travel map</small></span></button>
+    <h1></h1>
+    <p></p>
+    <div class="picker" id="pick-hero"></div>
+  </main>
+  <div class="citybar"><div class="picker" id="pick-city"></div></div>
+
+  <div class="legend" aria-label="Pin colours"></div>
+  <div class="hint">Drag to spin. Click a pin to zoom in.</div>
+  <button class="more" type="button" data-to="meet">Meet Mady</button>
+
+  <aside class="side panel" aria-label="Places in this city"></aside>
+  <article class="card panel" aria-live="polite"></article>
+  <div class="areabar"><span><b></b><small>Pick a city to land</small></span><button class="btn" type="button">Back to the globe</button></div>
+  <div class="mapctl"></div>
+  <div class="attrib"><span class="pre">Map data </span>&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a></div>
+<div class="table11" aria-hidden="true"></div><button class="shake" type="button">Shake it</button>
+  <div class="fx"></div>
+  <div class="opening" role="status"></div>
+</div>
+
+<div class="below" id="below">
+<section class="winter"><h2>Cities that are better in a coat</h2><div class="g11"><a href="#/budapest/szechenyi-baths"><figure><img src="../core/img/places/budapest-szechenyi-baths.jpg" alt="Széchenyi Baths, Budapest" loading=lazy></figure><b>Budapest</b><span>Széchenyi Baths</span><p>The yellow outdoor thermal pools. Go in winter.</p></a><a href="#/london/carnaby-street"><figure><img src="../core/img/places/london-carnaby-street.jpg" alt="Carnaby Street, London" loading=lazy></figure><b>London</b><span>Carnaby Street</span><p>See the Christmas lights here and on Regent Street, in December.</p></a><a href="#/edinburgh/edinburgh-castle"><figure><img src="../core/img/places/edinburgh-edinburgh-castle.jpg" alt="Edinburgh Castle, Edinburgh" loading=lazy></figure><b>Edinburgh</b><span>Edinburgh Castle</span><p>The Christmas market is in Princes Street Gardens below, in December.</p></a><a href="#/krakow/main-square"><figure><img src="../core/img/places/krakow-main-square.jpg" alt="Main Square, Krakow" loading=lazy></figure><b>Krakow</b><span>Main Square</span><p>Thick hot chocolate at Wedel, right on the square.</p></a><a href="#/prague/golden-lane"><figure><img src="../core/img/places/prague-golden-lane.jpg" alt="Golden Lane, Prague" loading=lazy></figure><b>Prague</b><span>Golden Lane</span><p>See it with Prague Castle.</p></a><a href="#/stockholm/gamla-stan"><figure><img src="../core/img/places/stockholm-gamla-stan.jpg" alt="Gamla Stan, Stockholm" loading=lazy></figure><b>Stockholm</b><span>Gamla Stan</span><p>Wander the old town.</p></a></div></section><section class="shelf"><h2>The whole shelf</h2><ul><li><a href="#/alicante"><i><img src="toy-alicante.webp" alt="" loading="lazy" width="400" height="360"></i><b>Alicante</b><span>Spain</span></a></li><li><a href="#/amsterdam"><i><img src="toy-amsterdam.webp" alt="" loading="lazy" width="400" height="360"></i><b>Amsterdam</b><span>Netherlands</span></a></li><li><a href="#/barcelona"><i><img src="toy-barcelona.webp" alt="" loading="lazy" width="400" height="360"></i><b>Barcelona</b><span>Spain</span></a></li><li><a href="#/budapest"><i><img src="toy-budapest.webp" alt="" loading="lazy" width="400" height="360"></i><b>Budapest</b><span>Hungary</span></a></li><li><a href="#/edinburgh"><i><img src="toy-edinburgh.webp" alt="" loading="lazy" width="400" height="360"></i><b>Edinburgh</b><span>United Kingdom</span></a></li><li><a href="#/ericeira"><i><img src="toy-ericeira.webp" alt="" loading="lazy" width="400" height="360"></i><b>Ericeira</b><span>Portugal</span></a></li><li><a href="#/granada"><i><img src="toy-granada.webp" alt="" loading="lazy" width="400" height="360"></i><b>Granada</b><span>Spain</span></a></li><li><a href="#/krakow"><i><img src="toy-krakow.webp" alt="" loading="lazy" width="400" height="360"></i><b>Krakow</b><span>Poland</span></a></li><li><a href="#/lagos"><i><img src="toy-lagos.webp" alt="" loading="lazy" width="400" height="360"></i><b>Lagos</b><span>Portugal</span></a></li><li><a href="#/lisbon"><i><img src="toy-lisbon.webp" alt="" loading="lazy" width="400" height="360"></i><b>Lisbon</b><span>Portugal</span></a></li><li><a href="#/london"><i><img src="toy-london.webp" alt="" loading="lazy" width="400" height="360"></i><b>London</b><span>United Kingdom</span></a></li><li><a href="#/madrid"><i><img src="toy-madrid.webp" alt="" loading="lazy" width="400" height="360"></i><b>Madrid</b><span>Spain</span></a></li><li><a href="#/malaga"><i><img src="toy-malaga.webp" alt="" loading="lazy" width="400" height="360"></i><b>Málaga</b><span>Spain</span></a></li><li><a href="#/porto"><i><img src="toy-porto.webp" alt="" loading="lazy" width="400" height="360"></i><b>Porto</b><span>Portugal</span></a></li><li><a href="#/prague"><i><img src="toy-prague.webp" alt="" loading="lazy" width="400" height="360"></i><b>Prague</b><span>Czechia</span></a></li><li><a href="#/seville"><i><img src="toy-seville.webp" alt="" loading="lazy" width="400" height="360"></i><b>Seville</b><span>Spain</span></a></li><li><a href="#/stockholm"><i><img src="toy-stockholm.webp" alt="" loading="lazy" width="400" height="360"></i><b>Stockholm</b><span>Sweden</span></a></li><li><a href="#/toronto"><i><img src="toy-toronto.webp" alt="" loading="lazy" width="400" height="360"></i><b>Toronto</b><span>Canada</span></a></li><li><a href="#/venice"><i><img src="toy-venice.webp" alt="" loading="lazy" width="400" height="360"></i><b>Venice</b><span>Italy</span></a></li></ul></section><section class="mady11" id="meet"><img src="../core/img/mady.jpg" alt="Mady" loading="lazy"><div><h2>Collected by Mady</h2><p>Some people bring home snow globes. I bring home the hostel with the good kitchen, the bar with no sign and the viewpoint without the crowd. More than 30 countries in, this is the whole collection.</p><p>By day I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.</p><div class="acts"><a class="btn" href="work-with-me.html">Work with me</a><a class="btn quiet" href="about.html">More about me</a></div></div></section><p class="cred">Coastlines: Natural Earth. Photos: <a href="https://commons.wikimedia.org/wiki/File:Budapest_Sz%C3%A9chenyi_Baths_R01.jpg" target="_blank" rel="noopener">Széchenyi Baths</a> by Marc Ryckaert (MJJR) (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaby_London.jpg" target="_blank" rel="noopener">Carnaby Street</a> by SisterLondon (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_the_Grassmarket.jpg" target="_blank" rel="noopener">Edinburgh Castle</a> by Stephencdickson (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Krakow_-_Cloth_Hall_from_Basilica_-_1.jpg" target="_blank" rel="noopener">Main Square</a> by Ingo Mehling (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Callej%C3%B3n_del_oro,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_139.jpg" target="_blank" rel="noopener">Golden Lane</a> by Diego Delso (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Gamla_stan_February_2013_01.jpg" target="_blank" rel="noopener">Gamla Stan</a> by Arild Vågen (CC BY-SA 3.0).</p>
+</div>
+<footer class="site"></footer>
+<noscript><p style="padding:24px">This map needs JavaScript. You can still read <a href="destinations.html">the list of destinations</a>.</p></noscript>
+
+<script src="../core/js/opening.js"></script>
+<script src="../core/vendor/d3-array.min.js"></script>
+<script src="../core/vendor/d3-geo.min.js"></script>
+<script src="../core/vendor/topojson-client.min.js"></script>
+<script src="../core/vendor/world.js"></script>
+<script src="../core/vendor/maplibre-gl.js"></script>
+<script src="../core/js/lands.js"></script>
+<script src="../core/js/globes.js"></script>
+<script src="../core/js/cities.js"></script>
+<script src="../core/js/theme-kit.js"></script>
+<script src="theme.js"></script>
+<script type="module" src="globe.js"></script>
+<script type="module" src="../core/js/home.js"></script>
+</body>
+</html>

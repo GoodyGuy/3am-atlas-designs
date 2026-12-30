@@ -19,7 +19,7 @@ export function loadSite() {
 const cityCache = {};
 export function loadCity(id) {
   // Ids, coordinates, the box around the pins and the city's middle are all worked out in content-core.js.
-  cityCache[id] ||= fetch(`../core/content/cities/${id}.json`, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('No content for ' + id); return r.json(); }).then(raw => normCity(id, raw));
+  cityCache[id] ||= fetch(`../core/content/cities/${id}.json`, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('No content for ' + id); return r.json(); }).then(raw => normCity(id, raw)).catch(e => { delete cityCache[id]; throw e; });          // one bad moment on the line must not shut a city for the rest of the visit
   return cityCache[id];
 }
 

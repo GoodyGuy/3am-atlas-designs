@@ -2,7 +2,7 @@
 (() => {
   let g = null, app = null; const LEAD = ['lisbon', 'london', 'budapest', 'seville', 'barcelona', 'venice'];   // who stands for a group
   window.THEME = { disc: '#FFC93C', core: '#FFFFFF', mark: '#1C1352', num: 'Bricolage', cats: { stay: '#E0336F', eat: '#F2A81D', do: '#1C8FC7', drink: '#7C4FD6' }, days: ['#E0336F', '#F2A81D', '#1C8FC7', '#7C4FD6', '#F0733C'], tile: ['#8CCBF2', '#E0336F', '#FFC93C', '#13808C', '#1C1352', '#3DB57A'],
-    gap: [68, 46], standIn: cs => { const A = window.ART2 || {}, c = LEAD.map(k => cs.find(c => c.id === k)).find(Boolean) || cs[0]; return A[c.id] || A.lisbon; },
+    gap: [80, 46], standIn: cs => { const A = window.ART2 || {}, c = LEAD.map(k => cs.find(c => c.id === k)).find(Boolean) || cs[0]; return A[c.id] || A.lisbon; },
     view: { lon: 4, lat: innerWidth < 1000 ? 2 : innerHeight < 780 ? -12 : -2 },
     map: { land: '#8FD39B', ground: '#EFF3E3', block: '#FFF9EC', blockEdge: '#D3C6A8', blockShade: '#E2D9BF', park: '#9AD48F', wood: '#7CC583', sand: '#FFE3A3', green: '#B7E0A3', grass: '#C6E8B4', water: '#5BB3EA', shore: '#A9DBF7', road: '#FFFFFF', roadEdge: '#D9D3BC', main: '#FFE08A', mainEdge: '#D9A93A', motorway: '#FFA94D', motorwayEdge: '#C9702A', rail: '#1C1352', label: '#2B2160', labelSoft: '#5A4F8F', halo: '#FFFFFF', waterLabel: '#FFFFFF', waterHalo: 'rgba(20,90,150,.6)', station: '#1C1352', path: '#FFFFFF', ferry: '#E3F4FF', ice: '#FFFFFF', border: '#6B5FA8', city: '#1C1352', parkLabel: '#2F6B35' },
     globe(canvas, o) { g = TG.earth(canvas, o, { day: 1, stars: 0, sun: [-.42, .62, .66] });

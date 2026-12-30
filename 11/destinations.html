@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option 11: Destinations | The 3AM Atlas</title>
+<meta name="description" content="Every city on Mady’s map so far, with how many places are pinned in each.">
+<meta name="theme-color" content="#4A0F1E">
+<link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../core/css/base.css">
+<link rel="stylesheet" href="../core/css/scene.css">
+<link rel="stylesheet" href="../core/css/pages.css">
+<link rel="stylesheet" href="../core/css/adapter.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t11">
+<div class="page-top">
+  <header class="site"></header>
+  <div class="lead">
+    <h1>Destinations</h1>
+    <p>Every city on the map so far. Open one to explore the pins, or have a plan built for you.</p>
+  </div>
+  <div class="strip hills"></div>
+</div>
+
+<main class="page">
+  <section>
+    <div class="sec-head"><h2>On the map now</h2><div class="picker find" id="find"></div></div>
+    <div class="cities" id="cities"></div>
+  </section>
+</main>
+
+<footer class="site"></footer>
+<script src="../core/vendor/maplibre-gl.js"></script>
+<script src="../core/js/theme-kit.js"></script>
+<script src="theme.js"></script>
+<script type="module" src="../core/js/destinations.js" data-page="destinations"></script>
+</body>
+</html>

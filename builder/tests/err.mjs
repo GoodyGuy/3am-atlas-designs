@@ -1,0 +1,2 @@
+import { chromium } from 'playwright-core';
+const b=await chromium.launch({channel:'chrome',args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:1366,height:650}});p.on('pageerror',e=>console.log('ERR',e.stack.slice(0,500)));p.on('console',m=>m.type()==='error'&&console.log(m.text()));await p.goto('http://localhost:5180/'+process.argv[2]+'/');await p.waitForTimeout(3000);await b.close();

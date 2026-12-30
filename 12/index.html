@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="home">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option 12: The 3AM Atlas | Mady's travel map</title>
+<meta name="description" content="Spin the globe, pick a city, and see every hostel, restaurant and day trip Mady recommends, pinned on a map you can explore.">
+<meta name="theme-color" content="#EEF1F5">
+<link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../core/css/base.css">
+<link rel="stylesheet" href="../core/css/scene.css">
+<link rel="stylesheet" href="../core/css/home.css">
+<link rel="stylesheet" href="../core/css/adapter.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t12">
+<div id="app" class="app state-world">
+  <div class="sky"></div>
+  <canvas id="globe" aria-label="A globe you can drag to spin. City pins open that city's map." role="img"></canvas>
+  <div class="grip" aria-hidden="true"></div>
+  <div class="orbit" aria-hidden="true"></div>
+  <div id="citymap" aria-label="Street map"></div>
+  <div class="hills"></div>
+  <div class="markers"></div>
+
+  <header class="top"></header>
+
+  <main class="hero">
+    <button class="who" type="button" data-to="meet"><img src="../core/img/mady.jpg" alt="" width="46" height="46"><span><b>Hi, I’m Mady</b><small>This is my travel map</small></span></button>
+    <h1></h1>
+    <p></p>
+    <div class="picker" id="pick-hero"></div>
+  </main>
+  <div class="citybar"><div class="picker" id="pick-city"></div></div>
+
+  <div class="legend" aria-label="Pin colours"></div>
+  <div class="hint">Drag to spin. Click a pin to zoom in.</div>
+  <button class="more" type="button" data-to="meet">Meet Mady</button>
+
+  <aside class="side panel" aria-label="Places in this city"></aside>
+  <article class="card panel" aria-live="polite"></article>
+  <div class="areabar"><span><b></b><small>Pick a city to land</small></span><button class="btn" type="button">Back to the globe</button></div>
+  <div class="mapctl"></div>
+  <div class="attrib"><span class="pre">Map data </span>&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a></div>
+<div class="sky12" aria-hidden="true"><i></i></div><div class="cabin" aria-hidden="true"><div class="neigh"><i></i></div><div class="frame12"></div><div class="in12"><svg class="wing" viewBox="0 0 600 260" aria-hidden="true"><defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#B9C6D6"/></linearGradient></defs><path d="M600 128 L92 86 Q66 84 60 66 L42 6 Q40 0 48 0 L70 0 Q78 0 82 8 L112 62 Q116 70 128 71 L600 60Z" fill="url(#wg)"/><path d="M42 6 Q40 0 48 0 L70 0 Q78 0 82 8 L89 21 L47 21Z" fill="#FFB000"/><path d="M47 21 L89 21 L96 34 L51 34Z" fill="#FF6A13"/><path d="M51 34 L96 34 L103 47 L55 47Z" fill="#D81E5B"/><path d="M55 47 L103 47 L112 62 L60 66Z" fill="#5B1A6B"/><path d="M600 128 L92 86 L150 98 L600 148Z" fill="#8FA1B6"/><path d="M190 86 L600 112 M260 78 L600 92" stroke="#C6D1DE" stroke-width="2.5" fill="none"/><path d="M330 112 L345 99 L372 101 L356 118Z M470 126 L487 110 L518 112 L500 132Z" fill="#A9B8C9"/><g><path d="M350 120 Q300 122 292 158 Q300 196 356 200 L470 196 L470 134Z" fill="#F4F7FA"/><path d="M350 120 Q300 122 292 158 Q300 196 356 200 L364 200 Q330 190 330 158 Q332 128 366 121Z" fill="#5B1A6B"/><ellipse cx="318" cy="160" rx="17" ry="35" fill="#1C2433"/><path d="M372 196 L470 193 L470 180 L366 184Z" fill="#CAD5E1"/></g></svg><div class="blind"><b></b></div><i class="glare"></i></div></div><button class="pull" type="button" aria-label="Pull the window shade"><span></span></button><button class="dayb" type="button">Fly by night</button>
+  <div class="fx"></div>
+  <div class="opening" role="status"></div>
+</div>
+
+<div class="below" id="below">
+<section class="views12"><h2>Worth the window seat</h2><div class="row12" tabindex="0" aria-label="Views, scroll sideways"><a href="#/lisbon/senhora-do-monte"><figure><img src="../core/img/places/senhora-do-monte-1.jpg" alt="Miradouro da Senhora do Monte, Lisbon" loading=lazy></figure><b>Miradouro da Senhora do Monte</b><span>Lisbon</span><p>One of the best miradouros for sunset.</p></a><a href="#/budapest/gellert-hill"><figure><img src="../core/img/places/budapest-gellert-hill.jpg" alt="Gellért Hill, Budapest" loading=lazy></figure><b>Gellért Hill</b><span>Budapest</span><p>Watch the sunset.</p></a><a href="#/venice/san-giorgio-maggiore-bell-tower"><figure><img src="../core/img/places/venice-san-giorgio-maggiore-bell-tower.jpg" alt="San Giorgio Maggiore bell tower, Venice" loading=lazy></figure><b>San Giorgio Maggiore bell tower</b><span>Venice</span><p>A better view than St Mark’s. A short boat ride.</p></a><a href="#/prague/letna-beer-garden"><figure><img src="../core/img/places/prague-letna-beer-garden.jpg" alt="Letná beer garden, Prague" loading=lazy></figure><b>Letná beer garden</b><span>Prague</span><p>Watch the sunset over the bridges.</p></a><a href="#/edinburgh/calton-hill"><figure><img src="../core/img/places/edinburgh-calton-hill.jpg" alt="Calton Hill, Edinburgh" loading=lazy></figure><b>Calton Hill</b><span>Edinburgh</span><p>Watch the sunset.</p></a><a href="#/granada/mirador-de-san-nicolas"><figure><img src="../core/img/places/granada-mirador-de-san-nicolas.jpg" alt="Mirador de San Nicolás, Granada" loading=lazy></figure><b>Mirador de San Nicolás</b><span>Granada</span><p>Sunset at the famous (and busiest) viewpoint.</p></a><a href="#/seville/las-setas-metropol-parasol"><figure><img src="../core/img/places/seville-las-setas-metropol-parasol.jpg" alt="Las Setas (Metropol Parasol), Seville" loading=lazy></figure><b>Las Setas (Metropol Parasol)</b><span>Seville</span><p>Watch the sunset on the walkway on top.</p></a><a href="#/porto/teleferico-de-gaia"><figure><img src="../core/img/places/porto-teleferico-de-gaia.jpg" alt="Teleférico de Gaia, Porto" loading=lazy></figure><b>Teleférico de Gaia</b><span>Porto</span><p>Expensive and short, but pretty views.</p></a><a href="#/stockholm/skinnarviksberget"><figure><img src="../core/img/places/stockholm-skinnarviksberget.jpg" alt="Skinnarviksberget, Stockholm" loading=lazy></figure><b>Skinnarviksberget</b><span>Stockholm</span><p>Watch the sunset on Söder.</p></a></div></section><section class="safety"><h2>Please read the safety card</h2><ol><li><svg viewBox="0 0 200 130" aria-hidden="true"><circle cx="86" cy="68" r="46" fill="#CFE6F7"/><path d="M58 40q18-14 30-4t-6 20-22 6-8-12zM92 66q20-4 24 10t-14 24-16-14 6-20z" fill="#5B1A6B"/><path d="M86 22a46 46 0 0 1 40 24" fill="none" stroke="#14213D" stroke-width="5" stroke-linecap="round"/><path d="M130 34l-2 14-13-5z" fill="#14213D"/><path d="M112 78c0-14 22-14 22 0 0 9-11 22-11 22s-11-13-11-22z" fill="#FF6A13"/><circle cx="123" cy="77" r="4" fill="#fff"/><path d="M146 122l-14-30c-3-8 6-11 10-4l6 12 24 6c8 2 10 9 6 16z" fill="#F2C29B" stroke="#14213D" stroke-width="4" stroke-linejoin="round"/></svg><p>Spin the planet and tap a pin.</p></li><li><svg viewBox="0 0 200 130" aria-hidden="true"><path d="M10 96l52-22 46 20 70-26v48H10z" fill="#CFE6F7"/><path d="M10 104q50-26 92-8t88-18" fill="none" stroke="#fff" stroke-width="9"/><path d="M62 84c0-22 34-22 34 0 0 14-17 34-17 34S62 98 62 84z" fill="#D81E5B"/><circle cx="79" cy="83" r="6" fill="#fff"/><rect x="104" y="14" width="82" height="62" rx="10" fill="#fff" stroke="#14213D" stroke-width="4"/><rect x="114" y="24" width="62" height="20" rx="4" fill="#FFB000"/><path d="M114 54h62M114 64h40" stroke="#14213D" stroke-width="4" stroke-linecap="round"/><path d="M98 78l12-10" stroke="#14213D" stroke-width="4"/></svg><p>Tap a place to see why it is on the map.</p></li><li><svg viewBox="0 0 200 130" aria-hidden="true"><rect x="16" y="20" width="120" height="96" rx="12" fill="#fff" stroke="#14213D" stroke-width="4"/><path d="M16 32a12 12 0 0 1 12-12h96a12 12 0 0 1 12 12v14H16z" fill="#5B1A6B"/><circle cx="38" cy="64" r="8" fill="#FFB000"/><circle cx="38" cy="96" r="8" fill="#FF6A13"/><path d="M54 64h62M54 96h44M38 72v16" stroke="#14213D" stroke-width="4" stroke-linecap="round"/><rect x="130" y="58" width="54" height="58" rx="8" fill="#D81E5B"/><path d="M144 58V44a4 4 0 0 1 4-4h18a4 4 0 0 1 4 4v14M144 70v34M170 70v34" fill="none" stroke="#14213D" stroke-width="4"/></svg><p><a href="plan.html">The planner</a> packs your days for you.</p></li></ol></section><section class="tags12"><h2>Where to land</h2><div><a href="#/alicante"><i>ALC</i><b>Alicante</b><p>A castle above the sea, rice dishes and beach days on the Costa Blanca.</p></a><a href="#/amsterdam"><i>AMS</i><b>Amsterdam</b><p>Canals, brown cafés, hidden courtyards and very good bakeries.</p></a><a href="#/barcelona"><i>BCN</i><b>Barcelona</b><p>Gaudí, the beach, tapas streets and big clubs, all in one city.</p></a><a href="#/budapest"><i>BUD</i><b>Budapest</b><p>Ruin bars, thermal baths and the Danube lit up at night.</p></a><a href="#/edinburgh"><i>EDI</i><b>Edinburgh</b><p>Old pubs, steep closes, a castle and hills to climb for sunset.</p></a><a href="#/ericeira"><i>LIS</i><b>Ericeira</b><p>Fly to Lisbon, then go up the coast.</p></a><a href="#/granada"><i>GRX</i><b>Granada</b><p>The Alhambra, sunset viewpoints and white streets under the Sierra Nevada.</p></a><a href="#/krakow"><i>KRK</i><b>Krakow</b><p>Pierogi, candlelit bars in Kazimierz and a grand main square.</p></a><a href="#/lagos"><i>FAO</i><b>Lagos</b><p>Fly to Faro, then go west.</p></a><a href="#/lisbon"><i>LIS</i><b>Lisbon</b><p>Seven hills, tiled streets and a sunset from every viewpoint. Mady’s second home.</p></a><a href="#/london"><i>LHR</i><b>London</b><p>Markets, tiny pubs, free museums and queues worth joining.</p></a><a href="#/madrid"><i>MAD</i><b>Madrid</b><p>Rooftops, parks, tapas and hidden cocktail bars in the Spanish capital.</p></a><a href="#/malaga"><i>AGP</i><b>Málaga</b><p>Picasso, tapas counters and grilled sardines on the beach.</p></a><a href="#/porto"><i>OPO</i><b>Porto</b><p>Tiled churches, port cellars and sunset over the Douro.</p></a><a href="#/prague"><i>PRG</i><b>Prague</b><p>Old pubs, castle views and beer gardens at sunset.</p></a><a href="#/seville"><i>SVQ</i><b>Seville</b><p>Orange trees, tapas bars, palaces and flamenco in the south of Spain.</p></a><a href="#/stockholm"><i>ARN</i><b>Stockholm</b><p>Cardamom buns, island museums and sunset lookouts on Söder.</p></a><a href="#/toronto"><i>YYZ</i><b>Toronto</b><p>Home base. A city of neighbourhoods, each with its own main street and its own food.</p></a><a href="#/venice"><i>VCE</i><b>Venice</b><p>Cicchetti, spritz and quiet canals away from the crowds.</p></a></div></section><section class="mady12" id="meet"><figure><img src="../core/img/mady.jpg" alt="Mady" loading="lazy"></figure><div><h2>Your seat neighbour is Mady</h2><p>I have backpacked through more than 30 countries. This map is everything I would tell you between take-off and landing: where to sleep, what to order, when to go.</p><p>On the ground I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.</p><div class="acts"><a class="btn" href="work-with-me.html">Work with me</a><a class="btn quiet" href="about.html">More about me</a></div></div></section><p class="cred">Earth pictures: NASA Visible Earth. Photos: <a href="https://commons.wikimedia.org/wiki/File:Miradouro_da_Senhora_do_Monte_-_Lisboa_-_Portugal_(10730214253).jpg" target="_blank" rel="noopener">Miradouro da Senhora do Monte</a> by Vitor Oliveira (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Gellert_hill.jpg" target="_blank" rel="noopener">Gellért Hill</a> by kallerna (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Basilica_di_San_Giorgio_Maggiore_(Venice).jpg" target="_blank" rel="noopener">San Giorgio Maggiore bell tower</a> by Didier Descouens (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Praha,_Hole%C5%A1ovice,_podzim_na_Letn%C3%A9.jpg" target="_blank" rel="noopener">Letná beer garden</a> by Aktron (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Calton_Hill_-_aerial_-_2025-04-18_02.jpg" target="_blank" rel="noopener">Calton Hill</a> by 瑞丽江的河水 (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Grenade_Alhambra_vu_du_mirador_Saint_Nicolas_-_Albaycin.jpg" target="_blank" rel="noopener">Mirador de San Nicolás</a> by Jmdigne (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Setas_2022An006.jpg" target="_blank" rel="noopener">Las Setas (Metropol Parasol)</a> by Anual (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Oporto_-_Telef%C3%A9rico_de_Gaia_-_20110425_130745.jpg" target="_blank" rel="noopener">Teleférico de Gaia</a> by Barcex (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Skinnarviksberget.jpg" target="_blank" rel="noopener">Skinnarviksberget</a> by Esquilo (CC BY-SA 3.0).</p>
+</div>
+<footer class="site"></footer>
+<noscript><p style="padding:24px">This map needs JavaScript. You can still read <a href="destinations.html">the list of destinations</a>.</p></noscript>
+
+<script src="../core/js/opening.js"></script>
+<script src="../core/vendor/d3-array.min.js"></script>
+<script src="../core/vendor/d3-geo.min.js"></script>
+<script src="../core/vendor/topojson-client.min.js"></script>
+<script src="../core/vendor/world.js"></script>
+<script src="../core/vendor/maplibre-gl.js"></script>
+<script src="../core/js/lands.js"></script>
+<script src="../core/js/globes.js"></script>
+<script src="../core/js/cities.js"></script>
+<script src="../core/js/theme-kit.js"></script>
+<script src="theme.js"></script>
+<script type="module" src="globe.js"></script>
+<script type="module" src="../core/js/home.js"></script>
+</body>
+</html>

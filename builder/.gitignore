@@ -1,0 +1,7 @@
+node_modules/
+cap/
+pdf/
+html/
+*.png
+*.log
+__pycache__/

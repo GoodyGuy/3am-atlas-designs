@@ -8,6 +8,7 @@ import { Globe, clamp, lerp, ease } from './globe.js';
 import { CATS, CAT, GLOBE_STYLE, icon, pinSVG, discSVG, placeholderTile, burstHTML, esc, fmtCoord, googleMapsUrl } from './ui.js';
 import { skyHTML, orbitHTML, hillsHTML, starsHTML, layCamp, driveOn, CAMP } from './decor.js';
 import { buildMapStyle } from './mapstyle.js';
+import { makeTilt } from './tilt.js';
 import { loadSite, loadCity, saved, headerHTML, footerHTML, initCursor } from './site.js';
 import { googlePhotos } from './google-photos.js';
 import { linesToHTML } from './content-core.js';
@@ -33,6 +34,7 @@ $('.hero h1').innerHTML = linesToHTML(site.headline);
 $('.hero p').textContent = site.sub;
 $('.legend').innerHTML = CATS.map(c => `<span class="lg" style="--c:${c.color}"><i>${icon(c.key, 16)}</i>${c.label}</span>`).join('');
 $('.mapctl').innerHTML = `<button type="button" data-act="in" aria-label="Zoom in">${icon('plus', 18)}</button><button type="button" data-act="out" aria-label="Zoom out">${icon('minus', 18)}</button>
+  <button type="button" data-act="left" aria-label="Turn the view left">${icon('turnl', 20)}</button><button type="button" data-act="right" aria-label="Turn the view right">${icon('turnr', 20)}</button><button type="button" data-act="tilt" aria-pressed="false" aria-label="See the buildings in 3D"><b>3D</b></button>
   <button type="button" data-act="fit" aria-label="Show all pins">${icon('frame', 18)}<span>All pins</span></button><button type="button" data-act="globe" aria-label="Back to the globe">${icon('globe', 18)}<span>Globe</span></button>`;
 const menuHTML = () => `<div class="grp">Live now</div>` + live.map(c => `<button class="opt" role="option" data-id="${c.id}"><span class="on">${esc(c.name)}</span><span class="oc">${esc(c.country)}</span></button>`).join('') +
   `<p class="menu-foot">More cities are on the way. <a href="destinations.html">See all destinations</a></p>`;
@@ -150,7 +152,7 @@ function cityFlag(cs, size, onGlobe) {
   const el = document.createElement('button'), one = cs.length === 1, name = one ? cs[0].name : areaName(cs);
   el.type = 'button'; el.className = 'marker' + (one ? '' : ' group'); el.dataset.ids = cs.map(c => c.id).join(' ');
   if (one) { el.dataset.id = cs[0].id; el.setAttribute('aria-label', `Open ${name}, ${cs[0].country}`); } else el.setAttribute('aria-label', `Zoom in to ${name}: ${cs.map(c => c.name).join(', ')}`);
-  el.innerHTML = `<span class="pole" style="--d:${(2.6 + Math.random() * 1.6).toFixed(2)}s;--e:${(-Math.random() * 4).toFixed(2)}s"><svg class="ln" width="1" height="1" aria-hidden="true"><path/></svg><span class="lbl">${esc(name)}</span></span>${onGlobe && TH.standIn ? `<span class="pi mk2">${TH.standIn(cs)}</span>` : `<span class="pi">${discSVG(one ? '' : cs.length, size)}</span>`}`;
+  el.innerHTML = `<span class="pole" style="--d:${(2.6 + Math.random() * 1.6).toFixed(2)}s;--e:${(-Math.random() * 4).toFixed(2)}s"><svg class="ln" width="1" height="1" aria-hidden="true"><path/></svg><span class="lbl">${esc(name)}</span></span>${onGlobe && TH.standIn ? `<span class="pi mk2">${TH.standIn(cs)}</span>` : !onGlobe && one && TH.areaIn ? `<span class="pi">${TH.areaIn(cs[0], size)}</span>` : `<span class="pi">${discSVG(one ? '' : cs.length, size)}</span>`}`;
   return el;
 }
 function hangName(el, p, o) {
@@ -201,9 +203,11 @@ let map = null, mapReady = null;
 function ensureMap() {
   mapReady ||= new Promise(resolve => {
     map = new maplibregl.Map({ container: mapEl, style: buildMapStyle(), center: [HOME.lon, HOME.lat], zoom: 3.3, attributionControl: false,
-      dragRotate: false, pitchWithRotate: false, touchPitch: false, maxPitch: 0, renderWorldCopies: false, fadeDuration: 0 });
-    map.touchZoomRotate.disableRotation(); map.keyboard.disableRotation();
-    map.on('error', e => console.warn('map:', e.error ? e.error.message : e));
+      dragRotate: false, touchPitch: false, maxPitch: 0, renderWorldCopies: false, fadeDuration: 0 });
+    map.touchZoomRotate.disableRotation(); map.keyboard.disableRotation(); tilt.attach(map);
+    let tries = 0;
+    map.on('error', e => { console.warn('map:', e.error ? e.error.message : e);
+      if (e.sourceId && !e.tile && tries < 6) setTimeout(() => map.getSource(e.sourceId)?.load?.(), 1200 * ++tries); });      // the map's address book did not arrive: ask again
     map.on('zoom', () => app.classList.toggle('far', state === 'city' && map.getZoom() < FAR_ZOOM));
     // Zooming out of an area close-up is a way back to the globe too.
     map.on('zoom', e => { if (state === 'area' && e.originalEvent && map.getZoom() < area.cam.zoom - 0.5) backToWorld(); });
@@ -212,7 +216,7 @@ function ensureMap() {
       // flight shows sharp coastlines and streets at every step instead of stretched low-detail ones.
       // Only the far view is warmed for every city: doing the whole dive for all of them would be a big download.
       const warm = async (c, z) => { map.jumpTo({ center: [c.lon, c.lat], zoom: z }); await new Promise(r => map.once('idle', r)); };
-      if (live.length) await warm(live[0], 3.3);
+      if (live.length && state === 'world' && !flights) await warm(live[0], 3.3);
       resolve(map);
       const deep = live.length <= 3 ? [5.5, 6.5, 7.5, 8.5, 9.5, 10.5, 11.5, 12.5] : [];
       for (const z of [3.3, 4.3, ...deep]) for (const c of live) { if (state !== 'world' || flights) return; await warm(c, z); }
@@ -220,6 +224,26 @@ function ensureMap() {
   });
   return mapReady;
 }
+// The map can be steered as soon as it exists. On a good connection it is warm long before anyone taps; on a weak one a
+// flight waits half a second at most and the streets come in on the way, instead of a tap that seems to do nothing.
+const mapSoon = () => Promise.race([ensureMap(), new Promise(r => setTimeout(r, 500))]);
+
+// The view from the side (tilt.js). Every flight starts and ends looking straight down.
+const tilt = makeTilt({ app, places: () => city ? city.places : [], pins: () => pins, compact, calm: () => calm.matches, say: (t, o) => say(t, o) });
+
+/* ---------- "Opening Lisbon…": something to see while a weak connection catches up ---------- */
+const note = $('.opening');
+let noteTimer = 0;
+function say(text, { after = 0, gone = 0, plain = false } = {}) {
+  clearTimeout(noteTimer);
+  if (!text) { note.classList.remove('on'); return; }
+  noteTimer = setTimeout(() => { note.textContent = text; note.classList.toggle('plain', plain); note.classList.add('on'); if (gone) noteTimer = setTimeout(() => note.classList.remove('on'), gone); }, after);
+}
+const failed = e => { console.warn('opening the map:', e); say('That did not load. Check your connection and try again.', { gone: 5000, plain: true }); };
+const nameOf = id => (live.find(c => c.id === id) || {}).name || 'the map';
+// Once the camera is there: keep the note up only while streets are still missing.
+function settle() { if (map.loaded() && map.areTilesLoaded()) { say(''); return; } say('Loading the streets…', { after: 250 }); map.once('idle', () => say('')); }
+const cityLabels = v => { if (map.getLayer('label-city')) map.setLayoutProperty('label-city', 'visibility', v); else map.once('style.load', () => map.setLayoutProperty('label-city', 'visibility', spots.length ? 'none' : 'visible')); };
 const gut = () => parseFloat(getComputedStyle(app).getPropertyValue('--gut')) || 40;
 const pads = () => TH.pads?.(app.classList.contains('card-open'), gut()), leftPad = () => pads()?.left ?? gut() + 400, rightPad = () => pads()?.right ?? (app.classList.contains('card-open') ? gut() + 420 : 70);
 // The part of the map that is not covered by the place list or an open place card.
@@ -273,8 +297,10 @@ async function flyToCity(id) {
   if (state === 'flying') return;                                      // one flight at a time
   const token = ++nav;
   flights++; closeMenus(); closeCard();
-  const [c] = await Promise.all([need(id), ensureMap()]);
-  if (token !== nav) return;
+  say(`Opening ${nameOf(id)}…`, { after: 180 });
+  const [c] = await Promise.all([need(id), mapSoon()]).catch(e => { if (token === nav) failed(e); return []; });
+  if (token !== nav || !c) return;
+  say('');
   if (state === 'area') {                                               // already close: carry on down from here
     setCityUI(c); removeSpots(); setState('flying'); globe.highlight = c.countryCode;
     map.setMinZoom(0); map.setMaxBounds(null);
@@ -308,7 +334,7 @@ function arrive(c, cam) {
   map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom });
   map.setMinZoom(CITY_MIN_ZOOM); map.setMaxBounds(c.maxBounds);
   setState('city');
-  addPins(c);
+  addPins(c); settle();
 }
 
 /* ---------- close-up of one part of the world ---------- */
@@ -318,8 +344,10 @@ async function flyToArea(ids) {
   if (state === 'flying') return;
   const token = ++nav, cs = live.filter(c => ids.includes(c.id)).sort((a, b) => b.count - a.count), from = state;
   flights++; closeMenus();
-  await ensureMap();
+  say(`Opening ${areaName(cs)}…`, { after: 180 });
+  await mapSoon();
   if (token !== nav) return;
+  say('');
   removeSpots(); removePins(); closeCard(); setState('flying'); globe.lite = true; globe.highlight = null;
   map.setMinZoom(0); map.setMaxBounds(null);
   const b = new maplibregl.LngLatBounds(); cs.forEach(c => b.extend([c.lon, c.lat]));
@@ -341,14 +369,16 @@ async function flyToArea(ids) {
   globe.lite = false; globeOn = false; mapEl.style.opacity = 1;
   map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom });
   map.setMinZoom(Math.max(1, cam.zoom - 1.2));
-  city = null; setState('area'); addSpots(cs);
+  city = null; setState('area'); addSpots(cs); settle();
   for (const el of $$('.pv')) el.textContent = 'Choose a city';
   $('#pick-city .pl').textContent = 'City';
   setHash('#/area/' + ids.join('.'));
   $('.areabar button').focus({ preventScroll: true });
 }
+// Pins that would sit on top of each other (Lisbon and Ericeira on a phone) share one pin and zoom in once more, so a tap
+// never lands in the wrong city.
 function addSpots(cs) {
-  map.setLayoutProperty('label-city', 'visibility', 'none');               // our own names are the ones that matter here
+  cityLabels('none');                                                      // our own names are the ones that matter here
   const px = g => map.project(g.at), groups = cluster(cs, !compact() ? 14 : 28, (a, b) => { const p = px(a), q = px(b); return Math.hypot(p.x - q.x, p.y - q.y); }), small = compact();
   spots = groups.map((g, i) => {
     const size = flagSize(g.cs.length > 1, small), el = cityFlag(g.cs, size);
@@ -361,14 +391,15 @@ function addSpots(cs) {
 function removeSpots() {
   if (!spots.length) return;
   for (const s of spots) s.marker.remove();
-  spots = []; map.setLayoutProperty('label-city', 'visibility', 'visible');
+  spots = []; cityLabels('visible');
 }
 // Straight to a city with no flight: used for links like #/lisbon and for the back button.
 async function jumpToCity(id) {
   const token = ++nav;
   flights++;
-  const [c] = await Promise.all([need(id), ensureMap()]);
-  if (token !== nav) return;
+  say(`Opening ${nameOf(id)}…`);
+  const [c] = await Promise.all([need(id), mapSoon()]).catch(e => { if (token === nav) failed(e); return []; });
+  if (token !== nav || !c) return;
   setCityUI(c); globe.highlight = c.countryCode;
   map.setMinZoom(0); map.setMaxBounds(null);
   const cam = cityCamera(c);
@@ -377,6 +408,7 @@ async function jumpToCity(id) {
 }
 // From the street map back out until the globe has taken over again.
 async function zoomOut(toK, ms) {
+  if (tilt.on) await tilt.stop({ ms: 500 });
   removePins(); removeSpots(); closeCard();
   map.setMinZoom(0); map.setMaxBounds(null);
   const ctr = map.getCenter(), cam = { lon: ctr.lng, lat: ctr.lat }, Z0 = zOf(1, cam.lat), Zc = map.getZoom(), Zt = Z0 + Math.log2(toK);
@@ -387,7 +419,7 @@ async function zoomOut(toK, ms) {
 async function backToWorld() {
   if (state !== 'city' && state !== 'area') return;
   const token = ++nav;
-  closeMenus();
+  closeMenus(); say('');
   await zoomOut(1, 2300);
   if (token !== nav) return;
   const from = { cx: globe.cx, cy: globe.cy, lat: globe.lat };
@@ -423,7 +455,7 @@ function addPins(c) {
     return { el, marker: new maplibregl.Marker({ element: el, anchor: 'bottom' }).setLngLat([p.lon, p.lat]).addTo(map) };
   });
 }
-function removePins() { app.classList.remove('trips'); for (const p of pins) p.marker.remove(); pins = []; }
+function removePins() { tilt.stop({ move: false }); tilt.forget(); app.classList.remove('trips'); for (const p of pins) p.marker.remove(); pins = []; }
 
 function photoHTML(p, photos = p.photos) {
   if (photos && photos.length) {
@@ -480,7 +512,7 @@ function openPlace(i, { quiet = false } = {}) {
   app.classList.add('card-open');
   if (was >= 0 && !quiet) { card.classList.remove('swap'); void card.offsetWidth; card.classList.add('swap'); }
   // Bring the pin into the clear strip between the two panels, and close enough to see the buildings around it.
-  const off = pinOffset(), z = Math.max(map.getZoom(), 15.6);
+  const off = pinOffset(), z = Math.max(map.getZoom(), tilt.on ? 16.2 : 15.6);
   if (quiet) { map.jumpTo({ center: [p.lon, p.lat], zoom: z }); map.panBy([-off[0], -off[1]], { animate: false }); }
   else { map.easeTo({ center: [p.lon, p.lat], zoom: z, offset: off, duration: 900 }); setTimeout(() => { if (open === i) burstAt([p.lon, p.lat], CAT[p.cat].color); }, 920); }
   setHash(`#/${city.id}/${p.id}`);
@@ -499,6 +531,7 @@ function filter(key) {
   pins.forEach((x, i) => x.el.classList.toggle('dim', !kept(city.places[i])));
   $('.places').scrollLeft = 0; $('.places').scrollTop = 0;
   if (key === 'trip' || filter.was === 'trip') {
+    tilt.stop({ move: false });                                               // day trips are far apart: look at them from above
     const b = new maplibregl.LngLatBounds(); city.places.filter(p => (key === 'trip' ? p.trip : !p.trip)).forEach(p => b.extend([p.lon, p.lat]));
     closeCard(); map.setMaxBounds(null);                                  // a day trip can be further out than the map may be dragged
     map.fitBounds(b, { padding: viewPad(), maxZoom: 14, duration: calm.matches ? 0 : 900 });
@@ -531,12 +564,14 @@ app.addEventListener('click', async e => {
   if ((el = t('.mapctl button'))) {
     const a = el.dataset.act;
     if (a === 'in') map.zoomIn(); else if (a === 'out') map.zoomOut();
-    else if (a === 'fit') { const c = cityCamera(city); map.easeTo({ center: [c.lon, c.lat], zoom: c.zoom, duration: 900 }); }
+    else if (a === 'tilt') tilt.toggle();
+    else if (a === 'fit') { await tilt.stop({ ms: 450 }); const c = cityCamera(city); map.easeTo({ center: [c.lon, c.lat], zoom: c.zoom, duration: 900 }); }
     else if (a === 'globe') backToWorld();
     return;
   }
   if (!t('.picker')) closeMenus();
 });
+for (const [k, d] of [['left', 1], ['right', -1]]) { const b = $(`.mapctl [data-act="${k}"]`); b.addEventListener('pointerdown', () => tilt.turn(d)); for (const ev of ['pointerup', 'pointerleave', 'pointercancel', 'blur']) b.addEventListener(ev, () => tilt.turn(0)); b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { tilt.turn(d); setTimeout(() => tilt.turn(0), 400); } }); }
 async function copy(text) { try { await navigator.clipboard.writeText(text); } catch { /* clipboard blocked: nothing to do */ } }
 addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('.picker.open')) { const b = $('.picker.open .picker-btn'); closeMenus(); b.focus(); } else if (state === 'area') backToWorld(); else closeCard(); } });
 
@@ -594,9 +629,9 @@ function frame(now) {
 }
 requestAnimationFrame(frame);
 
-if (document.fonts) await document.fonts.ready;
+if (document.fonts) await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, location.hash.length > 2 ? 0 : 1500))]);    // a slow font must not hold up the map
 sizeGlobe(); markerKey = ''; buildMarkers();                              // the headline and the names have their real size now
-if (location.hash.length > 2) await route(true); else setTimeout(ensureMap, 600);   // otherwise warm the map quietly once the globe is up
+if (location.hash.length > 2) { await route(true); if (state === 'world' && !note.classList.contains('plain')) say(''); } else setTimeout(ensureMap, 600);   // otherwise warm the map quietly once the globe is up
 window.__home = { globe, flyToArea, flyToCity, backToWorld, openPlace, get map() { return map; }, get state() { return state; } };
 window.__ready = true;
 TH.ready?.({ home: window.__home, site, live, app, need });

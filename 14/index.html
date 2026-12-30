@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="home">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option 14: The 3AM Atlas | Mady's travel map</title>
+<meta name="description" content="Spin the globe, pick a city, and see every hostel, restaurant and day trip Mady recommends, pinned on a map you can explore.">
+<meta name="theme-color" content="#04342C">
+<link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../core/css/base.css">
+<link rel="stylesheet" href="../core/css/scene.css">
+<link rel="stylesheet" href="../core/css/home.css">
+<link rel="stylesheet" href="../core/css/adapter.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t14">
+<div id="app" class="app state-world">
+  <div class="sky"></div>
+  <canvas id="globe" aria-label="A globe you can drag to spin. City pins open that city's map." role="img"></canvas>
+  <div class="grip" aria-hidden="true"></div>
+  <div class="orbit" aria-hidden="true"></div>
+  <div id="citymap" aria-label="Street map"></div>
+  <div class="hills"></div>
+  <div class="markers"></div>
+
+  <header class="top"></header>
+
+  <main class="hero">
+    <button class="who" type="button" data-to="meet"><img src="../core/img/mady.jpg" alt="" width="46" height="46"><span><b>Hi, I’m Mady</b><small>This is my travel map</small></span></button>
+    <h1></h1>
+    <p></p>
+    <div class="picker" id="pick-hero"></div>
+  </main>
+  <div class="citybar"><div class="picker" id="pick-city"></div></div>
+
+  <div class="legend" aria-label="Pin colours"></div>
+  <div class="hint">Drag to spin. Click a pin to zoom in.</div>
+  <button class="more" type="button" data-to="meet">Meet Mady</button>
+
+  <aside class="side panel" aria-label="Places in this city"></aside>
+  <article class="card panel" aria-live="polite"></article>
+  <div class="areabar"><span><b></b><small>Pick a city to land</small></span><button class="btn" type="button">Back to the globe</button></div>
+  <div class="mapctl"></div>
+  <div class="attrib"><span class="pre">Map data </span>&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a></div>
+<div class="floor" aria-hidden="true"><div><i style="--c:#FFC861;--t:4s;--w:-2.3s"></i><i style="--c:#FFC861;--t:6s;--w:-4.0s"></i><i style="--c:#FFC861;--t:3s;--w:-3.8s"></i><i style="--c:#FF6BA8;--t:6s;--w:-1.6s"></i><i style="--c:#FFC861;--t:4s;--w:-1.2s"></i><i style="--c:#FF6BA8;--t:6s;--w:-2.5s"></i><i style="--c:#FFC861;--t:4s;--w:-4.0s"></i><i style="--c:#FFC861;--t:6s;--w:-4.7s"></i><i style="--c:#FF6BA8;--t:3s;--w:-1.0s"></i><i style="--c:#FFC861;--t:3s;--w:-1.9s"></i><i style="--c:#FF6BA8;--t:5s;--w:-3.0s"></i><i style="--c:#FFC861;--t:6s;--w:-4.5s"></i><i style="--c:#FF6BA8;--t:6s;--w:-4.6s"></i><i style="--c:#FFC861;--t:6s;--w:-5.9s"></i><i style="--c:#FFC861;--t:5s;--w:-0.6s"></i><i style="--c:#FF6BA8;--t:4s;--w:-3.1s"></i><i style="--c:#FFC861;--t:5s;--w:-4.3s"></i><i style="--c:#FF6BA8;--t:5s;--w:-2.6s"></i><i style="--c:#FFC861;--t:6s;--w:-3.6s"></i><i style="--c:#59D9C8;--t:6s;--w:-3.7s"></i><i style="--c:#FFC861;--t:5s;--w:-4.3s"></i><i style="--c:#FF6BA8;--t:5s;--w:-3.8s"></i><i style="--c:#FFC861;--t:5s;--w:-3.4s"></i><i style="--c:#FFC861;--t:3s;--w:-4.5s"></i><i style="--c:#FFC861;--t:5s;--w:-1.8s"></i><i style="--c:#FF6BA8;--t:3s;--w:-3.0s"></i><i style="--c:#FF6BA8;--t:3s;--w:-2.2s"></i><i style="--c:#FF6BA8;--t:6s;--w:-5.7s"></i><i style="--c:#FFC861;--t:3s;--w:-1.8s"></i><i style="--c:#FF6BA8;--t:6s;--w:-5.5s"></i><i style="--c:#FF6BA8;--t:3s;--w:-3.8s"></i><i style="--c:#FFC861;--t:3s;--w:-2.4s"></i><i style="--c:#FFC861;--t:5s;--w:-3.5s"></i><i style="--c:#59D9C8;--t:4s;--w:-0.2s"></i><i style="--c:#59D9C8;--t:3s;--w:-0.4s"></i><i style="--c:#FF6BA8;--t:3s;--w:-6.0s"></i><i style="--c:#FFC861;--t:6s;--w:-1.8s"></i><i style="--c:#FFC861;--t:5s;--w:-0.9s"></i><i style="--c:#FF6BA8;--t:5s;--w:-2.0s"></i><i style="--c:#59D9C8;--t:4s;--w:-5.7s"></i><i style="--c:#FF6BA8;--t:6s;--w:-2.9s"></i><i style="--c:#FFC861;--t:6s;--w:-4.1s"></i><i style="--c:#FFC861;--t:3s;--w:-3.9s"></i><i style="--c:#FFC861;--t:5s;--w:-2.7s"></i><i style="--c:#FFC861;--t:5s;--w:-2.7s"></i><i style="--c:#59D9C8;--t:5s;--w:-3.5s"></i><i style="--c:#59D9C8;--t:3s;--w:-5.0s"></i><i style="--c:#FF6BA8;--t:5s;--w:-0.1s"></i><i style="--c:#FF6BA8;--t:4s;--w:-0.3s"></i><i style="--c:#59D9C8;--t:6s;--w:-2.2s"></i><i style="--c:#59D9C8;--t:5s;--w:-4.7s"></i><i style="--c:#FF6BA8;--t:3s;--w:-3.7s"></i><i style="--c:#FF6BA8;--t:3s;--w:-2.3s"></i><i style="--c:#59D9C8;--t:6s;--w:-1.9s"></i><i style="--c:#FFC861;--t:5s;--w:-1.1s"></i><i style="--c:#59D9C8;--t:4s;--w:-2.0s"></i><i style="--c:#59D9C8;--t:5s;--w:-1.9s"></i><i style="--c:#FF6BA8;--t:3s;--w:-4.9s"></i><i style="--c:#FF6BA8;--t:4s;--w:-1.9s"></i><i style="--c:#FFC861;--t:4s;--w:-4.1s"></i><i style="--c:#59D9C8;--t:4s;--w:-2.0s"></i><i style="--c:#FFC861;--t:6s;--w:-4.1s"></i><i style="--c:#FF6BA8;--t:3s;--w:-3.8s"></i><i style="--c:#59D9C8;--t:5s;--w:-4.3s"></i><i style="--c:#FFC861;--t:6s;--w:-5.1s"></i><i style="--c:#FFC861;--t:3s;--w:-2.1s"></i><i style="--c:#FFC861;--t:6s;--w:-1.7s"></i><i style="--c:#FFC861;--t:3s;--w:-0.2s"></i><i style="--c:#FFC861;--t:4s;--w:-2.0s"></i><i style="--c:#FFC861;--t:4s;--w:-5.5s"></i><i style="--c:#59D9C8;--t:5s;--w:-5.1s"></i><i style="--c:#FF6BA8;--t:5s;--w:-3.7s"></i><i style="--c:#FFC861;--t:6s;--w:-1.8s"></i><i style="--c:#FFC861;--t:5s;--w:-2.9s"></i><i style="--c:#59D9C8;--t:6s;--w:-1.8s"></i><i style="--c:#FF6BA8;--t:6s;--w:-0.2s"></i><i style="--c:#FF6BA8;--t:4s;--w:-1.2s"></i><i style="--c:#FF6BA8;--t:6s;--w:-6.0s"></i><i style="--c:#FFC861;--t:6s;--w:-3.5s"></i><i style="--c:#FFC861;--t:3s;--w:-4.7s"></i><i style="--c:#FF6BA8;--t:5s;--w:-3.4s"></i><i style="--c:#59D9C8;--t:4s;--w:-5.5s"></i><i style="--c:#FF6BA8;--t:5s;--w:-0.7s"></i><i style="--c:#FFC861;--t:3s;--w:-0.2s"></i><i style="--c:#FFC861;--t:4s;--w:-5.7s"></i><i style="--c:#FF6BA8;--t:3s;--w:-0.0s"></i><i style="--c:#FF6BA8;--t:3s;--w:-1.0s"></i><i style="--c:#FFC861;--t:5s;--w:-1.5s"></i><i style="--c:#FF6BA8;--t:6s;--w:-0.3s"></i><i style="--c:#FFC861;--t:3s;--w:-2.1s"></i><i style="--c:#FFC861;--t:5s;--w:-5.5s"></i><i style="--c:#FFC861;--t:6s;--w:-5.1s"></i><i style="--c:#FF6BA8;--t:5s;--w:-1.4s"></i><i style="--c:#FFC861;--t:3s;--w:-3.4s"></i><i style="--c:#FF6BA8;--t:4s;--w:-1.5s"></i><i style="--c:#59D9C8;--t:4s;--w:-5.2s"></i><i style="--c:#FF6BA8;--t:6s;--w:-4.0s"></i><i style="--c:#FFC861;--t:6s;--w:-0.3s"></i><i style="--c:#59D9C8;--t:4s;--w:-1.7s"></i><i style="--c:#FFC861;--t:6s;--w:-0.3s"></i><i style="--c:#FF6BA8;--t:5s;--w:-4.9s"></i><i style="--c:#FF6BA8;--t:3s;--w:-4.9s"></i><i style="--c:#FFC861;--t:3s;--w:-0.7s"></i><i style="--c:#FF6BA8;--t:3s;--w:-3.0s"></i><i style="--c:#FF6BA8;--t:3s;--w:-3.2s"></i><i style="--c:#FFC861;--t:6s;--w:-2.0s"></i><i style="--c:#FFC861;--t:5s;--w:-0.4s"></i><i style="--c:#59D9C8;--t:6s;--w:-4.1s"></i><i style="--c:#FF6BA8;--t:5s;--w:-2.3s"></i><i style="--c:#59D9C8;--t:4s;--w:-2.1s"></i><i style="--c:#FF6BA8;--t:3s;--w:-0.8s"></i><i style="--c:#FFC861;--t:3s;--w:-4.5s"></i><i style="--c:#FF6BA8;--t:3s;--w:-3.6s"></i><i style="--c:#FFC861;--t:3s;--w:-2.3s"></i><i style="--c:#FF6BA8;--t:6s;--w:-4.0s"></i><i style="--c:#FF6BA8;--t:6s;--w:-0.3s"></i><i style="--c:#59D9C8;--t:6s;--w:-4.8s"></i><i style="--c:#59D9C8;--t:6s;--w:-6.0s"></i><i style="--c:#FF6BA8;--t:6s;--w:-0.1s"></i><i style="--c:#FFC861;--t:4s;--w:-3.4s"></i><i style="--c:#59D9C8;--t:3s;--w:-5.1s"></i><i style="--c:#FF6BA8;--t:4s;--w:-2.7s"></i><i style="--c:#FFC861;--t:3s;--w:-5.9s"></i><i style="--c:#59D9C8;--t:5s;--w:-5.7s"></i><i style="--c:#FFC861;--t:5s;--w:-0.7s"></i><i style="--c:#FF6BA8;--t:3s;--w:-6.0s"></i><i style="--c:#FFC861;--t:6s;--w:-4.2s"></i><i style="--c:#FF6BA8;--t:5s;--w:-3.6s"></i><i style="--c:#FFC861;--t:3s;--w:-5.1s"></i><i style="--c:#FFC861;--t:3s;--w:-3.0s"></i><i style="--c:#FFC861;--t:4s;--w:-4.9s"></i><i style="--c:#FF6BA8;--t:3s;--w:-3.3s"></i><i style="--c:#FF6BA8;--t:3s;--w:-4.2s"></i><i style="--c:#FF6BA8;--t:4s;--w:-5.2s"></i><i style="--c:#FF6BA8;--t:5s;--w:-5.3s"></i><i style="--c:#FF6BA8;--t:3s;--w:-5.4s"></i><i style="--c:#FF6BA8;--t:6s;--w:-5.3s"></i><i style="--c:#59D9C8;--t:5s;--w:-5.1s"></i><i style="--c:#FF6BA8;--t:3s;--w:-4.9s"></i><i style="--c:#FFC861;--t:4s;--w:-0.6s"></i><i style="--c:#FFC861;--t:3s;--w:-5.9s"></i><i style="--c:#FFC861;--t:3s;--w:-3.5s"></i><i style="--c:#59D9C8;--t:4s;--w:-5.2s"></i><i style="--c:#FF6BA8;--t:4s;--w:-1.1s"></i></div></div>
+  <div class="fx"></div>
+  <div class="opening" role="status"></div>
+</div>
+
+<div class="below" id="below">
+<section class="decks"><h2>Places to be at 3AM</h2><p class="lede">One bar or club from each city, picked by Mady. Put one on.</p><div class="g14"><a href="#/lisbon/pink-street"><figure><i style="--ph:url(../core/img/places/pink-street-1.jpg)"></i></figure><div><b>Lisbon</b><span>Pink Street</span><p>Wander through here or Bairro Alto to bar hop.</p></div></a><a href="#/seville/alameda-de-hercules"><figure><i style="--ph:url(../core/img/places/seville-alameda-de-hercules.jpg)"></i></figure><div><b>Seville</b><span>Alameda de Hércules</span><p>The long square locals drink and hang out in at night.</p></div></a></div></section><section class="list14"><h2>Tonight’s cities</h2><p class="run"><a href="#/alicante">Alicante</a> <a href="#/amsterdam">Amsterdam</a> <a href="#/barcelona">Barcelona</a> <a href="#/budapest">Budapest</a> <a href="#/edinburgh">Edinburgh</a> <a href="#/ericeira">Ericeira</a> <a href="#/granada">Granada</a> <a href="#/krakow">Krakow</a> <a href="#/lagos">Lagos</a> <a href="#/lisbon">Lisbon</a> <a href="#/london">London</a> <a href="#/madrid">Madrid</a> <a href="#/malaga">Málaga</a> <a href="#/porto">Porto</a> <a href="#/prague">Prague</a> <a href="#/seville">Seville</a> <a href="#/stockholm">Stockholm</a> <a href="#/toronto">Toronto</a> <a href="#/venice">Venice</a></p></section><section class="how14"><h2>Then what?</h2><ol><li><b>Find your city</b><p>Pink tiles are Mady’s countries. Tap a pin and drop in.</p></li><li><b>Find your people</b><p>Hostels first, then dinner, then the bar with no sign.</p></li><li><b>Find your way home</b><p><a href="plan.html">The planner</a> keeps each day in one part of town.</p></li></ol></section><section class="mady14" id="meet"><figure><img src="../core/img/mady.jpg" alt="Mady" loading="lazy"></figure><div><h2>3AM is Mady’s office hours</h2><p>I have backpacked through 30+ countries, and this map is where I keep the places I would send a friend to. By day I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.</p><div class="acts"><a class="btn" href="work-with-me.html">Work with me</a><a class="btn quiet" href="about.html">More about me</a></div></div></section><p class="cred">Coastlines: Natural Earth. Photos: <a href="https://commons.wikimedia.org/wiki/File:Lisbon_Pink_Street_(24429659302).jpg" target="_blank" rel="noopener">Pink Street</a> by Pedro Ribeiro Simões (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Alameda_de_H%C3%A9rcules_-_March_2011.jpg" target="_blank" rel="noopener">Alameda de Hércules</a> by Michiel1972 (CC BY-SA 3.0).</p>
+</div>
+<footer class="site"></footer>
+<noscript><p style="padding:24px">This map needs JavaScript. You can still read <a href="destinations.html">the list of destinations</a>.</p></noscript>
+
+<script src="../core/js/opening.js"></script>
+<script src="../core/vendor/d3-array.min.js"></script>
+<script src="../core/vendor/d3-geo.min.js"></script>
+<script src="../core/vendor/topojson-client.min.js"></script>
+<script src="../core/vendor/world.js"></script>
+<script src="../core/vendor/maplibre-gl.js"></script>
+<script src="../core/js/lands.js"></script>
+<script src="../core/js/globes.js"></script>
+<script src="../core/js/cities.js"></script>
+<script src="../core/js/theme-kit.js"></script>
+<script src="theme.js"></script>
+<script type="module" src="globe.js"></script>
+<script type="module" src="../core/js/home.js"></script>
+</body>
+</html>

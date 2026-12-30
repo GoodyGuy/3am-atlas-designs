@@ -1,0 +1,93 @@
+<!doctype html>
+<!-- file: Option 1 - Realistic - Earth at 3AM -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Option 1: Earth at 3AM (realistic)</title>
+<style>
+{{font:Hanken|100 900|@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2}}
+:root{--space:#060A14;--ink:#EEF3FF;--soft:#A9B8D6;--lamp:#FFD08A;--dawn:#F28B5B;--air:#7DB2FF;--line:rgba(160,185,235,.22);--vh:900px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--space);color:var(--ink);font:400 18px/1.55 Hanken,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure{margin:0}a{color:inherit}img,canvas{display:block}button,input{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--lamp);outline-offset:4px;border-radius:4px}
+.bar{position:absolute;z-index:5;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;padding:28px 5vw}
+.brand{font-weight:600;font-size:21px;letter-spacing:-.01em;text-decoration:none}
+nav{display:flex;gap:34px;align-items:center;font-size:16px}nav a{text-decoration:none;color:#D5DFF5}nav a:hover{color:#fff}nav .cta{color:var(--lamp)}
+details{display:none}
+.hero{position:relative;height:max(660px,var(--vh));overflow:hidden}
+#earth{position:absolute;inset:0;width:100%;height:100%}
+.grip{position:absolute;border-radius:50%;transform:translate(-50%,-50%);touch-action:none;cursor:grab}.grip:active{cursor:grabbing}
+.names{position:absolute;inset:0;pointer-events:none}
+.names a{position:absolute;left:0;top:0;pointer-events:auto;text-decoration:none;font-weight:500;font-size:15px;line-height:1;white-space:nowrap;color:#fff;text-shadow:0 0 10px #000,0 0 3px #000;padding:9px 9px 9px 15px;margin:0 0 0 -8px;transition:opacity .25s}
+.names a::before{content:"";position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--lamp);box-shadow:0 0 12px 3px rgba(255,190,100,.75)}
+.names a.on{color:var(--lamp);font-size:19px}.names a.l{padding:9px 15px 9px 9px;margin-left:8px}.names a.l::before{left:auto;right:0}
+.names a small{font-weight:400;font-size:13px;color:#D7DEEE;margin-left:6px}.names a:hover{color:var(--lamp)}
+.say{position:absolute;z-index:3;left:5vw;top:calc(var(--vh)*.2);width:min(600px,46vw);pointer-events:none}.say a{pointer-events:auto}
+h1{font-weight:300;font-size:clamp(46px,6.3vw,96px);line-height:.98;letter-spacing:-.045em;text-wrap:balance}
+.say p{margin-top:24px;max-width:26em;font-size:19px;color:#CBD6EE}
+.go{display:flex;gap:26px;align-items:center;margin-top:30px}.btn{display:inline-block;background:var(--lamp);color:#1B1204;font-weight:600;text-decoration:none;padding:15px 26px;border-radius:6px}.btn:hover{background:#FFE0AE}.txt{text-underline-offset:6px;text-decoration-color:var(--lamp);text-decoration-thickness:2px}
+.clock{position:absolute;z-index:4;left:5vw;bottom:44px;width:330px}
+.clock output{display:block;font-weight:300;font-size:30px;letter-spacing:-.02em}.clock label{display:block;font-size:15px;color:var(--soft)}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:30px;background:none;margin:8px 0 0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#22335F 0 22%,var(--dawn) 27%,var(--air) 36% 66%,var(--dawn) 76%,#22335F 82%)}
+input[type=range]::-moz-range-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#22335F 0 22%,var(--dawn) 27%,var(--air) 36% 66%,var(--dawn) 76%,#22335F 82%)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10px;border-radius:50%;background:#FFF3DC;box-shadow:0 0 22px 5px rgba(255,205,130,.65);border:0}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#FFF3DC;box-shadow:0 0 22px 5px rgba(255,205,130,.65);border:0}
+.month{display:grid;grid-template-columns:1fr auto auto;gap:28px;align-items:center;padding:26px 5vw;border-block:1px solid var(--line)}.month b{font-weight:600}.month span{color:var(--soft)}.code{border:1px dashed var(--lamp);color:var(--lamp);border-radius:6px;padding:9px 16px;background:none;cursor:pointer;font-weight:600;letter-spacing:.02em}
+.land{position:relative;margin-top:110px;height:min(720px,54vw);min-height:460px;overflow:hidden}.land img{width:100%;height:100%;object-fit:cover}
+.land::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,8,18,.86),rgba(4,8,18,0) 58%)}
+.land div{position:absolute;z-index:2;left:5vw;right:5vw;bottom:44px;display:flex;justify-content:space-between;align-items:end;gap:40px}
+.lead{padding:120px 5vw 0;max-width:1000px}.lead h2,.mady h2{font-weight:300;font-size:clamp(34px,4.2vw,62px);line-height:1.05;letter-spacing:-.035em;text-wrap:balance}
+.land h3{font-weight:300;font-size:clamp(44px,6vw,88px);letter-spacing:-.04em;line-height:.95}.land p{max-width:25em;color:#DDE5F7}
+.cities{display:grid;grid-template-columns:repeat(12,1fr);gap:64px 28px;padding:64px 5vw 0}
+.cities a{text-decoration:none;display:block}.cities img{width:100%;object-fit:cover;transition:filter .4s}.cities a:hover img{filter:brightness(1.12)}
+.cities h3{font-weight:500;font-size:26px;letter-spacing:-.02em;margin-top:16px;line-height:1.2}.cities p{color:var(--soft);font-size:16.5px;margin-top:3px}
+.a{grid-column:1/8}.a img{aspect-ratio:16/10}.b{grid-column:8/13;margin-top:120px}.b img{aspect-ratio:4/5}.c{grid-column:1/5}.c img{aspect-ratio:4/5}.d{grid-column:5/13}.d img{aspect-ratio:16/9}
+.e{grid-column:1/7}.e img,.f img{aspect-ratio:3/2}.f{grid-column:7/13}
+.all{padding:56px 5vw 0;font-size:20px;line-height:2;color:var(--soft)}.all a{color:var(--ink);text-decoration:none;white-space:nowrap;border-bottom:1px solid var(--line);margin-right:20px}.all a:hover{border-color:var(--lamp);color:var(--lamp)}.all sup{font-size:12px;color:var(--soft);margin-left:3px}
+.mady{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6vw;align-items:center;padding:150px 5vw 130px}.mady img{width:100%;aspect-ratio:1;object-fit:cover}
+.mady p{margin-top:22px;color:#CBD6EE;max-width:33em}
+footer{border-top:1px solid var(--line);padding:44px 5vw 60px;display:grid;grid-template-columns:1fr auto auto;gap:24px 64px;font-size:16px}footer p{color:var(--soft);max-width:26em}footer .r{display:grid;gap:8px}footer a{text-decoration:none}footer a:hover{color:var(--lamp)}.cr{grid-column:1/-1;font-size:13px;color:#7F8FB0;max-width:none!important;line-height:1.7}.cr a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:820px){
+ .bar{padding:20px}.bar nav{display:none}details{display:block;position:relative}summary{list-style:none;padding:9px 16px;border:1px solid var(--line);border-radius:6px;background:rgba(6,10,20,.6);cursor:pointer}summary::-webkit-details-marker{display:none}details[open] div{position:absolute;right:0;top:52px;width:220px;background:#0D1528;border:1px solid var(--line);border-radius:8px;padding:8px;display:grid}details div a{padding:12px 14px;text-decoration:none}
+ .hero{height:max(660px,calc(var(--vh)*.96))}.say{left:20px;right:20px;width:auto;top:92px}h1{font-size:clamp(44px,13.4vw,60px)}.say p{margin-top:14px;font-size:16.5px;max-width:20em}.go{margin-top:18px}.btn{padding:12px 20px}
+ .clock{left:20px;right:20px;width:auto;bottom:18px}.clock output{font-size:24px}.names a{font-size:14px}
+ .month{grid-template-columns:1fr auto;padding:20px;gap:14px}.month>div{grid-column:1/-1}.lead{padding:76px 20px 0}.land{margin-top:44px;height:520px}.land div{left:20px;right:20px;bottom:28px;display:block}.land p{margin-top:12px}
+ .cities{grid-template-columns:1fr 1fr;gap:36px 14px;padding:44px 20px 0}.cities a{grid-column:auto;margin:0}.cities .a,.cities .d{grid-column:1/-1}.cities h3{font-size:21px;margin-top:10px}.cities p{font-size:15px;line-height:1.4}.all{padding:44px 20px 0;font-size:18px}
+ .mady{grid-template-columns:1fr;padding:90px 20px;gap:34px}footer{grid-template-columns:1fr;padding:36px 20px}}
+.spot{position:absolute;z-index:6;right:4vw;top:112px;width:340px;background:rgba(9,15,31,.94);border:1px solid var(--line);border-radius:10px;padding:22px 24px 20px}.spot[hidden]{display:none}.spot h3{font-weight:400;font-size:38px;letter-spacing:-.035em;line-height:1}.spot .bl{color:var(--soft);font-size:16px;margin-top:8px;line-height:1.4}.spot ul{list-style:none;margin:14px 0 0;padding:0}.spot li{border-top:1px solid var(--line);padding:9px 0;font-size:16px;line-height:1.35}.spot li b{font-weight:600;color:var(--lamp);display:block}.spot .go2{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:16px}.spot .om{background:var(--lamp);color:#1B1204;font-weight:600;text-decoration:none;border-radius:6px;padding:10px 15px}.spot .plan{text-underline-offset:5px}.spot .x{position:absolute;right:10px;top:10px;width:36px;height:36px;border:0;background:none;font-size:26px;line-height:1;cursor:pointer;color:var(--soft)}
+@media(max-width:820px){.spot{left:12px;right:12px;top:auto;bottom:12px;width:auto;z-index:7;padding:16px 18px}.spot h3{font-size:30px}.spot li:nth-child(n+3){display:none}}
+</style></head><body>
+<header class="bar"><a class="brand" href="#">The 3AM Atlas</a><nav><a href="#cities">Destinations</a><a href="#">Plan a trip</a><a href="#month">Discounts</a><a href="#mady">About Mady</a><a class="cta" href="#mady">Work with me</a></nav>
+<details><summary>Menu</summary><div><a href="#cities">Destinations</a><a href="#">Plan a trip</a><a href="#month">Discounts</a><a href="#mady">About Mady</a><a href="#mady">Work with me</a></div></details></header>
+<section class="hero"><canvas id="earth"></canvas><div class="grip"></div><div class="names"></div><aside class="spot" hidden></aside>
+ <div class="say"><h1>Spin the world. Steal my trip</h1><p>Every hostel, noodle stall and boat day I would send my best friend to, pinned across 30+ countries.</p><div class="go"><a class="btn" href="#cities">Choose a city</a><a class="txt" href="#">Plan my days</a></div></div>
+ <div class="clock"><output id="t">3:00 am in Lisbon</output><label for="h">Move the sun</label><input id="h" type="range" min="0" max="24" step="0.05" value="3"></div></section>
+<section class="month" id="month"><div><b>Hostel of the month: St Christopher’s Inns.</b> <span>Barcelona, Amsterdam, London and Edinburgh.</span></div><button class="code">INNMR55</button><a class="btn" href="#">Book</a></section>
+<section class="lead" id="cities"><h2>888 places in 19 cities. Start with one of these.</h2></section>
+<a class="land" href="#" style="display:block;text-decoration:none"><img src="{{img:senhora-do-monte-2|1280|64}}" alt="Lisbon at night from the Senhora do Monte viewpoint"><div><h3>Lisbon</h3><p>My second home. 69 places, from the sunset viewpoints to the custard tarts and the karaoke bar.</p></div></a>
+<section class="cities">
+ <a class="a" href="#"><img src="{{img:budapest-hungarian-parliament|900|62|16:10}}" alt="Hungarian Parliament lit up at night"><h3>Budapest</h3><p>44 places. Thermal baths by day, ruin bars by night.</p></a>
+ <a class="b" href="#"><img src="{{img:edinburgh-victoria-street|700|62|4:5}}" alt="Victoria Street, Edinburgh"><h3>Edinburgh</h3><p>55 places, and a street said to have inspired Diagon Alley.</p></a>
+ <a class="c" href="#"><img src="{{img:venice-squero-di-san-trovaso|700|62|4:5}}" alt="The gondola yard at San Trovaso, Venice"><h3>Venice</h3><p>36 places away from the crowds.</p></a>
+ <a class="d" href="#"><img src="{{img:barcelona-barceloneta-beach|900|62|16:9}}" alt="Barceloneta beach at dawn"><h3>Barcelona</h3><p>54 places, from the beach to the bunkers.</p></a>
+ <a class="e" href="#"><img src="{{img:seville-plaza-de-espana|900|60|3:2}}" alt="Plaza de España, Seville"><h3>Seville</h3><p>43 places. Orange trees, tapas and flamenco.</p></a>
+ <a class="f" href="#"><img src="{{img:porto-pinhao-douro-valley|900|60|3:2}}" alt="The Douro valley near Porto"><h3>Porto</h3><p>50 places, plus the valley the wine comes from.</p></a>
+</section>
+<p class="all" id="all"></p>
+<section class="mady" id="mady"><img src="{{img:mady|480|80|1:1}}" alt="Mady"><div><h2>Hi, I’m Mady.</h2><p>I have backpacked through 30+ countries, and this map is where I keep the places I would send a friend to. I live between Toronto and Portugal, and I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.</p><p><a class="btn" href="mailto:madysonmykel@gmail.com">Work with me</a></p></div></section>
+<footer><p>Places Mady has slept, eaten and wandered, pinned on a map you can spin.</p><div class="r"><a href="https://www.instagram.com/madyson_mykel/">@madyson_mykel on Instagram</a><a href="mailto:madysonmykel@gmail.com">madysonmykel@gmail.com</a></div><div class="r"><a href="#">How links work</a><a href="#">Privacy</a></div>
+<p class="cr">Design demo. Earth: NASA Blue Marble and Black Marble. Photos: {{credits:senhora-do-monte-2,budapest-hungarian-parliament,edinburgh-victoria-street,venice-squero-di-san-trovaso,barcelona-barceloneta-beach,seville-plaza-de-espana,porto-pinhao-douro-valley}}.</p></footer>
+<script>{{file:earth.js}}
+{{file:kit.js}}
+const C={{file:cities.json}},N={{file:notes.json}},$=s=>document.querySelector(s),phone=()=>innerWidth<=820;
+document.documentElement.style.setProperty('--vh',innerHeight+'px');
+const cv=$('#earth'),E=makeEarth(cv,{day:'{{img:day.webp}}',night:'{{img:night.webp}}',relief:'{{img:relief.webp}}'},{lon:4,lat:phone()?14:35}),grip=$('.grip'),S=E.s,home=()=>phone()?14:35,spot=$('.spot');
+$('#all').innerHTML='All of them: '+C.map(c=>`<a href="#" data-id="${c.id}">${c.name}<sup>${c.n}</sup></a>`).join(' ');
+const T=turner({grip,s:S,latMin:-35,latMax:62,spin:()=>P.list.some(t=>t.on)?1.4:16});
+const P=pins({box:$('.names'),cities:C,at:E.project,make:c=>`${c.name}<small>${c.n}</small>`,onPick:pick,avoid:()=>[$('.say'),$('.clock'),spot.hidden?null:spot],minZ:.25,dot:4,edge:8});
+function place(){const w=cv.clientWidth,h=cv.clientHeight;if(phone()){S.cx=.44;S.R=Math.max(w*1.08,420);S.cy=($('.say').getBoundingClientRect().bottom-cv.getBoundingClientRect().top+30+S.R)/h}else{S.cx=.66;S.cy=.86;S.R=Math.min(h*.80,w*.52)}grip.style.cssText=`left:${S.cx*100}%;top:${S.cy*100}%;width:${S.R*2}px;height:${S.R*2}px;touch-action:none`;P.measure()}
+function pick(c){intro=null;spot.innerHTML=cityCard(c);spot.hidden=false;P.first(c.id);T.hold(true);T.go(c.lon+(phone()?-4:3),c.lat-(phone()?28:16));cv.scrollIntoView({block:'nearest',behavior:'auto'})}
+spot.addEventListener('click',e=>{e.preventDefault();if(e.target.closest('.x')){spot.hidden=true;P.first(null);T.hold(false);T.go(4,home())}});
+$('#all').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();scrollTo({top:0});pick(C.find(c=>c.id===a.dataset.id))}};
+let hour=3,intro=CALM?null:1;function setHour(h){hour=h;S.sunLon=-15*(h-12);const H=Math.floor(h)%24,m=Math.floor((h%1)*60/5)*5;$('#t').textContent=`${H%12||12}:${String(m).padStart(2,'0')} ${H<12?'am':'pm'} in Lisbon`}
+$('#h').addEventListener('input',e=>{intro=null;setHour(+e.target.value)});addEventListener('resize',place);
+$('.code').onclick=e=>{navigator.clipboard?.writeText('INNMR55').catch(()=>{});e.target.textContent='Copied'};setHour(CALM?3:.4);
+let t0=0;E.ready.then(()=>{place();loop(cv,dt=>{if(intro){t0+=dt;const q=Math.min(1,t0/2600),e=1-(1-q)**3;S.lon=-14+18*e;setHour(.4+2.6*e);$('#h').value=hour;if(T.dragging||q===1)intro=null}else T.step(dt);E.draw();P.update()})});document.fonts?.ready.then(place);
+</script></body></html>

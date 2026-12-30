@@ -28,7 +28,7 @@ export const box = (w, h, d) => new T.BoxGeometry(w, h, d), cyl = (a, b, h, n = 
 export function world(canvas, o, build, opt = {}) {
   const g = TG.raw(canvas, o); let r;
   try { r = new T.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'high-performance' }); } catch (e) { console.warn('3D is not available here, drawing a flat globe instead:', e.message); const q = canvas.cloneNode(); canvas.replaceWith(q); return TG.drawn(q, o, opt.flat || ((x, path, g) => { TG.disc(x, g); x.fillStyle = '#5B8DEF'; x.fill(); path(LANDS.rest); x.fillStyle = '#EDE6D6'; x.fill(); path(LANDS.mine); x.fillStyle = '#FFC93C'; x.fill(); })); }
-  r.outputColorSpace = T.SRGBColorSpace; r.toneMapping = opt.tone ?? T.NoToneMapping; r.setClearColor(0, 0); if (opt.shadow) { r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap; }
+  r.outputColorSpace = T.SRGBColorSpace; r.toneMapping = opt.tone ?? T.NoToneMapping; r.setClearColor(0, 0); if (opt.shadow) { r.shadowMap.enabled = true; r.shadowMap.type = T.PCFShadowMap; }
   const scene = new T.Scene(), cam = new T.OrthographicCamera(0, 1, 0, -1, -10, 10), planet = new T.Group(), stage = new T.Group(); scene.add(planet, stage);
   const phone = innerWidth < 1000; let q = Math.min(devicePixelRatio || 1, phone ? 2 : 1.75), slow = 0, last = 0, t = 0;
   const s = { T, r, scene, cam, planet, stage, g, phone, calm: matchMedia('(prefers-reduced-motion: reduce)').matches }; const parts = build(s) || {};
@@ -44,4 +44,19 @@ export function world(canvas, o, build, opt = {}) {
       planet.position.set(this.cx * this.W, -this.cy * this.H, 0); planet.scale.setScalar(R); stage.position.copy(planet.position); stage.scale.setScalar(R); stage.visible = !this.lite;
       parts.frame?.(dt, t, this); r.render(scene, cam); parts.after?.(this); } });
   g.resize(); return g;
+}
+
+// Low-poly ground: height(lon, lat, v, land) and colour(lon, lat, height, n, corners on land) decide how it looks.
+const HILLS = [[9, 46.4, 5, 1], [13, 47, 4, .9], [0, 42.7, 3.4, .8], [24, 47, 4, .7], [14, 64, 7, .8], [-4, 32, 5, .8], [43, 42.8, 5, 1], [59, 60, 6, .7], [85, 30, 12, 1.5], [75, 36, 8, 1.3], [-112, 45, 10, 1.1], [-120, 55, 8, 1], [-70, -18, 8, 1.2], [-71, -34, 6, 1.1], [38, 8, 6, .8], [-42, 72, 12, .8], [20, 42, 3, .6], [138, 36, 3, .7], [100, 50, 9, .7]];
+export const hill = (lon, lat) => HILLS.reduce((s, [a, b, r, h]) => { const d = d3.geoDistance([lon, lat], [a, b]) / RAD / r; return d < 2.4 ? s + h * Math.exp(-d * d * 1.6) : s; }, 0);
+export const jag = v => .35 + .95 * Math.abs(Math.sin(v.x * 61 + v.y * 37) * Math.cos(v.z * 53 - v.y * 29));
+export function terrain(L, detail, height, colour, mat = {}) {
+  const geo = new T.IcosahedronGeometry(1, detail).toNonIndexed(), p = geo.attributes.position, col = new Float32Array(p.count * 3), v = new T.Vector3(), c = new T.Color(), mid = new T.Vector3(), ll = v => [Math.atan2(v.x, v.z) / RAD, Math.asin(clamp(v.y, -1, 1)) / RAD];
+  for (let i = 0; i < p.count; i += 3) { let land = 0, high = 0; mid.set(0, 0, 0); for (let j = 0; j < 3; j++) { v.fromBufferAttribute(p, i + j).normalize(); mid.add(v); const [lo, la] = ll(v), k = L.at(lo, la), h = height(lo, la, v, k); land += k > 0; high = Math.max(high, h); v.multiplyScalar(1 + h); p.setXYZ(i + j, v.x, v.y, v.z); } mid.normalize(); const [lo, la] = ll(mid); c.set(colour(lo, la, high, rnd(), land)); for (let j = 0; j < 3; j++) col.set([c.r, c.g, c.b], (i + j) * 3); }
+  geo.setAttribute('color', new T.BufferAttribute(col, 3)); geo.deleteAttribute('uv'); geo.computeVertexNormals(); const m = new T.Mesh(geo, new T.MeshStandardMaterial({ vertexColors: true, roughness: .6, flatShading: true, ...mat })); m.receiveShadow = true; return m;
+}
+// Many copies of one model, scattered where ok(lon, lat) says so.
+export function scatter(geometry, material, n, ok, put, tries = 12000) {
+  const spots = []; for (let i = 0; i < tries && spots.length < n; i++) { const lat = Math.asin(rnd() * 1.7 - .8) / RAD, lon = rnd() * 360 - 180; if (ok(lon, lat)) spots.push([lon, lat, rnd()]); }
+  const m = new T.InstancedMesh(geometry, material, spots.length), d = new T.Object3D(); spots.forEach((s, i) => { put(d, ...s, i); d.updateMatrix(); m.setMatrixAt(i, d.matrix); }); m.castShadow = true; m.spots = spots; return m;
 }

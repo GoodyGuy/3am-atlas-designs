@@ -218,6 +218,9 @@ html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city
 .card-open .mapctl { right: calc(var(--gut) + 416px); }
 .mapctl button { height: 44px; min-width: 44px; padding: 0 12px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--panel); box-shadow: var(--edge), var(--lift); font: 600 14px var(--body); }
 .mapctl button:hover { background: var(--panel-2); }
+.mapctl [data-act="tilt"] b { font: 800 15px/1 var(--body); }
+.mapctl [data-act="tilt"][aria-pressed="true"] { background: var(--sun); color: var(--sun-ink); }
+.app:not(.tilted) .mapctl [data-act="left"], .app:not(.tilted) .mapctl [data-act="right"], .state-area .mapctl [data-act="tilt"] { display: none; }
 .attrib { position: absolute; z-index: 5; left: calc(var(--gut) + 396px); bottom: 26px; padding: 4px 10px; border-radius: 99px; background: rgba(228, 255, 243, .85); color: var(--panel-soft); font: 600 11.5px var(--body); opacity: 0; transition: opacity .3s; }
 .attrib a { color: inherit; }
 .state-city .attrib { opacity: 1; }
@@ -361,7 +364,7 @@ html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city
 @keyframes orbit { from { transform: rotate(-112deg); } 82%, to { transform: rotate(140deg); } }
 @keyframes swap-sm { from { opacity: .35; } }
 @media (max-width: 999px) and (pointer: coarse) { .mapctl [data-act="in"], .mapctl [data-act="out"] { display: none; } }
-@media (max-width: 999px) and (max-height: 700px) { .hero p { display: none; } }
+@media (max-width: 999px) and (max-height: 700px) { .hero p { display: none; } .app .mapctl [data-act="left"], .app .mapctl [data-act="right"] { display: none; } }
 /* a phone held on its side: headline left, globe right */
 @media (max-width: 999px) and (max-height: 519px) and (orientation: landscape) {
   .hero { right: auto; width: 46%; top: 66px; }
@@ -372,6 +375,14 @@ html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city
   .more { display: none; }
   .card { max-height: 86%; }
 }
+
+/* shown when a weak connection makes someone wait (home.js, say) */
+.opening { position: absolute; z-index: 20; left: 50%; top: 46%; transform: translate(-50%, 10px); display: flex; align-items: center; gap: 12px; width: max-content; max-width: calc(100% - 32px); padding: 13px 22px 13px 18px; border-radius: 99px; background: var(--panel); color: var(--ink); box-shadow: var(--edge), var(--lift); font: 700 16px/1.35 var(--body); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, transform .25s, visibility 0s .2s; }
+.opening.on { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition-delay: 0s; }
+.opening::before { content: ""; flex: none; width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--sun); border-right-color: transparent; animation: opening .8s linear infinite; }
+.opening.plain::before { display: none; }
+.opening.plain { padding: 13px 22px; border-radius: 18px; text-align: center; }
+@keyframes opening { to { transform: rotate(360deg); } }
 
 /* What is not on screen cannot be reached with the Tab key either. */
 .citybar, .mapctl, .attrib, .side, .card, .state-world #citymap { visibility: hidden; }

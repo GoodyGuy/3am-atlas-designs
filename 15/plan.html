@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option 15: Plan a trip | The 3AM Atlas</title>
+<meta name="description" content="Pick a city and how many days you have. Get a day-by-day plan built from Mady's pins, and email it to yourself.">
+<meta name="theme-color" content="#FF9E8A">
+<link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../core/css/base.css">
+<link rel="stylesheet" href="../core/css/scene.css">
+<link rel="stylesheet" href="../core/css/pages.css">
+<link rel="stylesheet" href="../core/css/adapter.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t15">
+<div class="page-top wide">
+  <header class="site"></header>
+  <div class="lead">
+    <h1>Plan a trip</h1>
+    <p>Tell me the city and how long you have. I will line up the days so each one stays in one part of town.</p>
+  </div>
+  <div class="strip hills"></div>
+</div>
+
+<main class="page wide">
+  <form class="controls panel" id="controls" aria-label="Trip settings">
+    <div class="ctl"><label for="c-city">City</label><select class="field" id="c-city" name="city"></select></div>
+    <div class="ctl"><span class="lbl" id="l-days">How long</span>
+      <div class="stepper" role="group" aria-labelledby="l-days"><button type="button" id="d-less" aria-label="One day less"></button><output id="d-out" aria-live="polite">2 days</output><button type="button" id="d-more" aria-label="One day more"></button></div></div>
+    <div class="ctl"><span class="lbl" id="l-pace">Pace</span><div class="seg" id="c-pace" role="radiogroup" aria-labelledby="l-pace"></div></div>
+    <div class="ctl"><span class="lbl" id="l-kinds">Include</span><div class="seg" id="c-kinds" role="group" aria-labelledby="l-kinds"></div></div>
+    <div class="ctl"><label for="c-stay">Staying at</label><select class="field" id="c-stay"></select></div>
+  </form>
+
+  <div class="planwrap">
+    <div>
+      <div class="planhead"><h2 id="plan-title">Your plan</h2>
+        <div class="acts"><button class="btn quiet" type="button" id="shuffle">Shuffle</button><a class="btn" href="#send">Email it to me</a></div></div>
+      <p class="plannote" id="plan-note"></p>
+      <div id="plan" aria-live="polite"></div>
+
+      <form class="send panel" id="send" novalidate>
+        <h2>Send this plan to your inbox</h2>
+        <p class="sub">Addresses, coordinates, map links and booking links for every stop, in one email.</p>
+        <div class="row">
+          <label class="f">Your name<input class="field" name="name" autocomplete="given-name" required maxlength="80" placeholder="Alex"></label>
+          <label class="f">Your email<input class="field" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="alex@email.com"></label>
+        </div>
+        <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="opt"><input type="checkbox" name="optIn" required><span>Yes, email me this plan. Mady may also email me when she adds new cities. I can ask to be removed any time.</span></label>
+        <div class="go"><button class="btn" type="submit" id="send-btn" disabled aria-describedby="send-hint">Email me this plan</button><span class="hint" id="send-hint">Tick the box to turn the button on.</span></div>
+        <p class="fine">Your name and email are passed to Mady so she can write to you about new cities. <a href="privacy.html">Privacy</a></p>
+        <div class="status" id="send-status" role="status"></div>
+      </form>
+    </div>
+    <aside class="planmap panel" aria-label="Map of your plan"><div id="pmap"></div>
+      <div class="cap">Lines join the stops in order. They are not walking directions. &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></div></aside>
+  </div>
+</main>
+<footer class="site"></footer>
+
+<script src="../core/vendor/maplibre-gl.js"></script>
+<script src="../core/js/theme-kit.js"></script>
+<script src="theme.js"></script>
+<script type="module" src="../core/js/plan.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="home">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option 15: The 3AM Atlas | Mady's travel map</title>
+<meta name="description" content="Spin the globe, pick a city, and see every hostel, restaurant and day trip Mady recommends, pinned on a map you can explore.">
+<meta name="theme-color" content="#FF9E8A">
+<link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../core/css/base.css">
+<link rel="stylesheet" href="../core/css/scene.css">
+<link rel="stylesheet" href="../core/css/home.css">
+<link rel="stylesheet" href="../core/css/adapter.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t15">
+<div id="app" class="app state-world">
+  <div class="sky"></div>
+  <canvas id="globe" aria-label="A globe you can drag to spin. City pins open that city's map." role="img"></canvas>
+  <div class="grip" aria-hidden="true"></div>
+  <div class="orbit" aria-hidden="true"></div>
+  <div id="citymap" aria-label="Street map"></div>
+  <div class="hills"></div>
+  <div class="markers"></div>
+
+  <header class="top"></header>
+
+  <main class="hero">
+    <button class="who" type="button" data-to="meet"><img src="../core/img/mady.jpg" alt="" width="46" height="46"><span><b>Hi, I’m Mady</b><small>This is my travel map</small></span></button>
+    <h1></h1>
+    <p></p>
+    <div class="picker" id="pick-hero"></div>
+  </main>
+  <div class="citybar"><div class="picker" id="pick-city"></div></div>
+
+  <div class="legend" aria-label="Pin colours"></div>
+  <div class="hint">Drag to spin. Click a pin to zoom in.</div>
+  <button class="more" type="button" data-to="meet">Meet Mady</button>
+
+  <aside class="side panel" aria-label="Places in this city"></aside>
+  <article class="card panel" aria-live="polite"></article>
+  <div class="areabar"><span><b></b><small>Pick a city to land</small></span><button class="btn" type="button">Back to the globe</button></div>
+  <div class="mapctl"></div>
+  <div class="attrib"><span class="pre">Map data </span>&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a></div>
+<div class="hud15"><button class="st" type="button" data-k="left" aria-label="Steer left"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(180deg)"><path fill="currentColor" d="M4 13h9v5l8-7-8-7v5H4z"/></svg></button><div class="dash" role="status"><i class="dial" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#FF4F5E" d="M12 1l7 13h-14z"/><path fill="#3B1238" d="M12 23l-4.6-9h9.2z"/></svg></i><span><b>Taking off</b><small>Steer or sit back</small></span><button class="land" type="button">Land</button></div><button class="st" type="button" data-k="right" aria-label="Steer right"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(0deg)"><path fill="currentColor" d="M4 13h9v5l8-7-8-7v5H4z"/></svg></button></div><div class="stamps" aria-live="polite"></div>
+  <div class="fx"></div>
+  <div class="opening" role="status"></div>
+</div>
+
+<div class="below" id="below">
+<section class="school"><h2>Flight school takes ten seconds</h2><ol><li><div class="keys"><i>←</i><i>→</i><i class="r">↑</i></div><b>Steer</b><p>Arrow keys, the yellow buttons, or drag on the sky. Up is faster. Let go and the autopilot takes over.</p></li><li><div class="keys"><i class="g">Land</i></div><b>Land</b><p>The compass points at the closest city. Press Land and you are in its streets.</p></li><li><div class="keys"><i>1</i><i>2</i><i>3</i></div><b>Look around</b><p>Every pin is a place Mady would send a friend. <a href="plan.html">The planner</a> turns them into days.</p></li></ol></section><section class="log15"><h2>Ten good hops</h2><ol><li><a href="#/lisbon"><b>Toronto</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>Lisbon</b><span>5,730 km</span></a></li><li><a href="#/porto"><b>Lisbon</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>Porto</b><span>270 km</span></a></li><li><a href="#/madrid"><b>Porto</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>Madrid</b><span>420 km</span></a></li><li><a href="#/seville"><b>Madrid</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>Seville</b><span>390 km</span></a></li><li><a href="#/venice"><b>Barcelona</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>Venice</b><span>940 km</span></a></li><li><a href="#/budapest"><b>Venice</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>Budapest</b><span>560 km</span></a></li><li><a href="#/krakow"><b>Budapest</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>Krakow</b><span>290 km</span></a></li><li><a href="#/prague"><b>Krakow</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>Prague</b><span>390 km</span></a></li><li><a href="#/stockholm"><b>Amsterdam</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>Stockholm</b><span>1,130 km</span></a></li><li><a href="#/london"><b>Edinburgh</b><svg viewBox="0 0 140 34" aria-hidden="true"><path d="M2 17h84" stroke="#3B1238" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><path d="M96 17l-6-9h5l8 7h22q10 0 10 2t-10 2h-22l-8 7h-5z" fill="#FF4F5E" stroke="#3B1238" stroke-width="3" stroke-linejoin="round"/></svg><b>London</b><span>530 km</span></a></li></ol></section><section class="fields"><h2>Cleared for landing</h2><div><a href="#/alicante">Alicante</a><a href="#/amsterdam">Amsterdam</a><a href="#/barcelona">Barcelona</a><a href="#/budapest">Budapest</a><a href="#/edinburgh">Edinburgh</a><a href="#/ericeira">Ericeira</a><a href="#/granada">Granada</a><a href="#/krakow">Krakow</a><a href="#/lagos">Lagos</a><a href="#/lisbon">Lisbon</a><a href="#/london">London</a><a href="#/madrid">Madrid</a><a href="#/malaga">Málaga</a><a href="#/porto">Porto</a><a href="#/prague">Prague</a><a href="#/seville">Seville</a><a href="#/stockholm">Stockholm</a><a href="#/toronto">Toronto</a><a href="#/venice">Venice</a></div></section><section class="mady15" id="meet"><img src="../core/img/mady.jpg" alt="Mady" loading="lazy"><div><h2>Mady went there first</h2><p>I have backpacked through 30+ countries, and this map is where I keep the places I would send a friend to. By day I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.</p><div class="acts"><a class="btn" href="work-with-me.html">Work with me</a><a class="btn quiet" href="about.html">More about me</a></div></div></section><p class="cred">Distances are straight lines between the cities. Coastlines: Natural Earth.</p>
+</div>
+<footer class="site"></footer>
+<noscript><p style="padding:24px">This map needs JavaScript. You can still read <a href="destinations.html">the list of destinations</a>.</p></noscript>
+
+<script src="../core/js/opening.js"></script>
+<script src="../core/vendor/d3-array.min.js"></script>
+<script src="../core/vendor/d3-geo.min.js"></script>
+<script src="../core/vendor/topojson-client.min.js"></script>
+<script src="../core/vendor/world.js"></script>
+<script src="../core/vendor/maplibre-gl.js"></script>
+<script src="../core/js/lands.js"></script>
+<script src="../core/js/globes.js"></script>
+<script src="../core/js/cities.js"></script>
+<script src="../core/js/theme-kit.js"></script>
+<script src="theme.js"></script>
+<script type="module" src="globe.js"></script>
+<script type="module" src="../core/js/home.js"></script>
+</body>
+</html>

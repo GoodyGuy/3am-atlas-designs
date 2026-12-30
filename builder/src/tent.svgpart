@@ -1,0 +1,9 @@
+<ellipse cx="8" cy="0" rx="118" ry="7" fill="#1B0F52" opacity=".35"/>
+  <path d="M-28-104-118-1M72-97 132-1" stroke="#CFC2FF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-28-104 68-97Q86-44 116 0H42z" fill="#D9306C"/><path d="M-28-104 68-97l4 13-94-4z" fill="#FF7FAE"/>
+  <path d="M-28-104Q-52-46-94 0H42Q0-48-28-104z" fill="#FF4F8B"/>
+  <path d="M-28-82Q-42-38-62 0H12Q-14-38-28-82z" fill="#FFC93C"/><path d="M-28-82Q-34-38-30 0H12Q-14-38-28-82z" fill="#FFE08A"/>
+  <path d="M-28-82Q-42-38-62 0h-14Q-46-40-28-82z" fill="#B8235A"/><path d="M-28-82Q-14-38 12 0H27Q-8-40-28-82z" fill="#B8235A"/>
+  <path d="M-40 0v-9q0-7 9-7t9 7v9z" fill="#7A4BE0"/><path d="M-36-12h10" stroke="#CFC2FF" stroke-width="2.500" stroke-linecap="round"/>
+  <path d="M-28-103v-24" stroke="#F5F0FF" stroke-width="3" stroke-linecap="round"/><path class="flag" d="M-27-126 0-119-27-111z" fill="#5BE7F5"/>
+  <circle cx="82" cy="-34" r="4" fill="#FF7FAE"/><path d="M52-60h30M58-52h18" stroke="#FF7FAE" stroke-width="3" stroke-linecap="round" opacity=".7"/>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="home">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option 9: The 3AM Atlas | Mady's travel map</title>
+<meta name="description" content="Spin the globe, pick a city, and see every hostel, restaurant and day trip Mady recommends, pinned on a map you can explore.">
+<meta name="theme-color" content="#CDBDFF">
+<link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../core/css/base.css">
+<link rel="stylesheet" href="../core/css/scene.css">
+<link rel="stylesheet" href="../core/css/home.css">
+<link rel="stylesheet" href="../core/css/adapter.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t9">
+<div id="app" class="app state-world">
+  <div class="sky"></div>
+  <canvas id="globe" aria-label="A globe you can drag to spin. City pins open that city's map." role="img"></canvas>
+  <div class="grip" aria-hidden="true"></div>
+  <div class="orbit" aria-hidden="true"></div>
+  <div id="citymap" aria-label="Street map"></div>
+  <div class="hills"></div>
+  <div class="markers"></div>
+
+  <header class="top"></header>
+
+  <main class="hero">
+    <button class="who" type="button" data-to="meet"><img src="../core/img/mady.jpg" alt="" width="46" height="46"><span><b>Hi, I’m Mady</b><small>This is my travel map</small></span></button>
+    <h1></h1>
+    <p></p>
+    <div class="picker" id="pick-hero"></div>
+  </main>
+  <div class="citybar"><div class="picker" id="pick-city"></div></div>
+
+  <div class="legend" aria-label="Pin colours"></div>
+  <div class="hint">Drag to spin. Click a pin to zoom in.</div>
+  <button class="more" type="button" data-to="meet">Meet Mady</button>
+
+  <aside class="side panel" aria-label="Places in this city"></aside>
+  <article class="card panel" aria-live="polite"></article>
+  <div class="areabar"><span><b></b><small>Pick a city to land</small></span><button class="btn" type="button">Back to the globe</button></div>
+  <div class="mapctl"></div>
+  <div class="attrib"><span class="pre">Map data </span>&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a></div>
+  <div class="fx"></div>
+  <div class="opening" role="status"></div>
+</div>
+
+<div class="below" id="below">
+<section class="box9"><h2>Pick a toy, land in its city</h2><div class="row9"><a href="#/alicante"><img src="toy-alicante.webp" alt="Toy of Alicante" loading="lazy" width="400" height="360"><b>Alicante</b><span>Spain</span></a><a href="#/amsterdam"><img src="toy-amsterdam.webp" alt="Toy of Amsterdam" loading="lazy" width="400" height="360"><b>Amsterdam</b><span>Netherlands</span></a><a href="#/barcelona"><img src="toy-barcelona.webp" alt="Toy of Barcelona" loading="lazy" width="400" height="360"><b>Barcelona</b><span>Spain</span></a><a href="#/budapest"><img src="toy-budapest.webp" alt="Toy of Budapest" loading="lazy" width="400" height="360"><b>Budapest</b><span>Hungary</span></a><a href="#/edinburgh"><img src="toy-edinburgh.webp" alt="Toy of Edinburgh" loading="lazy" width="400" height="360"><b>Edinburgh</b><span>United Kingdom</span></a><a href="#/ericeira"><img src="toy-ericeira.webp" alt="Toy of Ericeira" loading="lazy" width="400" height="360"><b>Ericeira</b><span>Portugal</span></a><a href="#/granada"><img src="toy-granada.webp" alt="Toy of Granada" loading="lazy" width="400" height="360"><b>Granada</b><span>Spain</span></a><a href="#/krakow"><img src="toy-krakow.webp" alt="Toy of Krakow" loading="lazy" width="400" height="360"><b>Krakow</b><span>Poland</span></a><a href="#/lagos"><img src="toy-lagos.webp" alt="Toy of Lagos" loading="lazy" width="400" height="360"><b>Lagos</b><span>Portugal</span></a><a href="#/lisbon"><img src="toy-lisbon.webp" alt="Toy of Lisbon" loading="lazy" width="400" height="360"><b>Lisbon</b><span>Portugal</span></a><a href="#/london"><img src="toy-london.webp" alt="Toy of London" loading="lazy" width="400" height="360"><b>London</b><span>United Kingdom</span></a><a href="#/madrid"><img src="toy-madrid.webp" alt="Toy of Madrid" loading="lazy" width="400" height="360"><b>Madrid</b><span>Spain</span></a><a href="#/malaga"><img src="toy-malaga.webp" alt="Toy of Málaga" loading="lazy" width="400" height="360"><b>Málaga</b><span>Spain</span></a><a href="#/porto"><img src="toy-porto.webp" alt="Toy of Porto" loading="lazy" width="400" height="360"><b>Porto</b><span>Portugal</span></a><a href="#/prague"><img src="toy-prague.webp" alt="Toy of Prague" loading="lazy" width="400" height="360"><b>Prague</b><span>Czechia</span></a><a href="#/seville"><img src="toy-seville.webp" alt="Toy of Seville" loading="lazy" width="400" height="360"><b>Seville</b><span>Spain</span></a><a href="#/stockholm"><img src="toy-stockholm.webp" alt="Toy of Stockholm" loading="lazy" width="400" height="360"><b>Stockholm</b><span>Sweden</span></a><a href="#/toronto"><img src="toy-toronto.webp" alt="Toy of Toronto" loading="lazy" width="400" height="360"><b>Toronto</b><span>Canada</span></a><a href="#/venice"><img src="toy-venice.webp" alt="Toy of Venice" loading="lazy" width="400" height="360"><b>Venice</b><span>Italy</span></a></div></section><section class="rules9"><h2>How to play</h2><ol><li><img src="toy-xworld.webp" alt="" loading="lazy" width="400" height="360"><b>Spin it</b><span>Drag the planet, or give it a poke and watch the trees wobble.</span></li><li><img src="toy-xplane.webp" alt="" loading="lazy" width="400" height="360"><b>Land</b><span>Tap a toy. You drop straight into the streets, with every place already marked.</span></li><li><img src="toy-xcase.webp" alt="" loading="lazy" width="400" height="360"><b>Take it with you</b><span>Say how many days you have and <a href="plan.html">the planner</a> lines them up.</span></li></ol></section><section class="mady9" id="meet"><div><h2>Hi, I’m Mady. It’s my planet, you can play with it</h2><p>I have backpacked through 30+ countries, and this map is where I keep the places I would send a friend to. By day I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.</p><div class="acts"><a class="btn" href="about.html">More about me</a><a class="btn quiet" href="work-with-me.html">Work with me</a></div></div><img src="../core/img/mady.jpg" alt="Mady" loading="lazy"></section><p class="cred">Every toy is modelled for this site. Coastlines: Natural Earth.</p>
+</div>
+<footer class="site"></footer>
+<noscript><p style="padding:24px">This map needs JavaScript. You can still read <a href="destinations.html">the list of destinations</a>.</p></noscript>
+
+<script src="../core/js/opening.js"></script>
+<script src="../core/vendor/d3-array.min.js"></script>
+<script src="../core/vendor/d3-geo.min.js"></script>
+<script src="../core/vendor/topojson-client.min.js"></script>
+<script src="../core/vendor/world.js"></script>
+<script src="../core/vendor/maplibre-gl.js"></script>
+<script src="../core/js/lands.js"></script>
+<script src="../core/js/globes.js"></script>
+<script src="../core/js/cities.js"></script>
+<script src="../core/js/theme-kit.js"></script>
+<script src="theme.js"></script>
+<script type="module" src="globe.js"></script>
+<script type="module" src="street.js"></script>
+<script type="module" src="../core/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+/* Colours the real site has written out by hand, handed over to the theme's own tokens. */
+body { background: var(--night); }
+.app { background: var(--sky); }
+.page-top { background: var(--sky); }
+.page-top .lead p, .prose p, .prose li { color: var(--ink-soft); }
+footer.site { border-top-color: var(--line); background: var(--foot, var(--night)); }
+.foot-in .small, .foot-in .small a { color: var(--panel-soft); }
+.pick { background: var(--panel); }
+.pick-code:hover, .pick-city:hover { background: var(--chip); }
+.pole .ln path { stroke: var(--stem, #fff); }
+.marker:hover .lbl { background: var(--sun); filter: brightness(1.06); }
+.who img { border-color: var(--sun); }
+.page-top::after { background: var(--night); }
+.hills, .orbit { pointer-events: none; }
+.hero h1 { white-space: normal; }
+.attrib { background: var(--panel); color: var(--panel-soft); box-shadow: var(--edge); }
+.attrib a { color: inherit; }
+.areabar .btn, .btn, .btn.sun { color: var(--on, #fff); }
+.btn.sun { color: var(--sun-ink); }
+.btn.quiet { color: var(--chip-ink); }
+.hint { color: var(--hint, var(--panel-soft)); }
+@media (max-width: 999px) { .pick-act .pick-city { align-self: start; min-height: 0; } }
+footer.site .small, footer.site .small a { color: var(--ink-soft); }

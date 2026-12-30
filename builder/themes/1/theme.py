@@ -1,0 +1,10 @@
+import sys; sys.path.insert(0,D+'themes'); from lib import *
+COLOR='#060A14'; LANDS=False
+APP='''  <div class="clock"><output id="t">3:00 am in Lisbon</output><label for="h">Move the sun</label><input id="h" type="range" min="0" max="24" step="0.05" value="3"></div>'''
+def big(cls,id,k,txt): return f'<a class="{cls}" href="#/{id}">{pic(k)}<h3>{by[id]["name"]}</h3><p>{txt}</p></a>'
+BELOW='''<section class="lead1"><h2>Somewhere is always awake. Start with one of these.</h2></section>
+<a class="land1" href="#/lisbon">'''+pic('senhora-do-monte-2')+'''<div><h3>Lisbon</h3><p>My second home, from the sunset viewpoints to the custard tarts and the karaoke bar.</p></div></a>
+<section class="cities1">'''+big('a','budapest','budapest-hungarian-parliament','Thermal baths by day, ruin bars by night.')+big('b','edinburgh','edinburgh-victoria-street','One street is said to have inspired Diagon Alley.')+big('c','venice','venice-squero-di-san-trovaso','Canals away from the crowds.')+big('d','barcelona','barcelona-barceloneta-beach','From the beach to the bunkers.')+big('e','seville','seville-plaza-de-espana','Orange trees, tapas and flamenco.')+big('ff','porto','porto-pinhao-douro-valley','Plus the valley the wine comes from.')+'''</section>
+<p class="all1">Or fly straight to: '''+' '.join(f'<a href="#/{c["id"]}">{c["name"]}</a>' for c in C)+'''</p>
+<section class="mady1" id="meet"><img src="../core/img/mady.jpg" alt="Mady" loading="lazy"><div><h2>Hi, I’m Mady.</h2><p>I have backpacked through 30+ countries, and this map is where I keep the places I would send a friend to. I live between Toronto and Portugal, and I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.</p><div class="acts"><a class="btn" href="about.html">More about me</a><a class="btn quiet" href="work-with-me.html">Work with me</a></div></div></section>
+<p class="cred">Earth: NASA Blue Marble and Black Marble. Photos: '''+credits(['senhora-do-monte-2','budapest-hungarian-parliament','edinburgh-victoria-street','venice-squero-di-san-trovaso','barcelona-barceloneta-beach','seville-plaza-de-espana','porto-pinhao-douro-valley'])+'.</p>'
