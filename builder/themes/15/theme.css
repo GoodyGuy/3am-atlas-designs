@@ -18,3 +18,4 @@ html{font-synthesis:none}h1,h2,h3,.city-name,.brand,.pv,.who b,.pick b,.card h2,
 @media(min-width:1000px) and (max-height:760px){.hero .who{display:none}.hero h1{font-size:min(4.4vw,9.6vh)}.hero p{font-size:16px;margin-top:10px}.hero .picker{margin-top:14px}}
 @media(min-width:1000px) and (max-width:1180px){.dash b{min-width:0}.dash small{min-width:7.6em}}
 @media(prefers-reduced-motion:reduce){.dash.close .land,.stamps span{animation:none}}
+@media(min-width:1000px) and (max-width:1240px) and (max-height:830px){.hero .who{display:none}.hero h1{font-size:40px}.hero p{font-size:16px}}

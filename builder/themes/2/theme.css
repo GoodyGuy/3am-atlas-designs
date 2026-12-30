@@ -32,3 +32,4 @@ footer.site{color:#EDE9FF;border-top:0}footer.site .foot-in p,footer.site .small
 @media(max-width:999px){.mk2 svg{width:50px}.marker:has(.mk2) .lbl{font-size:12.5px;padding:3px 8px}}
 .marker:hover,.marker:focus-visible{z-index:9999!important}
 @media(min-width:1000px) and (max-height:760px){.state-world .pick{top:max(40vh,304px)}}
+@media(min-width:1000px) and (max-width:1240px){.state-world .pick{top:auto;bottom:84px}}

@@ -21,3 +21,18 @@ footer.site { border-top-color: var(--line); background: var(--foot, var(--night
 .hint { color: var(--hint, var(--panel-soft)); }
 @media (max-width: 999px) { .pick-act .pick-city { align-self: start; min-height: 0; } }
 footer.site .small, footer.site .small a { color: var(--ink-soft); }
+/* narrow laptops: the deal stacks up and the menu gets a little smaller, so both keep inside the screen */
+@media (min-width: 1000px) and (max-width: 1240px) {
+  .state-world .pick .pick-in { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .state-world .pick .pick-in > * { max-width: 100%; flex-wrap: wrap; }
+  .state-world .pick .pick-txt span { white-space: normal; }
+  .state-world .pick-act { gap: 6px; }
+  .state-world .pick-act button, .state-world .pick-go { padding: 0 10px; font-size: 12.5px; }
+  .state-world .pick-code .ic { display: none; }
+}
+@media (min-width: 1000px) and (max-width: 1180px) {
+  body[class] .top nav, body[class] header.site nav { font-size: 14px; gap: 11px; }
+  body[class] .top nav a.cta, body[class] header.site nav a.cta { padding-left: 13px; padding-right: 13px; }
+  body[class] .brand { font-size: 19px; }
+  body[class] .brand .logo { width: 34px; height: 34px; }
+}
