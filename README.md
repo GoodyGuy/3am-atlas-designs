@@ -10,7 +10,7 @@ All options: https://goodyguy.github.io/3am-atlas-designs/
 6. **The poster wall** (illustrated): https://goodyguy.github.io/3am-atlas-designs/6/
 7. **The magazine** (editorial): https://goodyguy.github.io/3am-atlas-designs/7/
 8. **Pixel quest** (game): https://goodyguy.github.io/3am-atlas-designs/8/
-9. **The toy planet** (3d toys): https://goodyguy.github.io/3am-atlas-designs/9/
+9. **The 3D planet** (3d landmarks): https://goodyguy.github.io/3am-atlas-designs/9/
 10. **The world in dots** (3d, bold): https://goodyguy.github.io/3am-atlas-designs/10/
 11. **The snow globe** (3d, cosy): https://goodyguy.github.io/3am-atlas-designs/11/
 12. **The window seat** (3d and illustrated): https://goodyguy.github.io/3am-atlas-designs/12/

@@ -3,6 +3,7 @@ import { initPage, loadCity, saved, icon, esc } from './site.js';
 import { CAT, googleMapsUrl } from './ui.js';
 import { dressPage } from './decor.js';
 import { buildMapStyle } from './mapstyle.js';
+import { dress } from './mapskin.js';
 import { PACES, KINDS, DAY_COLORS, MAX_DAYS, buildPlan, scheduleDay, swapStop, removeStop, encodePlan, decodePlan, dayRouteUrl } from './itinerary-core.js';
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -34,7 +35,7 @@ let map = null, markers = [];
 function ensureMap() {
   if (map) return;
   map = new maplibregl.Map({ container: 'pmap', style: buildMapStyle(), center: city.center, zoom: 12, attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false, renderWorldCopies: false });
-  map.touchZoomRotate.disableRotation(); map.keyboard.disableRotation();
+  dress(map); map.touchZoomRotate.disableRotation(); map.keyboard.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   map.on('load', () => {
     map.addSource('routes', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });

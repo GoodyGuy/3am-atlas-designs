@@ -6,10 +6,12 @@ For the Claude session on Goody's home computer. Read this first, then carry on 
 
 | Repo | What it is | Where it is live |
 | --- | --- | --- |
-| `GoodyGuy/Mady-Wesbite-Working` | The real site (yes, the repo name has a typo). `site/` is published by Netlify on every push to `main`. | https://3amatlas.netlify.app |
+| `GoodyGuy/Mady-Wesbite-Working` | The real site (yes, the repo name has a typo). Netlify publishes it on every push to `main`. | https://3amatlas.netlify.app |
 | `GoodyGuy/3am-atlas-designs` | Sixteen design options for Mady to choose from. Published by GitHub Pages from the branch `gh-pages`. | https://goodyguy.github.io/3am-atlas-designs/ |
 
 The options are previews. They run on a copy of the real site's engine and content and never touch the live site.
+
+The real site can also wear any of the sixteen designs: a packed copy of each is in its `designs/` folder, and the one picked in the content editor goes live. See "One editor, seventeen looks".
 
 ## Put both in one folder
 
@@ -41,8 +43,24 @@ If `3am-atlas-designs` is already there, run `git pull --ff-only origin main` in
 - Run it: `npm run dev`, then http://localhost:5173
 - Test it: `node tools/smoke.mjs` while it is running (needs Chrome). Every line should say PASS.
 - Mady edits the content herself in Pages CMS; her edits arrive as commits on `main`, so always pull before working. Her saves end with "(via Pages CMS)" and go live with the next push or when she presses Publish there. `README.md` has the details.
-- `site/js/home.js` is the map page, `site/js/tilt.js` the 3D street view, `site/js/mapstyle.js` the map colours.
-- Add `[skip netlify]` to a commit message when nothing in `site/` changed.
+- `site/js/home.js` is the map page, `site/js/tilt.js` the 3D street view, `site/js/mapstyle.js` the map colours, `site/js/mapskin.js` the map textures (waves, tufts). `--veil` in `base.css` is the shade at the edges of a map.
+- On a phone the places of a city are a sheet that slides up from a bar at the bottom (`.side` in `home.css`, `sheet` in `home.js`). A menu that has no room below opens upward (`.picker.up`).
+- Add `[skip netlify]` to a commit message when nothing in `site/` or `designs/` changed.
+
+## One editor, seventeen looks
+
+Mady's content (`site/content`) is the same for every design, and so is the editor (Pages CMS). In it:
+
+- **Design of the site** picks the look (`site/content/design.json`: `main` or `1` to `16`). Save, then Publish. Going back works the same way.
+- **Words on each page** (`site/content/words/*.json`) holds every heading and line that is written into a page: one list for the home page of each design, and one for each other page.
+- Cities, picks, discounts and site text are as before. A new city shows up in every design by itself, with a suitcase or a plain map where a design has a picture per city.
+
+How it is put together:
+
+- `tools/design.mjs` lays the picked design over `site/` and writes `dist/`, which Netlify publishes. `server.mjs` uses the same code, so localhost shows exactly that. `DESIGN=9 npm run dev` tries one without picking it. With `main`, `dist/` is `site/` file for file.
+- `designs/` is built: `python -X utf8 mksite.py live` in the designs repo's `builder/` writes it. **After changing a design, or `site/js` or `site/css`: build the options (`core` and all numbers), run `live`, then `npm run content:words` here** (it keeps what Mady changed), and `node tools/cms-check.mjs`.
+- `node tools/designs-check.mjs` (about a minute) tries all of them in Chrome with a new city, a hidden city and changed words. Run it after any of the above.
+- To give a design a real picture for a new city, add it where the others are made (`3d/toys.js` for 9 and 11, `themes/N/`), and add the city to `src/cities.json` and `themes/lib.py`.
 
 ## The design options
 
@@ -55,12 +73,17 @@ Needs Python 3 with Pillow and numpy (`pip install pillow numpy`), and Node.
 cd 3am-atlas-designs/builder
 python mksite.py core          # copy the engine and content from the real site, with the designs' hooks added
 python mksite.py 9             # build option 9 (any numbers, or all: 1 2 3 … 16)
+python mksite.py live          # pack all of them into the real site's designs/ folder
 npm run serve                  # http://localhost:5180/9/
 ```
 
 - One design is `theme.py` (the page below the map), `theme.css`, `theme.js` (colours, globe, behaviour) and `files/`.
+- The street map of a design follows its planet: `map` in `theme.js` holds the colours, `skin` the textures (painted by `KIT.tex` in `themes/theme-kit.js`) and `--veil` in `theme.css` the shade at the edges. `photo: 'day'` or `'night'` in `skin` puts NASA's satellite pictures under the region view (free, no key).
+- `node src/been.mjs` makes the outlines of the countries Mady knows, which some designs colour in. Run it again when a city in a new country goes live.
 - After changing the real site's `site/`, run `core` and then every option, or they keep the old engine.
-- The 3D parts are in `builder/3d/`: `kit3d.js` (the stage all 3D globes share), `toys.js` (a small landmark per city), `landmarks.js` (the attractions that stand on option 9's street map, in metres, at their real coordinates). After changing `three-entry.js` run `npm run three`.
+- The 3D parts are in `builder/3d/`: `kit3d.js` (the stage all 3D globes share), `toys.js` (a small landmark model per city), `landmarks.js` (the attractions that stand on option 9's street map, in metres, at their real coordinates), `craft.js` (the shapes, finishes and light both are made with) and `nature.js` (mountains, trees, clouds). After changing those models run `python 3d/toyshots.py` and `python 3d/scenes.py` for the flat pictures of them. After changing `three-entry.js` run `npm run three`.
+- Option 9's clouds are a layer of their own around the globe, drifting at their own pace (`globe.js`). Its departures board is the one from 16: the rows come from `themes/lib.py` and the turning letters from `KIT.flaps`.
+- `themes/adapter.css` holds what all options share on top of the engine, such as the planner's buttons. It is copied by `core`.
 - `python front.py` rebuilds the front page. `node tests/cap.mjs 9` takes the pictures and `python mkpdf.py 9` makes the PDF.
 
 Tests, run from `builder/` while `npm run serve` is running:
@@ -71,6 +94,11 @@ node tests/chain.mjs 9         # globe pin, city pin, street pin, card
 node tests/chain-ios.mjs 9     # the same in Safari's engine (first: npx playwright install webkit)
 node tests/maplinks.mjs 9      # every "Open the map" button
 node tests/tilt.mjs http://localhost:5180/9/ toronto d
+node tests/select.mjs 9        # every place in the list: does the map go to its pin and light it up (main = the real site)
+node tests/zooms.mjs out 9     # one picture per zoom next to the home page, to compare the look
+node tests/list.mjs 9          # the list of places on a phone, by touch, in Safari's engine
+node tests/plan.mjs 9          # the planner's map: the design's own colours, buttons that can be seen
+node tests/home.mjs 9          # the home page at five computer sizes: nothing over anything else, the city menu fully visible
 ```
 
 Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and browsers keep the old page for up to ten.
@@ -87,7 +115,7 @@ Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and
 | 6 | The poster wall | flat |
 | 7 | The magazine | satellite Earth |
 | 8 | Pixel quest | pixels |
-| 9 | The toy planet | three.js, over 140 toy attractions. **Goody's favourite so far** |
+| 9 | The 3D planet | three.js, over 140 modelled attractions and 16's departures board. **Goody's favourite so far** |
 | 10 | The world in dots | three.js |
 | 11 | The snow globe | three.js |
 | 12 | The window seat | three.js |
@@ -104,14 +132,22 @@ Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and
 - No "19 cities" or "888 pins" wording anywhere.
 - Do not use the same drawing again and again on one page.
 - Pins and "Open the map" must work everywhere.
-- The street map has a 3D button on the live site and on all options. From above it stays as it was. Option 9 shows modelled attractions there.
+- The street map has a 3D button on the live site and on all options. Option 9 shows modelled attractions there, and stands up in 3D at the region and city zoom too.
+- Every zoom (region, city, 3D) carries the colours, texture and feel of that site's home page, so it feels like one place and not like a separate map.
+- No clouds on a zoomed-in map, flat or 3D. Clouds belong to the globe on the home page.
+- Picking a place in the list always moves the map to its pin, also when the pin was off the map, and lights it up.
+- On a phone, tapping a pin always opens its card, and the places are a list that slides up and scrolls down, not a row that scrolls sideways.
+- The planner's map has the colours of its design too.
+- Option 9 is not a toy or a game: no "toy" wording, no "pick a toy", no "how to play". Fun and interactive, with the same look, the wobble, and clouds that do not turn with the globe.
+- Mady can change the site without special skills, and switch between the designs from the editor.
 
 ## Worth knowing
 
 - In the previews the planner does not send emails, and the content is a copy from the day they were built.
-- The buildings come from OpenStreetMap through OpenFreeMap. The map data glues low houses of one height together, which is why `street.js` in option 9 only removes tall blocks under a toy.
-- The toys are simplified models made for this site, not scans.
+- The buildings come from OpenStreetMap through OpenFreeMap. The map data glues low houses of one height together, which is why `street.js` in option 9 only removes tall blocks under a landmark.
+- The landmarks are simplified models made for this site, not scans. The code still calls them `toys` in places.
 
 ## What is left
 
-- Goody and Mady choose a design. The next big job is moving that design into the real site.
+- Goody and Mady choose a design, or a mix of parts. One of the seventeen: pick it in the editor and publish. A mix: change that design in `builder/themes/N/`, then pack it as above.
+- The photos in the sections under each design's globe are fixed. Mady can change the words there, not the pictures.

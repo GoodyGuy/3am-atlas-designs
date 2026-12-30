@@ -80,6 +80,8 @@ header.site nav a, .top nav a { white-space: nowrap; }
 .portrait .tagchip.b { right: -16%; bottom: 12%; background: var(--cyan); color: #06263A; transform: rotate(5deg); }
 
 /* paper-plane cursor */
+/* Between the map and its pins: the planet's round shadow and the evening sky at the edges, so a map belongs to the page it is on. */
+.mapveil { position: absolute; inset: 0; pointer-events: none; background: var(--veil, radial-gradient(92% 96% at 46% 42%, rgba(40, 14, 120, 0) 52%, rgba(40, 14, 120, .26) 78%, rgba(80, 22, 150, .62) 100%), linear-gradient(rgba(58, 31, 160, .55), rgba(150, 50, 170, .2) 110px, rgba(216, 64, 143, 0) 230px)); }
 .has-plane, .has-plane a, .has-plane button, .has-plane label, .has-plane select, .has-plane summary, .has-plane .maplibregl-canvas-container { cursor: none !important; }
 .has-plane input, .has-plane textarea { cursor: text !important; }
 .has-plane input[type=checkbox], .has-plane input[type=radio], .has-plane input[type=range] { cursor: none !important; }
@@ -126,6 +128,7 @@ footer.site { background: var(--night); border-top: 2px solid #2B1784; padding: 
 .picker.open .chev { transform: rotate(180deg); }
 .menu { max-height: min(430px, 52vh); position: absolute; left: 0; right: 0; top: calc(100% + 10px); z-index: 3; padding: 8px 0 10px; background: var(--panel); border-radius: var(--r); box-shadow: var(--edge), var(--lift); overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
   opacity: 0; transform: translateY(-10px) scale(.97); transform-origin: top center; pointer-events: none; transition: opacity .2s, transform .28s cubic-bezier(.3, 1.4, .5, 1); }
+.picker.up .menu { top: auto; bottom: calc(100% + 10px); transform-origin: 50% 100%; }
 .picker.open .menu { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition-delay: 0s; }
 .menu { visibility: hidden; transition: opacity .2s, transform .28s cubic-bezier(.3, 1.4, .5, 1), visibility 0s .28s; }
 .grp { font: 700 12.5px var(--body); padding: 10px 22px 5px; color: var(--panel-soft); }

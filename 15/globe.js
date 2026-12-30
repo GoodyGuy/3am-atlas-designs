@@ -1,7 +1,7 @@
 // Option 15: fly it yourself. The planet turns under a little biplane seen from behind; steer it, or leave it to the autopilot.
 import { T, world, at, stand, landMap, model, box, cyl, cone, ball, rnd, hill, jag, terrain, scatter } from '../core/js/kit3d.js';
 const L = landMap(), RAD = Math.PI / 180, wrap = a => ((a + 540) % 360) - 180, DARK = '#3B1238', BACK = innerWidth < 1000 ? 17 : 18, SIZE = innerWidth < 1000 ? .19 : .155;
-const ROUTE = ['porto', 'madrid', 'barcelona', 'venice', 'budapest', 'krakow', 'prague', 'amsterdam', 'stockholm', 'edinburgh', 'london', 'toronto', 'lagos', 'seville', 'granada', 'alicante', 'malaga', 'ericeira', 'lisbon'];
+const ROUTE = ['porto', 'madrid', 'barcelona', 'venice', 'budapest', 'krakow', 'prague', 'amsterdam', 'stockholm', 'edinburgh', 'london', 'toronto', 'lagos', 'seville', 'granada', 'alicante', 'malaga', 'ericeira', 'lisbon'].filter(id => CITIES.some(c => c.id === id));
 const C = id => CITIES.find(c => c.id === id), dist = (a, b) => d3.geoDistance([a.lon, a.lat], [b.lon, b.lat]) / RAD;
 const course = (a, b) => { const p = a.lat * RAD, q = b.lat * RAD, d = (b.lon - a.lon) * RAD; return Math.atan2(Math.sin(d) * Math.cos(q), Math.cos(p) * Math.sin(q) - Math.sin(p) * Math.cos(q) * Math.cos(d)) / RAD; };
 const ahead = (p, h, deg) => { const la = p.lat * RAD, d = deg * RAD, k = h * RAD, l2 = Math.asin(Math.sin(la) * Math.cos(d) + Math.cos(la) * Math.sin(d) * Math.cos(k)), lo = p.lon * RAD + Math.atan2(Math.sin(k) * Math.sin(d) * Math.cos(la), Math.cos(d) - Math.sin(la) * Math.sin(l2)); return { lat: l2 / RAD, lon: wrap(lo / RAD) }; };

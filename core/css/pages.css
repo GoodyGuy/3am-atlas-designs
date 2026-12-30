@@ -58,7 +58,7 @@ h3 { font-size: 22px; font-weight: 600; }
 .city { scroll-margin-top: 20px; }
 .city.found { animation: found 2.6s ease-out; }
 @keyframes found { 0%, 55% { box-shadow: var(--edge), var(--lift), 0 0 0 4px var(--sun); } 100% { box-shadow: var(--edge), var(--lift), 0 0 0 4px #FFC93C00; } }
-.city .mini { height: 190px; border-radius: 18px; overflow: hidden; background: var(--mapbg, #8FEBC2); position: relative; }
+.city .mini { height: 190px; border-radius: 18px; overflow: hidden; background: var(--mapbg, #5BE3AA); position: relative; }
 .city .mini img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .city h3 { font-size: 34px; font-weight: 800; }
 .city .meta { display: flex; gap: 8px; flex-wrap: wrap; }

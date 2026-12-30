@@ -1,13 +1,9 @@
 import sys; sys.path.insert(0,D+'themes'); from lib import *
 COLOR='#FFC800'; LV=SITE+'site/content/cities/'
-TZ={'Canada':'America/Toronto','Portugal':'Europe/Lisbon','United Kingdom':'Europe/London','Spain':'Europe/Madrid','Netherlands':'Europe/Amsterdam','Hungary':'Europe/Budapest','Poland':'Europe/Warsaw','Czechia':'Europe/Prague','Sweden':'Europe/Stockholm','Italy':'Europe/Rome'}
-GO={'alicante':'Castle and beach days','amsterdam':'Canals and brown cafés','barcelona':'Gaudí, tapas, big clubs','budapest':'Ruin bars and hot baths','edinburgh':'Old pubs and a castle','ericeira':'Surf and white streets','granada':'The Alhambra at sunset','krakow':'Pierogi and candlelight','lagos':'Golden cliffs, late nights','lisbon':'Seven hills and a sunset','london':'Markets and tiny pubs','madrid':'Rooftops and cocktails','malaga':'Picasso and grilled fish','porto':'Port cellars, river sunset','prague':'Beer gardens and castles','seville':'Orange trees, flamenco','stockholm':'Cardamom buns, islands','toronto':'Home base','venice':'Cicchetti and spritz'}
-assert set(GO)=={c['id'] for c in C} and all(c['country'] in TZ for c in C),[c['country'] for c in C if c['country'] not in TZ]
 def place(cid,name):
     for p in json.load(open(LV+cid+'.json'))['places']:
         if p['name']==name: return p
     raise SystemExit(name)
-ORDER=['toronto','lisbon','porto','london','barcelona','amsterdam','prague','budapest','krakow','venice','stockholm','edinburgh','madrid','seville','malaga','granada','alicante','lagos','ericeira']
 ROWS=''.join(f'<a class="dep" href="#/{i}" data-id="{i}" data-tz="{TZ[by[i]["country"]]}"><span class="tm">--:--</span><span class="nm">{by[i]["name"]}</span><span class="go">{GO[i]}</span><span class="gt">{by[i]["country"]}</span></a>' for i in ORDER)
 APP='<div class="board" aria-label="Departures"><div class="bt" aria-hidden="true"></div><div class="bh"><span>Local time</span><span>To</span><span>Go for</span></div><div class="bl"></div><div class="bf"><span class="pg"></span><button type="button" class="nx">Next cities</button></div></div>'
 BED='<path d="M10 78V26h8v28h24V38h30q14 0 14 16v24h-8V66H18v12zM30 34a8 8 0 1 1 0 16 8 8 0 0 1 0-16z"/>'

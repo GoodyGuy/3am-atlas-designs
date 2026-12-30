@@ -1,6 +1,7 @@
 import sys; sys.path.insert(0,D+'themes'); from lib import *
 COLOR='#4A0F1E'; MOD=['globe.js']
 for c in C: shutil.copy(D+f'3d/toys/{c["id"]}.webp',O+f'toy-{c["id"]}.webp')
+shutil.copy(D+'3d/toys/xcase.webp',O+'toy-new.webp')
 APP='<div class="table11" aria-hidden="true"></div><button class="shake" type="button">Shake it</button>'
 W=[('budapest-szechenyi-baths','The yellow outdoor thermal pools. Go in winter.'),('london-carnaby-street','See the Christmas lights here and on Regent Street, in December.'),('edinburgh-edinburgh-castle','The Christmas market is in Princes Street Gardens below, in December.'),('krakow-main-square','Thick hot chocolate at Wedel, right on the square.'),('prague-golden-lane','See it with Prague Castle.'),('stockholm-gamla-stan','Wander the old town.')]
 def wcard(k,t): x=CR[k]; return f'<a href="#/{x["cid"]}/{x["pid"]}"><figure>{pic(k)}</figure><b>{x["city"]}</b><span>{x["place"]}</span><p>{t}</p></a>'

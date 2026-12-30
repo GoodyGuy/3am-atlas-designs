@@ -36,3 +36,6 @@ footer.site .small, footer.site .small a { color: var(--ink-soft); }
   body[class] .brand { font-size: 19px; }
   body[class] .brand .logo { width: 34px; height: 34px; }
 }
+/* the trip planner's map: dark + and - on light buttons, and a bed you can see on the white pin of the place to stay */
+.maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: none; }
+.pnum.stay { color: #1A1430; }

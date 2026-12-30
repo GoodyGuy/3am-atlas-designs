@@ -4,6 +4,7 @@ import { citySearch } from './city-search.js';
 import { CATS, CAT } from './ui.js';
 import { dressPage } from './decor.js';
 import { buildMapStyle } from './mapstyle.js';
+import { dress } from './mapskin.js';
 
 const site = await initPage('destinations');
 dressPage('destinations');
@@ -33,7 +34,7 @@ const byId = new Map(cities.map(c => [`mini-${c.id}`, c])), maps = new Map();
 function openMini(el) {
   if (maps.has(el)) return;
   const c = byId.get(el.id);
-  const map = new maplibregl.Map({ container: el, style: buildMapStyle(), bounds: c.pinBounds, fitBoundsOptions: { padding: 28, maxZoom: 13 }, interactive: false, attributionControl: false });
+  const map = dress(new maplibregl.Map({ container: el, style: buildMapStyle(), bounds: c.pinBounds, fitBoundsOptions: { padding: 28, maxZoom: 13 }, interactive: false, attributionControl: false }));
   for (const p of c.places) {
     if (p.trip) continue;
     const dot = document.createElement('div');

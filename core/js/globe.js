@@ -2,6 +2,8 @@
 // Expects these globals, loaded as plain scripts before this module: d3 (d3-array + d3-geo), topojson, WORLD110.
 // The page drives it: set lon / lat / k / cx / cy, then call draw().
 
+import { rng } from './rng.js';
+
   const TAU = Math.PI * 2;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const lerp = (a, b, t) => a + (b - a) * t;
@@ -13,16 +15,6 @@
   // simpler coastline has time to look blocky.
   const LAND110 = feat(WORLD110, 'land');
   const C110 = feat(WORLD110, 'countries').features;
-
-  function rng(seed) {
-    let a = seed;
-    return () => {
-      a |= 0; a = (a + 0x6d2b79f5) | 0;
-      let t = Math.imul(a ^ (a >>> 15), 1 | a);
-      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-    };
-  }
 
   // Patches of colour painted over the land: [type, lon, lat, radius in degrees]
   const BIOMES = [

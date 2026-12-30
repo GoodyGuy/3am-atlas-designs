@@ -13,6 +13,7 @@ SITE=_site(); SRC=SITE+'site/'; K=G+'core/'
 def sub(s,a,b,n=1):
     assert a in s,a[:110]; return s.replace(a,b,n) if n else s.replace(a,b)
 def core():
+    if _p.call(['node','tools/build-content.mjs'],cwd=SITE): raise SystemExit('The list of cities could not be built.')      # the real site keeps this list out of git, so a fresh or old folder has none, or a stale one
     if os.path.exists(K): shutil.rmtree(K)
     for d in ['js','css','content','img','vendor','fonts']: shutil.copytree(SRC+d,K+d)
     os.makedirs(K+'img/earth',exist_ok=True)
@@ -36,12 +37,28 @@ def core():
     ed('plan.js',[("`${total} stops from Mady’s ${pool} pins.`","`${total} stops from Mady’s map.`")])
     ed('destinations.js',[('<span class="chip">${c.places.length} pins</span>','')])
     ed('home.js',[('<span class="chip">${c.places.length} pins</span>',''),('Mady’s ${city.places.length} places','Mady’s places')])
+    # A design can keep the map standing up at every zoom (theme.lean, in degrees): the region, the city and the way there.
+    ed('tilt.js',[("let map = null, on = false,","const LEAN = T.lean || 0;\n  let map = null, on = false, leaning = false,"),
+      ("const rise = v => ['interpolate', ['linear'], ['zoom'], 13.8, 0, 15, v];","const rise = v => ['interpolate', ['linear'], ['zoom'], ...(globalThis.THEME?.lean ? [13, 0, 14.2, v] : [13.8, 0, 15, v])];"),
+      ("minzoom: 13.8, filter:","minzoom: LEAN ? 13 : 13.8, filter:"),
+      ("if (!on || map.getZoom() < 14.4) return;","if (!(on || leaning) || map.getZoom() < 14.4) return;"),
+      ("if (on) for (const p of ctx.pins())","if (on || leaning) for (const p of ctx.pins())"),
+      ("  function start() {\n    on = true;","""  // Standing up without going anywhere: how such a design shows a region or a whole city.
+  const ready = f => map.getLayer('building-shade') ? f() : map.once('style.load', f);
+  function lean(v) { if (!LEAN || v === leaning && !v) return; ready(() => { if (v) { if (on) return; leaning = true; map.setMaxPitch(STEEP); build(); show(true); hands(true); T.tilt3d?.(true, map); order(); } else { leaning = false; hands(false); show(false); T.tilt3d?.(false, map); } }); }
+
+  function start() {
+    leaning = false; on = true;"""),
+      ("function stop({ move = true, ms = 900 } = {}) {\n    if (!on) return Promise.resolve();","""function stop({ move = true, ms = 900, flat = false } = {}) {
+    if (LEAN && !flat) { const was = on; on = false; leaning = true; turn(0); if (was) { mark(false); ctx.say(''); } if (!was && Math.abs(map?.getPitch() - LEAN) < 1 && Math.abs(map.getBearing()) < 1 || !map) return Promise.resolve(); lean(true); if (!move || ctx.calm()) { map.jumpTo({ pitch: LEAN, bearing: 0 }); return Promise.resolve(); } return new Promise(r => { map.easeTo({ pitch: LEAN, bearing: 0, duration: ms, essential: true }); map.once('moveend', r); }); }
+    if (!on) return Promise.resolve();"""),
+      ("toggle: () => on ? stop() : start(), stop, turn,","toggle: () => on ? stop({ flat: true }) : start(), stop, turn, lean, get leaning() { return leaning; },"),
+      ("map.on('move', () => { if (on) order(); });","map.on('move', () => { if (on || leaning) order(); });")])
     for f in ['home.js','city-search.js']:
         t=open(J+f).read(); t2=re.sub(r'<span class="np chip">\$\{c\.[^}]*\} pins</span>','',t); assert t2!=t,f; open(J+f,'w').write(t2)
+    ed('mapskin.js',[("export const SKIN = {","export const SKIN = globalThis.THEME?.skin || {")])
     m=open(J+'mapstyle.js').read(); i=m.index('export const MAP_COLORS = {'); j=m.index('};',i)
-    m=m[:i]+'export const MAP_COLORS = Object.assign('+m[i+len('export const MAP_COLORS = '):j]+'}, globalThis.THEME?.map);'+m[j+2:]
-    for a,b in [("'#57D49D'","C.green || '#57D49D'"),("'#4FD79E'","C.grass || '#4FD79E'"),("'#D5FBEA'","C.path || '#D5FBEA'"),("'#C9DBFF'","C.ferry || '#C9DBFF'"),("'#F2FBFF'","C.ice || '#F2FBFF'"),("'#149E76'","C.border || '#149E76'"),("'#0A4A3D'","C.city || '#0A4A3D'"),("'#075C45'","C.parkLabel || '#075C45'"),("'rgba(140,235,190,.8)'","C.halo"),("'rgba(120,235,185,.9)'","C.halo"),("'rgba(27,60,170,.55)'","C.waterHalo || 'rgba(27,60,170,.55)'")]:
-        m=sub(m,a,b,0)
+    m=m[:i]+'export const MAP_COLORS = Object.assign('+m[i+len('export const MAP_COLORS = '):j]+'}, { slab: 0, light: 0 }, globalThis.THEME?.map);'+m[j+2:]
     open(J+'mapstyle.js','w').write(m)
     open(J+'decor.js','w').write('''// The scenery of each design lives in its own theme.js; this file only passes it on to the engine.
 const T = () => globalThis.THEME || {}, S = () => T().scene || {};
@@ -57,45 +74,69 @@ export function dressPage(name) { const top = document.querySelector('.page-top'
     h=sub(h,"const leftPad = () => gut() + 400, rightPad = () => (app.classList.contains('card-open') ? gut() + 420 : 70);","const pads = () => TH.pads?.(app.classList.contains('card-open'), gut()), leftPad = () => pads()?.left ?? gut() + 400, rightPad = () => pads()?.right ?? (app.classList.contains('card-open') ? gut() + 420 : 70);")
     h=sub(h,"top: 150, bottom: 110 };","top: 150, bottom: pads()?.bottom ?? 110 };")
     h=sub(h,"[(leftPad() - (gut() + 420)) / 2, 30];","TH.pads ? [(TH.pads(true, gut()).left - TH.pads(true, gut()).right) / 2, 60 - (TH.pads(true, gut()).bottom ?? 60) / 2] : [(leftPad() - (gut() + 420)) / 2, 30];")
-    h=sub(h,"clamp(app.getBoundingClientRect().bottom - p.getBoundingClientRect().bottom - 28, 200, 440)","(getComputedStyle($('.menu', p)).getPropertyValue('--up').trim() ? clamp(p.getBoundingClientRect().top - app.getBoundingClientRect().top - 24, 200, 440) : clamp(app.getBoundingClientRect().bottom - p.getBoundingClientRect().bottom - 28, 200, 440))")
+    h=sub(h,"up = below < 230 && above > below;","up = !!getComputedStyle($('.menu', p)).getPropertyValue('--up').trim() || below < 230 && above > below;")
     h=sub(h,"r: m.size * 0.37, ...nameSize(m.el) }));","r: m.size * 0.37, ...nameSize(m.el) })).map(p => { const t = (globe.tilt || 0) * RAD, c = Math.cos(t), s = Math.sin(t); return { ...p, x: p.x * c - p.y * s, y: p.x * s + p.y * c }; });")
+    # theme.lean: see tilt.js above
+    h=sub(h,"dragRotate: false, touchPitch: false, maxPitch: 0,","dragRotate: false, touchPitch: false, maxPitch: TH.lean ? 72 : 0,")
+    h=sub(h,"  if (a > 0) map.jumpTo({ center: [cam.lon, cam.lat], zoom: Z });","  if (a > 0) map.jumpTo({ center: [cam.lon, cam.lat], zoom: Z, ...leanAt(Z) });")
+    h=sub(h,"function setZoom(Z, cam, Z0) {","const leanAt = (Z = 99) => TH.lean ? { pitch: tilt.leaning || Z !== 99 ? TH.lean * smooth(clamp((Z - band[1] + 0.7) / 1.7, 0, 1)) : 0, bearing: 0 } : {};\nfunction setZoom(Z, cam, Z0) {")
+    h=sub(h,"return { lon: cam.center.lng, lat: cam.center.lat, zoom: cam.zoom };","return { lon: cam.center.lng, lat: cam.center.lat, zoom: cam.zoom - (TH.lean ? 0.12 : 0) };")
+    h=sub(h,"zoom: cam.zoom, duration: calm.matches ? 0 : 3000,","zoom: cam.zoom, ...(TH.lean ? { pitch: TH.lean, bearing: 0 } : {}), duration: calm.matches ? 0 : 3000,")
+    h=sub(h,"  setState('flying'); globe.lite = true; globe.highlight = c.countryCode;\n  map.setMinZoom(0);","  setState('flying'); globe.lite = true; globe.highlight = c.countryCode; if (TH.lean) { TH.now = c.id; TH.around = [c.lon, c.lat]; tilt.lean(true); }\n  map.setMinZoom(0);")
+    h=sub(h,"setCityUI(c); removeSpots(); setState('flying'); globe.highlight = c.countryCode;","setCityUI(c); removeSpots(); setState('flying'); globe.highlight = c.countryCode; if (TH.lean) { TH.now = c.id; tilt.lean(true); }")
+    h=sub(h,"function arrive(c, cam) {","function arrive(c, cam) {\n  if (TH.lean) { TH.now = c.id; tilt.lean(true); }")
+    h=sub(h,"band = [ZA, ZB];\n  map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom });\n  map.setMinZoom(CITY_MIN_ZOOM);","band = [ZA, ZB];\n  map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom, ...leanAt() });\n  map.setMinZoom(CITY_MIN_ZOOM);")
+    h=sub(h,"  removeSpots(); removePins(); closeCard(); setState('flying'); globe.lite = true; globe.highlight = null;","  removeSpots(); removePins(); closeCard(); setState('flying'); globe.lite = true; globe.highlight = null; if (TH.lean) { TH.now = ''; TH.around = middle(cs); tilt.lean(true); }")
+    h=sub(h,"zoom: cam.zoom, duration: calm.matches ? 0 : 1600, essential: true });","zoom: cam.zoom, ...leanAt(), duration: calm.matches ? 0 : 1600, essential: true });")
+    h=sub(h,"  map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom });\n  map.setMinZoom(Math.max(1, cam.zoom - 1.2));\n  city = null; setState('area'); addSpots(cs); settle();","""  map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom });
+  if (TH.lean && map.getPitch() < TH.lean - 1) { map.easeTo({ pitch: TH.lean, duration: calm.matches ? 0 : 700, essential: true }); await new Promise(r => map.once('moveend', r)); if (token !== nav) return; }
+  map.setMinZoom(Math.max(1, cam.zoom - 1.2));
+  city = null; setState('area'); addSpots(cs); settle();""")
+    h=sub(h,"groups = cluster(cs, !compact() ? 14 : 28,","groups = cluster(cs, TH.lean ? !compact() ? 56 : 78 : !compact() ? 14 : 28,")
+    h=sub(h,".forEach((o, i) => hangName(spots[i].el, pts[i], o));\n}\nfunction removeSpots()",".forEach((o, i) => { hangName(spots[i].el, pts[i], o); if (TH.lean) { const { x, w } = pts[i]; spots[i].el.style.setProperty('--dx', clamp(x, w / 2 + 6, W - w / 2 - 6) - x + 'px'); } });\n}\nfunction removeSpots()")      # names hang under the toys there: keep them on the screen
+    h=sub(h,"el = cityFlag(g.cs, size);\n    el.classList.add('spot');","el = cityFlag(g.cs, size, !!TH.lean);\n    el.classList.add('spot');")      # the region's pins; the globe's come further down
+    h=sub(h,"tilt.on ? 16.2 : 15.6","tilt.on || tilt.leaning ? 16.2 : 15.6")
+    h=sub(h,"await tilt.stop({ ms: 450 }); const c = cityCamera(city); map.easeTo({ center: [c.lon, c.lat], zoom: c.zoom, duration: 900 });","await tilt.stop({ ms: 450 }); const c = cityCamera(city); map.easeTo({ center: [c.lon, c.lat], zoom: c.zoom, ...leanAt(), duration: 900 });")
+    h=sub(h,"  if (tilt.on) await tilt.stop({ ms: 500 });","  if (tilt.on || TH.lean) await tilt.stop({ ms: 500 });")
+    h=sub(h,"  globe.lite = false; globe.highlight = null; globe.k = 1; city = null;","  globe.lite = false; globe.highlight = null; globe.k = 1; city = null; if (TH.lean) { TH.now = ''; tilt.lean(false); }")
     h=sub(h,"function cityFlag(cs, size) {","function cityFlag(cs, size, onGlobe) {"); h=sub(h,"el = cityFlag(g.cs, size);","el = cityFlag(g.cs, size, true);")
     h=sub(h,'<span class="pi">${discSVG(one ? \'\' : cs.length, size)}</span>`;','${onGlobe && TH.standIn ? `<span class="pi mk2">${TH.standIn(cs)}</span>` : `<span class="pi">${discSVG(one ? \'\' : cs.length, size)}</span>`}`;')
     h=sub(h,': `<span class="pi">${discSVG(one ? \'\' : cs.length, size)}</span>`}`;',': !onGlobe && one && TH.areaIn ? `<span class="pi">${TH.areaIn(cs[0], size)}</span>` : `<span class="pi">${discSVG(one ? \'\' : cs.length, size)}</span>`}`;')
     h=sub(h,"    m.el.style.opacity = show.toFixed(2);","    m.el.style.opacity = show.toFixed(2); if (TH.standIn) m.el.style.zIndex = Math.round(p.y);")
     h=sub(h,"cluster(live, (small ? 34 : 46) / R)","cluster(live, (small ? TH.gap?.[1] || 34 : TH.gap?.[0] || 46) / R)")
-    h=sub(h,"if (compact()) { const ol = $('.places')","if (compact() || TH.strip) { const ol = $('.places')")
-    h=sub(h,"if (compact()) $('.places').scrollLeft = 0; else $('.places').scrollTop = 0;","$('.places').scrollLeft = 0; $('.places').scrollTop = 0;",0)
+    h=sub(h,"  if (lb.top < ob.top","  if (TH.strip && !compact()) ol.scrollLeft = li.offsetLeft - (ol.clientWidth - li.offsetWidth) / 2; else if (lb.top < ob.top")
+    h=sub(h,"  $('.places').scrollTop = 0;","  $('.places').scrollTo(0, 0);")
     h=sub(h,"window.__ready = true;","window.__ready = true;\nTH.ready?.({ home: window.__home, site, live, app, need });") if "window.__ready = true;" in h else h+"\nTH.ready?.({ home: window.__home, site, live, app, need });\n"
     for id_ in ['n-cities']: h=sub(h,f"document.getElementById('{id_}').textContent = ",f"if (document.getElementById('{id_}')) document.getElementById('{id_}').textContent = ")
     h=sub(h,"document.getElementById(b.dataset.to).scrollIntoView","document.getElementById(b.dataset.to)?.scrollIntoView")
     open(J+'home.js','w').write(h)
     for f in glob.glob(K+'css/*.css'):
         c=open(f).read(); c=re.sub(r'(?<![-\w])color: #fff(?![0-9a-fA-F])','color: var(--on, #fff)',c);
-        for x,y in [('#1B0F52','var(--onc, #1B0F52)'),('#40299F','var(--chip-h, #40299F)'),('#9F92E0','var(--faint, #9F92E0)'),('#E3DCFF','var(--ink-soft)'),('#8FEBC2','var(--mapbg, #8FEBC2)'),('rgba(228, 255, 243, .88)','var(--panel)'),('#0B5B4B','var(--panel-soft)'),('rgba(34, 19, 107, .95)','var(--panel)'),('display: grid; place-items: center; background: rgba(18, 10, 61, .72); color: var(--on, #fff)','display: grid; place-items: center; background: rgba(12, 12, 24, .72); color: #fff'),('.pick-x:hover { background: var(--chip); color: var(--on, #fff)','.pick-x:hover { background: var(--chip); color: var(--ink)'),('.stop .tools button:hover { color: var(--on, #fff)','.stop .tools button:hover { color: var(--ink)')]: c=c.replace(x,y)
+        for x,y in [('#1B0F52','var(--onc, #1B0F52)'),('#40299F','var(--chip-h, #40299F)'),('#9F92E0','var(--faint, #9F92E0)'),('#E3DCFF','var(--ink-soft)'),('#5BE3AA','var(--mapbg, #5BE3AA)'),('rgba(228, 255, 243, .88)','var(--panel)'),('#0B5B4B','var(--panel-soft)'),('rgba(34, 19, 107, .95)','var(--panel)'),('display: grid; place-items: center; background: rgba(18, 10, 61, .72); color: var(--on, #fff)','display: grid; place-items: center; background: rgba(12, 12, 24, .72); color: #fff'),('.pick-x:hover { background: var(--chip); color: var(--on, #fff)','.pick-x:hover { background: var(--chip); color: var(--ink)'),('.stop .tools button:hover { color: var(--on, #fff)','.stop .tools button:hover { color: var(--ink)')]: c=c.replace(x,y)
         open(f,'w').write(c)
+    shutil.copy(D+'src/been.json',K+'content/been.json')
     open(K+'css/adapter.css','w').write(open(D+'themes/adapter.css').read())
-    shutil.copy(D+'themes/globes.js',J+'globes.js'); shutil.copy(D+'themes/theme-kit.js',J+'theme-kit.js'); shutil.copy(D+'3d/kit3d.js',J+'kit3d.js'); shutil.copy(D+'3d/toys.js',J+'toys.js'); shutil.copy(D+'3d/landmarks.js',J+'landmarks.js'); shutil.copy(D+'3d/three.js',K+'vendor/three.js'); shutil.copy(D+'src/cities.json',K+'js/cities.tmp'); os.remove(K+'js/cities.tmp'); open(J+'cities.js','w').write('window.CITIES='+json.dumps([{k:c[k] for k in ('id','name','country','lon','lat','blurb')} for c in json.load(open(D+'src/cities.json'))],ensure_ascii=False)+';'); L=open(D+'src/lands.json').read(); open(J+'lands.js','w').write('window.LANDS='+L+';\n')
+    shutil.copy(D+'themes/globes.js',J+'globes.js'); shutil.copy(D+'themes/theme-kit.js',J+'theme-kit.js'); shutil.copy(D+'3d/kit3d.js',J+'kit3d.js'); shutil.copy(D+'3d/toys.js',J+'toys.js'); shutil.copy(D+'3d/landmarks.js',J+'landmarks.js'); shutil.copy(D+'3d/craft.js',J+'craft.js'); shutil.copy(D+'3d/nature.js',J+'nature.js'); shutil.copy(D+'3d/three.js',K+'vendor/three.js'); shutil.copy(D+'src/cities.json',K+'js/cities.tmp'); os.remove(K+'js/cities.tmp'); open(J+'cities.js','w').write('window.CITIES='+json.dumps([{k:c[k] for k in ('id','name','country','lon','lat','blurb')} for c in json.load(open(D+'src/cities.json'))],ensure_ascii=False)+';'); L=open(D+'src/lands.json').read(); open(J+'lands.js','w').write('window.LANDS='+L+';\n')
     print('core',sum(os.path.getsize(os.path.join(a,f)) for a,_,fs in os.walk(K) for f in fs)//1048576,'MB')
 PAGES=['index','destinations','plan','discounts','about','work-with-me','disclosure','privacy']
-def option(n):
-    T=D+f'themes/{n}/'; O=G+f'{n}/'
+def option(n,live=False):      # live: the copy that goes into the real site's repo, see live()
+    T=D+f'themes/{n}/'; O=LIVE+f'{n}/' if live else G+f'{n}/'
     if os.path.exists(O): shutil.rmtree(O)
     os.makedirs(O)
     ns={'__name__':'t','D':D,'G':G,'SITE':SITE,'T':T,'O':O,'shutil':shutil,'json':json,'os':os,'re':re}; exec(open(T+'theme.py').read(),ns)
     for f in ['theme.css','theme.js']: shutil.copy(T+f,O+f)
     for f in glob.glob(T+'files/*'): shutil.copy(f,O)
-    for p in PAGES:
-        s=open(SRC+p+'.html').read()
-        s=re.sub(r'\n<meta (property|name)="(og|twitter):[^>]*>','',s); s=re.sub(r'\n<link rel="(canonical|preload)"[^>]*>','',s)
+    for p in PAGES+['404']*live:
+        s=open(SRC+p+'.html').read(); s=re.sub(r'\n<link rel="preload"[^>]*>','',s)
+        if not live: s=re.sub(r'\n<meta (property|name)="(og|twitter):[^>]*>','',s); s=re.sub(r'\n<link rel="canonical"[^>]*>','',s)
         s=re.sub(r'(href|src)="(css|js|vendor|fonts|img)/',r'\1="../core/\2/',s)
         s=re.sub(r'(<link rel="stylesheet" href="../core/css/(home|pages)\.css">)',r'\1\n<link rel="stylesheet" href="../core/css/adapter.css">\n<link rel="stylesheet" href="theme.css">',s)
-        s=s.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="robots" content="noindex">',1)
+        if not live: s=s.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="robots" content="noindex">',1)
         k=s.index('<script type="module"'); extra='<script src="../core/js/lands.js"></script>\n' if p=='index' and ns.get('LANDS',True) else ''
         extra+='<script src="../core/js/globes.js"></script>\n'+('<script src="../core/js/cities.js"></script>\n' if ns.get('MOD') else '') if p=='index' else ''
         extra+=''.join(f'<script src="{x}"></script>\n' for x in ns.get('PRE',[]))
         s=s[:k]+extra+'<script src="../core/js/theme-kit.js"></script>\n<script src="theme.js"></script>\n'+(''.join(f'<script type="module" src="{x}"></script>\n' for x in ns.get('MOD',[])) if p=='index' else '')+s[k:]
-        s=re.sub(r'<title>(.*?)</title>',lambda m:f'<title>Option {n}: {m.group(1)}</title>',s)
+        if not live: s=re.sub(r'<title>(.*?)</title>',lambda m:f'<title>Option {n}: {m.group(1)}</title>',s)
         s=re.sub(r'<meta name="theme-color" content="[^"]*">',f'<meta name="theme-color" content="{ns.get("COLOR","#111")}">',s)
         if p=='index':
             a=s.index('<div class="below" id="below">'); b=s.index('<footer class="site">'); s=s[:a]+'<div class="below" id="below">\n'+ns.get('BELOW','')+'\n</div>\n'+s[b:]
@@ -105,8 +146,39 @@ def option(n):
             cats=dict(re.findall(r"(stay|eat|do|drink): '(#[0-9A-Fa-f]{6})'",open(T+'theme.js').read())) or {'stay':'#FF4F8B','eat':'#FFC93C','do':'#5BE7F5','drink':'#B48CFF'}
             dot=lambda k:f'<i style="display:inline-block;width:.72em;height:.72em;border-radius:50%;margin:0 .3em 0 .1em;background:{cats[k]}"></i>'
             s=s.replace('Pink pins are places to stay, yellow is food, blue is things to do, purple is drinks.','The colour says what it is: '+dot('stay')+'places to stay, '+dot('eat')+'food, '+dot('do')+'things to do, '+dot('drink')+'drinks.').replace('shows a yellow “Mady’s link” badge','shows a “Mady’s link” badge'); assert 'Pink pins' not in s
+        if "photo: '" in open(T+'theme.js').read(): s=s.replace('>OpenFreeMap</a></div>','>OpenFreeMap</a>, imagery NASA</div>')
         s=s.replace('<body>',f'<body class="t{n}">',1); open(O+p+'.html','w').write(s)
+# Packs all the designs into the real site's repo (designs/), so the one picked in its content editor can go live there:
+# the same pages without the "Option 9" titles and the preview email, next to the parts of the engine that differ.
+# tools/design.mjs in that repo lays the picked one over the site when it is published. Run it after a design changes.
+LIVE=SITE+'designs/'
+def live():
+    from PIL import Image
+    if os.path.exists(LIVE): shutil.rmtree(LIVE)
+    here=lambda s: s.replace('../core/','./')
+    for a,_,fs in os.walk(K):
+        for f in fs:
+            p=os.path.join(a,f).replace('\\','/'); rel=p[len(K):]; b=open(p,'rb').read()
+            if rel.startswith('content/') and rel!='content/been.json' or rel=='js/cities.js': continue      # the real site's own content is used, and this list is made from it
+            if rel.endswith(('.js','.css')):
+                s=here(b.decode()).replace('\r\n','\n')
+                if rel=='js/plan.js': s=re.sub(r"\n// This is a design preview[^\n]*\nconst previewSend = [^\n]*",'',s); s=sub(s,'await previewSend(','await fetch('); assert 'previewSend' not in s
+                b=s.encode()
+            if os.path.exists(SRC+rel) and open(SRC+rel,'rb').read().replace(b'\r\n',b'\n')==b.replace(b'\r\n',b'\n'): continue
+            os.makedirs(os.path.dirname(LIVE+'core/'+rel),exist_ok=True); open(LIVE+'core/'+rel,'wb').write(b)
+    names={}; exec(next(l for l in open(D+'front.py') if l.startswith('T={')),names); L={'__file__':D+'themes/lib.py'}; exec(open(D+'themes/lib.py').read(),L)
+    for n in names['T']:
+        option(n,True); O=LIVE+f'{n}/'
+        for f in glob.glob(O+'*'):
+            if f.endswith(('.html','.js','.css')): s=open(f).read(); open(f,'w',newline='\n').write(here(s))
+        if os.path.exists(G+f'shots/{n}.webp'): os.makedirs(O+'img'); Image.open(G+f'shots/{n}.webp').convert('RGB').crop((0,0,1200,630)).save(O+'img/share.jpg',quality=82)      # the picture shown when the site is shared
+    json.dump([{'id':str(n),'name':t[0]} for n,t in names['T'].items()],open(LIVE+'list.json','w'),ensure_ascii=False,indent=1)
+    # What the pages say about each city, so the publish step can tell those words apart and put the current ones in.
+    json.dump({'zones':L['TZ'],'cities':{c['id']:{'name':c['name'],'country':c['country'],'blurb':c['blurb'],'go':L['GO'][c['id']]} for c in L['C']}},open(LIVE+'was.json','w'),ensure_ascii=False,indent=1)
+    print('live',sum(os.path.getsize(os.path.join(a,f)) for a,_,fs in os.walk(LIVE) for f in fs)//1048576,'MB')
 if __name__=='__main__':
-    a=sys.argv[1:]
-    if 'core' in a: core(); a.remove('core')
-    for n in a: option(n); print('option',n)
+    a=sys.argv[1:]; pack='live' in a
+    if 'core' in a: core()
+    for n in a:
+        if n.isdigit(): option(n); print('option',n)
+    if pack: live()
