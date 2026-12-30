@@ -1,6 +1,6 @@
 // The trip planner's map: is it in the design's own colours, and can its buttons and the bed on the "staying at" pin be seen? node tests/plan.mjs 0,1,2,…  (0 = main site)
 import { chromium } from 'playwright-core';
-const b = await chromium.launch({ channel: 'chrome', args: ['--enable-gpu', '--use-angle=d3d11', '--ignore-gpu-blocklist'] }), B = process.env.B || 'http://localhost:5181/'; let bad = 0;
+const b = await chromium.launch({ channel: 'chrome', args: ['--enable-gpu', '--use-angle=d3d11', '--ignore-gpu-blocklist'] }), B = process.env.B || 'http://localhost:5180/'; let bad = 0;
 await Promise.all(process.argv[2].split(',').map(async n => { const p = await b.newPage({ viewport: { width: 1440, height: 900 } }), U = n === '0' ? process.env.LIVE || 'http://localhost:5173/' : B + n + '/', no = [];
   p.on('pageerror', e => no.push(e.message.slice(0, 120))); await p.goto(U + 'plan.html?city=lisbon'); await p.waitForFunction('window.__plan&&__plan.map&&document.querySelector(".pnum.stay")', null, { timeout: 60000 }); await p.waitForTimeout(600);
   const r = await p.evaluate(() => { const lum = c => { const [r, g, b] = c.match(/[\d.]+/g).map(Number); return (r * 299 + g * 587 + b * 114) / 255000; }, S = q => getComputedStyle(document.querySelector(q)), st = __plan.map.getStyle(), T = globalThis.THEME?.map;

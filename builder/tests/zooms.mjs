@@ -1,7 +1,7 @@
 // Every zoom of a site next to its home page: globe, region, city, a place picked from the list, 3D. One wide strip per site.
 //   node tests/zooms.mjs <outDir> [phone] main 1 2 … 16      BASE (options) and MAIN (the real site) can be set as environment variables
 import { chromium } from 'playwright-core'; import fs from 'node:fs';
-const [out, ...a] = process.argv.slice(2), phone = a[0] === 'phone', sites = phone ? a.slice(1) : a, BASE = process.env.BASE || 'http://localhost:5181/', MAIN = process.env.MAIN || 'http://localhost:5173/', CITY = process.env.CITY || 'london';
+const [out, ...a] = process.argv.slice(2), phone = a[0] === 'phone', sites = phone ? a.slice(1) : a, BASE = process.env.BASE || 'http://localhost:5180/', MAIN = process.env.MAIN || 'http://localhost:5173/', CITY = process.env.CITY || 'london';
 const b = await chromium.launch({ channel: 'chrome', args: ['--enable-gpu', '--use-angle=default', '--ignore-gpu-blocklist'] }), size = phone ? { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true } : { viewport: { width: 1440, height: 850 } };
 async function one(n) {
   const p = await (await b.newContext(size)).newPage(), say = (...x) => console.log(n, ...x), url = n === 'main' ? MAIN : BASE + n + '/', pics = []; p.on('pageerror', e => say('ERR', e.message.slice(0, 200)));
@@ -9,7 +9,7 @@ async function one(n) {
   await p.goto(url); await p.waitForFunction('window.__ready', null, { timeout: 40000 }); await p.waitForTimeout(3000); await shot();
   await p.evaluate(() => { __home.flyToArea(['lisbon', 'porto', 'madrid', 'seville', 'granada', 'barcelona', 'malaga', 'lagos', 'alicante', 'ericeira']); }); await p.waitForFunction('__home.state === "area"', null, { timeout: 30000 }); await idle(); await shot();
   await p.evaluate(c => { __home.flyToCity(c); }, CITY); await p.waitForFunction('__home.state === "city"', null, { timeout: 30000 }); await idle(); await shot();
-  await p.evaluate(() => { document.querySelectorAll('.place')[6].click(); }); await p.waitForTimeout(1300); await idle(4000); await shot();
+  await p.evaluate(() => { [...document.querySelectorAll('.place')].slice(0, 7).at(-1).click(); }); await p.waitForTimeout(1300); await idle(4000); await shot();
   await p.evaluate(() => { document.querySelector('.card .close')?.click(); document.querySelector('.mapctl [data-act="tilt"]').click(); }); await p.waitForTimeout(2400); await idle(5000); await shot();
   if (process.env.FULL) pics.forEach((x, i) => fs.writeFileSync(`${out}/full-${n}-${i}.jpg`, x));
   const W = phone ? 390 : 720, H = phone ? 844 : 425, q = await (await b.newContext({ viewport: { width: W * (phone ? 5 : 3), height: H * (phone ? 1 : 2) } })).newPage();

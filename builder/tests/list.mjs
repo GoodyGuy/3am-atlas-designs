@@ -1,6 +1,6 @@
 // The list of places on a phone, by touch, in Safari's engine: does it open, scroll, filter, open a card and go away again? node tests/list.mjs 0,1,2,…  (0 = main site)
 import { webkit, devices } from 'playwright';
-const b = await webkit.launch(), B = process.env.B || 'http://localhost:5181/'; let bad = 0;
+const b = await webkit.launch(), B = process.env.B || 'http://localhost:5180/'; let bad = 0;
 for (const n of process.argv[2].split(',')) { const p = await (await b.newContext(devices['iPhone 14'])).newPage(), no = [], ok = (w, v) => { if (!v) no.push(w); }; p.on('pageerror', e => no.push(e.message.slice(0, 120)));
   try { await p.goto((n === '0' ? process.env.LIVE || 'http://localhost:5173/' : B + n + '/') + '#/' + (process.env.CITY || 'lisbon')); await p.waitForFunction('window.__home&&__home.state==="city"', null, { timeout: 60000 }); await p.waitForTimeout(2500);
     const is = c => p.evaluate(c => document.querySelector('.app').classList.contains(c), c), at = (sel, i = 0) => p.evaluate(([sel, i]) => { const e = [...document.querySelectorAll(sel)].filter(e => { const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return r.width && x > 4 && x < innerWidth - 4 && y > 110 && y < innerHeight - 4 && e.contains(document.elementFromPoint(x, y)); })[i]; if (!e) return null; const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }, [sel, i]);

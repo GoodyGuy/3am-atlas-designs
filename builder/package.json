@@ -1,5 +1,5 @@
 {
   "name": "3am-atlas-designs-builder", "private": true, "type": "module",
-  "scripts": { "serve": "python -m http.server 5180 --directory ..", "three": "esbuild 3d/three-entry.js --bundle --minify --format=esm --legal-comments=inline --outfile=3d/three.js" },
+  "scripts": { "serve": "node serve.mjs", "three": "esbuild 3d/three-entry.js --bundle --minify --format=esm --legal-comments=inline --outfile=3d/three.js" },
   "devDependencies": { "esbuild": "^0.25.0", "playwright": "^1.56.0", "playwright-core": "^1.56.0", "three": "0.188.0" }
 }
