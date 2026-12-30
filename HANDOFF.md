@@ -157,5 +157,6 @@ Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and
 
 ## What is left
 
+- The new option 9 (landmarks at their real size, mountains, trees; 30 December 2026) is only here and on GitHub Pages. Goody asked to keep the main site as it is: do not pack or push it to the real site's repo or Netlify until Goody says so. Then: `python -X utf8 mksite.py live` and the checks named above.
 - Goody and Mady choose a design, or a mix of parts. One of the seventeen: pick it in the editor and publish. A mix: change that design in `builder/themes/N/`, then pack it as above.
 - The photos in the sections under each design's globe are fixed. Mady can change the words there, not the pictures.
