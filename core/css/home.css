@@ -84,7 +84,9 @@ html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city
 
 /* city dots on the globe */
 .markers { position: absolute; inset: 0; z-index: 3; pointer-events: none; transition: opacity .3s; }
-.state-flying .markers, .state-city .markers { opacity: 0; }
+/* Hidden, not only see-through: on phones the bigger tap areas of the globe's pins would otherwise lie over the street map
+   unseen, and a tap on a street pin could open another city. */
+.state-flying .markers, .state-city .markers { opacity: 0; visibility: hidden; transition: opacity .3s, visibility 0s .3s; }
 .state-flying .markers .marker *, .state-city .markers .marker * { pointer-events: none; }
 .marker { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: none; transform-origin: 0 0; }
 .marker .hit, .marker .lbl, .pin .hit { pointer-events: auto; }
