@@ -152,6 +152,8 @@ Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and
 ## Worth knowing
 
 - In the previews the planner does not send emails, and the content is a copy from the day they were built.
+- **Do not run `mksite.py core` just to refresh the content**: it would also bring the main site's multi-city planner and typed city menus into the options, which are not styled for them. For content only, copy `site/content/cities/*.json` into `core/content/cities/` with `"img/` changed to `"../core/img/`.
+- The main site uses copies of these 3D models too (`site/js/`, loaded by `models.js`). After changing a model, copy it there.
 - The buildings come from OpenStreetMap through OpenFreeMap. The map data glues low houses of one height together, so a block can be larger than the building you see; `cutout.js` works outline by outline for that reason.
 - The landmarks are simplified models made for this site, not scans. The code still calls them `toys` in places.
 
