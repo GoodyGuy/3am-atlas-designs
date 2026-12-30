@@ -384,6 +384,9 @@ html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city
 .opening::before { content: ""; flex: none; width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--sun); border-right-color: transparent; animation: opening .8s linear infinite; }
 .opening.plain::before { display: none; }
 .opening.plain { padding: 13px 22px; border-radius: 18px; text-align: center; }
+/* the hint for the 3D view stays low, clear of the buildings it is about */
+.tilted .opening.plain { top: auto; bottom: 96px; left: 64%; }
+@media (max-width: 999px) { .tilted .opening.plain { bottom: 176px; left: 50%; } }
 @keyframes opening { to { transform: rotate(360deg); } }
 
 /* What is not on screen cannot be reached with the Tab key either. */
