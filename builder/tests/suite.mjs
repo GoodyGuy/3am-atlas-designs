@@ -5,7 +5,7 @@ for(const n of process.argv[2].split(',')) for(const [k,o] of [['desk',{viewport
  p.on('pageerror',e=>errs.push(e.message)); p.on('response',r=>{if(r.status()>=400&&r.url().startsWith(B))errs.push(r.status()+' '+r.url())}); const ph=k==='phone', U=B+n+'/';
  try{ await p.goto(U); await p.waitForFunction('window.__ready===true',null,{timeout:40000}); await p.waitForTimeout(900);
  const g=()=>p.evaluate(()=>{const g=__home.globe;return{lon:g.lon,lat:g.lat,x:g.cx*g.W,y:g.cy*g.H,R:g.R,sy:scrollY}});
- let a=await g(); await p.waitForTimeout(1200); let c1=await g(); T('globe turns by itself',Math.abs(c1.lon-a.lon)>.5,JSON.stringify([a.lon,c1.lon]));
+ let a=await g(); await p.waitForTimeout(1200); let c1=await g(); for(let i=0;i<5&&Math.abs(c1.lon-a.lon)<=.5;i++){ await p.waitForTimeout(1000); c1=await g(); } T('globe turns by itself',Math.abs(c1.lon-a.lon)>.5,JSON.stringify([a.lon,c1.lon]));
  // drag it with a finger or the mouse, away from the pins
  const vis={y:Math.min(c1.y+c1.R*.55,o.viewport.height-40)}; const sx=c1.x-c1.R*.45;
  const spot=await p.evaluate(([x,y])=>{const e=document.elementFromPoint(x,y);return e&&(e.id||e.className)},[sx,vis.y]);

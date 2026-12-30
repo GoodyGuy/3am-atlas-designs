@@ -82,6 +82,9 @@ npm run serve                  # http://localhost:5180/9/
 - `node src/been.mjs` makes the outlines of the countries Mady knows, which some designs colour in. Run it again when a city in a new country goes live.
 - After changing the real site's `site/`, run `core` and then every option, or they keep the old engine.
 - The 3D parts are in `builder/3d/`: `kit3d.js` (the stage all 3D globes share), `toys.js` (a small landmark model per city), `landmarks.js` (the attractions that stand on option 9's street map, in metres, at their real coordinates), `craft.js` (the shapes, finishes and light both are made with) and `nature.js` (mountains, trees, clouds). After changing those models run `python 3d/toyshots.py` and `python 3d/scenes.py` for the flat pictures of them. After changing `three-entry.js` run `npm run three`.
+- Where each of option 9's landmarks stands, how big it is and which way it faces comes from the map itself, not from the eye: pick the building's outline in `3d/sites_list.py`, run `python 3d/sites.py` (writes `sites.js`), then draw the model on it in `landmarks.js`. `cutout.js` takes the grey map blocks under a model out of the map tiles, and only those. From zoom 14.2 on a model is life size and grows with the map; farther out it keeps its size on the screen and steps aside for a neighbour.
+- The mountains are a short list of well-known peaks in `3d/peaks.py`, each with one of eight shapes. `python 3d/peaks.py` looks up where they are, checks every one against the measured height of the ground and writes `peaks.js`. A mountain waits while it would touch a city's model or a greater mountain.
+- Trees grow only where the map is green and nothing else is drawn. `3d/grove.js` works that out in a worker beside the page: doing it on the page froze a phone for seconds, so keep it there.
 - Option 9's clouds are a layer of their own around the globe, drifting at their own pace (`globe.js`). Its departures board is the one from 16: the rows come from `themes/lib.py` and the turning letters from `KIT.flaps`.
 - `themes/adapter.css` holds what all options share on top of the engine, such as the planner's buttons. It is copied by `core`.
 - `python front.py` rebuilds the front page. `node tests/cap.mjs 9` takes the pictures and `python mkpdf.py 9` makes the PDF.
@@ -90,6 +93,9 @@ Tests, run from `builder/` while `npm run serve` is running:
 
 ```
 node tests/suite.mjs 9         # the whole walk through one option, computer and phone
+node tests/fit9.mjs            # option 9: every landmark laid over the real map; bridges, boats and pools are the ones to look at
+node tests/cutout.mjs          # option 9: the map tiles still read the same after the blocks under the models are taken out
+node tests/trees9.mjs          # option 9: no tree in water, on a house, street or beach, or inside a landmark
 node tests/chain.mjs 9         # globe pin, city pin, street pin, card
 node tests/chain-ios.mjs 9     # the same in Safari's engine (first: npx playwright install webkit)
 node tests/maplinks.mjs 9      # every "Open the map" button
@@ -139,12 +145,14 @@ Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and
 - On a phone, tapping a pin always opens its card, and the places are a list that slides up and scrolls down, not a row that scrolls sideways.
 - The planner's map has the colours of its design too.
 - Option 9 is not a toy or a game: no "toy" wording, no "pick a toy", no "how to play". Fun and interactive, with the same look, the wobble, and clouds that do not turn with the globe.
+- Every landmark in option 9 has its real size and place on the map, in every city. It grows with the map and never covers a neighbour, a road or water.
+- Few mountains, only real summits, in different shapes, on the planet and on the zoomed-in map. No trees in water or inside landmarks.
 - Mady can change the site without special skills, and switch between the designs from the editor.
 
 ## Worth knowing
 
 - In the previews the planner does not send emails, and the content is a copy from the day they were built.
-- The buildings come from OpenStreetMap through OpenFreeMap. The map data glues low houses of one height together, which is why `street.js` in option 9 only removes tall blocks under a landmark.
+- The buildings come from OpenStreetMap through OpenFreeMap. The map data glues low houses of one height together, so a block can be larger than the building you see; `cutout.js` works outline by outline for that reason.
 - The landmarks are simplified models made for this site, not scans. The code still calls them `toys` in places.
 
 ## What is left

@@ -15,7 +15,7 @@ def sub(s,a,b,n=1):
 def core():
     if _p.call(['node','tools/build-content.mjs'],cwd=SITE): raise SystemExit('The list of cities could not be built.')      # the real site keeps this list out of git, so a fresh or old folder has none, or a stale one
     if os.path.exists(K): shutil.rmtree(K)
-    for d in ['js','css','content','img','vendor','fonts']: shutil.copytree(SRC+d,K+d)
+    for d in ['js','css','content','img','vendor','fonts']: shutil.copytree(SRC+d,K+d,ignore=shutil.ignore_patterns('words'))      # the page words are for the site's own editor
     os.makedirs(K+'img/earth',exist_ok=True)
     for f in ['day.webp','day2k.webp','night.webp','relief.webp']: shutil.copy(D+'assets/'+f,K+'img/earth/'+f)
     for f in glob.glob(K+'content/**/*.json',recursive=True):
@@ -42,6 +42,7 @@ def core():
       ("const rise = v => ['interpolate', ['linear'], ['zoom'], 13.8, 0, 15, v];","const rise = v => ['interpolate', ['linear'], ['zoom'], ...(globalThis.THEME?.lean ? [13, 0, 14.2, v] : [13.8, 0, 15, v])];"),
       ("minzoom: 13.8, filter:","minzoom: LEAN ? 13 : 13.8, filter:"),
       ("if (!on || map.getZoom() < 14.4) return;","if (!(on || leaning) || map.getZoom() < 14.4) return;"),
+      ("if (q.x < 0 || q.y < 0 || q.x > W || q.y > H) return;","if (q.x < 0 || q.y < 0 || q.x > W || q.y > H) return; if (map.queryRenderedFeatures(q, { layers: ['building'] }).some(f => f.properties.model)) { mine.set(p.id, []); return; }"),
       ("if (on) for (const p of ctx.pins())","if (on || leaning) for (const p of ctx.pins())"),
       ("  function start() {\n    on = true;","""  // Standing up without going anywhere: how such a design shows a region or a whole city.
   const ready = f => map.getLayer('building-shade') ? f() : map.once('style.load', f);
@@ -116,7 +117,7 @@ export function dressPage(name) { const top = document.querySelector('.page-top'
         open(f,'w').write(c)
     shutil.copy(D+'src/been.json',K+'content/been.json')
     open(K+'css/adapter.css','w').write(open(D+'themes/adapter.css').read())
-    shutil.copy(D+'themes/globes.js',J+'globes.js'); shutil.copy(D+'themes/theme-kit.js',J+'theme-kit.js'); shutil.copy(D+'3d/kit3d.js',J+'kit3d.js'); shutil.copy(D+'3d/toys.js',J+'toys.js'); shutil.copy(D+'3d/landmarks.js',J+'landmarks.js'); shutil.copy(D+'3d/craft.js',J+'craft.js'); shutil.copy(D+'3d/nature.js',J+'nature.js'); shutil.copy(D+'3d/three.js',K+'vendor/three.js'); shutil.copy(D+'src/cities.json',K+'js/cities.tmp'); os.remove(K+'js/cities.tmp'); open(J+'cities.js','w').write('window.CITIES='+json.dumps([{k:c[k] for k in ('id','name','country','lon','lat','blurb')} for c in json.load(open(D+'src/cities.json'))],ensure_ascii=False)+';'); L=open(D+'src/lands.json').read(); open(J+'lands.js','w').write('window.LANDS='+L+';\n')
+    shutil.copy(D+'themes/globes.js',J+'globes.js'); shutil.copy(D+'themes/theme-kit.js',J+'theme-kit.js'); shutil.copy(D+'3d/kit3d.js',J+'kit3d.js'); shutil.copy(D+'3d/toys.js',J+'toys.js'); shutil.copy(D+'3d/landmarks.js',J+'landmarks.js'); shutil.copy(D+'3d/sites.js',J+'sites.js'); shutil.copy(D+'3d/cutout.js',J+'cutout.js'); shutil.copy(D+'3d/grove.js',J+'grove.js'); shutil.copy(D+'3d/craft.js',J+'craft.js'); shutil.copy(D+'3d/nature.js',J+'nature.js'); shutil.copy(D+'3d/peaks.js',J+'peaks.js'); shutil.copy(D+'3d/three.js',K+'vendor/three.js'); shutil.copy(D+'src/cities.json',K+'js/cities.tmp'); os.remove(K+'js/cities.tmp'); open(J+'cities.js','w').write('window.CITIES='+json.dumps([{k:c[k] for k in ('id','name','country','lon','lat','blurb')} for c in json.load(open(D+'src/cities.json'))],ensure_ascii=False)+';'); L=open(D+'src/lands.json').read(); open(J+'lands.js','w').write('window.LANDS='+L+';\n')
     print('core',sum(os.path.getsize(os.path.join(a,f)) for a,_,fs in os.walk(K) for f in fs)//1048576,'MB')
 PAGES=['index','destinations','plan','discounts','about','work-with-me','disclosure','privacy']
 def option(n,live=False):      # live: the copy that goes into the real site's repo, see live()

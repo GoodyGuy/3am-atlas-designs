@@ -42,7 +42,7 @@ export function makeTilt(ctx) {
     const box = map.getCanvas(), W = box.clientWidth, H = box.clientHeight; let fresh = false;
     ctx.places().forEach(p => {
       if (mine.has(p.id) || T.model3d?.(p)) return;            // a design can put its own model there instead
-      const q = map.project([p.lon, p.lat]); if (q.x < 0 || q.y < 0 || q.x > W || q.y > H) return;
+      const q = map.project([p.lon, p.lat]); if (q.x < 0 || q.y < 0 || q.x > W || q.y > H) return; if (map.queryRenderedFeatures(q, { layers: ['building'] }).some(f => f.properties.model)) { mine.set(p.id, []); return; }
       const near = r => map.queryRenderedFeatures([[q.x - r, q.y - r], [q.x + r, q.y + r]], { layers: ['building'] }).map(f => puff(f, p)).filter(Boolean).sort((a, b) => a.gap - b.gap);
       let fs = near(1).filter(f => f.gap < 0); if (!fs.length) fs = near(9).slice(0, 1);          // a tower can be made of several parts: all of those over the pin
       mine.set(p.id, fs); fresh = true;
