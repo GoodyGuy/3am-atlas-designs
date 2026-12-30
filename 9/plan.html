@@ -37,8 +37,10 @@
   <div class="planwrap">
     <div>
       <div class="planhead"><h2 id="plan-title">Your plan</h2>
-        <div class="acts"><button class="btn quiet" type="button" id="shuffle">Shuffle</button><a class="btn" href="#send">Email it to me</a></div></div>
+        <div class="acts"><button class="btn quiet" type="button" id="shuffle">Shuffle</button><button class="btn quiet" type="button" id="keep">Save this plan</button><a class="btn" href="#send">Email it to me</a></div></div>
       <p class="plannote" id="plan-note"></p>
+      <p class="plannote">Use my plan as it is, or make it yours: change any place from its list, lock the ones you love, and shuffle the rest.</p>
+      <section class="kept" id="kept" aria-label="Saved plans" hidden><h3>Saved plans</h3><ul></ul></section>
       <section class="cost panel" id="cost" aria-label="Estimated price"></section>
       <div id="plan" aria-live="polite"></div>
 

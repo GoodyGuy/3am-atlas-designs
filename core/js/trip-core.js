@@ -5,7 +5,8 @@
 //   1. Take the city's pins in the kinds the visitor picked (stays are handled separately).
 //   2. Split them into one group per day by location, so a day stays in one part of town.
 //   3. Order each day by the best time for each stop (morning ... night), nearest stop first within a time.
-//   4. Give each stop a start time from how long the one before takes plus the trip between them.
+//   4. Make sure every place the visitor chose is in it (addStop), in place of one that was only a suggestion.
+//   5. Give each stop a start time from how long the one before takes plus the trip between them.
 
 export const PACES = [
   { key: 'easy', label: 'Easy', stops: 3 },
@@ -57,7 +58,7 @@ export function orderDay(city, ids, stayId) {
   return out.map(p => p.id);
 }
 
-// opts: { days, pace, kinds: ['do','eat','drink'], savedIds: [], stayId, seed }
+// opts: { days, pace, kinds: ['do','eat','drink'], savedIds: [], only, stayId, seed }. only: nothing but the saved ones.
 export function buildPlan(city, opts = {}) {
   const pace = PACES.find(p => p.key === opts.pace) || PACES[1], stops = pace.stops;
   const kinds = (opts.kinds && opts.kinds.length ? opts.kinds : KINDS).filter(k => KINDS.includes(k));
@@ -66,12 +67,13 @@ export function buildPlan(city, opts = {}) {
   const stayId = opts.stayId === 'none' ? null : (stays.find(p => p.id === opts.stayId) || stays[0] || {}).id || null;
 
   // Priority: pins the visitor saved, then the order Mady listed them in. "Shuffle" reorders the unsaved ones.
-  let pool = city.places.filter(p => kinds.includes(p.cat) && !p.trip);          // a day trip is a day of its own
+  let pool = opts.only ? [] : city.places.filter(p => kinds.includes(p.cat) && !p.trip);          // a day trip is a day of its own
   if (seed) { const r = rng(seed); pool = pool.map(p => [r(), p]).sort((a, b) => a[0] - b[0]).map(x => x[1]); }
   pool = [...pool.filter(p => savedIds.has(p.id)), ...pool.filter(p => !savedIds.has(p.id))];
   const wanted = Math.max(1, Math.min(MAX_DAYS, opts.days | 0 || 1));
   const nDays = Math.max(1, Math.min(wanted, Math.floor(pool.length / 3) || 1)); // never spread pins thinner than three a day
-  if (!pool.length) return { cityId: city.id, stayId, days: [], spare: [], wantedDays: wanted };
+  const withSaved = plan => [...savedIds].reduce((pl, id) => addStop(city, pl, id, { nights: wanted, pace: pace.key, keep: savedIds }) || pl, plan);
+  if (!pool.length) return withSaved({ cityId: city.id, stayId, days: [], spare: city.places.filter(p => p.cat !== 'stay' && !p.trip).map(p => p.id), wantedDays: wanted });
 
   // A day should not be all restaurants: cap each kind, unless the visitor only asked for one kind.
   const cap = kinds.length === 1 ? { [kinds[0]]: stops } : { eat: kinds.includes('do') ? Math.max(1, Math.round(stops * 0.4)) : stops, drink: stops >= 7 ? 2 : 1, do: stops };
@@ -101,11 +103,11 @@ export function buildPlan(city, opts = {}) {
     if (home) { home.push(g[0]); g.length = 0; }
   }
   const used = new Set(groups.flat().map(p => p.id));
-  return {
+  return withSaved({
     cityId: city.id, stayId, wantedDays: wanted,
     days: groups.filter(g => g.length).map(g => orderDay(city, g.map(p => p.id), stayId)),
     spare: pool.filter(p => !used.has(p.id)).map(p => p.id),
-  };
+  });
 }
 
 // Times and trips for one day. Returns { stops: [{ place, start, time, leg }], walkKm, rideLegs, area, end }.
@@ -127,7 +129,7 @@ export function scheduleDay(city, ids, stayId) {
 // Replace one stop with the closest unused pin of the same kind. Returns the new plan, or null if there is none left.
 export function swapStop(city, plan, d, i) {
   const m = byId(city), cur = m.get(plan.days[d][i]), day = plan.days[d].map(id => m.get(id));
-  const c = centroid(day), options = plan.spare.map(id => m.get(id)).filter(p => p && p.cat === cur.cat);
+  const c = centroid(day), options = plan.spare.map(id => m.get(id)).filter(p => p && p.cat === cur.cat && !p.trip);
   if (!options.length) return null;
   const pick = options.reduce((a, b) => (distKm(c, a) <= distKm(c, b) ? a : b));
   const days = plan.days.map(x => [...x]);
@@ -136,7 +138,53 @@ export function swapStop(city, plan, d, i) {
 }
 export function removeStop(city, plan, d, i) {
   const days = plan.days.map(x => [...x]), [gone] = days[d].splice(i, 1);
-  return { ...plan, days: days.filter(x => x.length), spare: [...plan.spare, gone] };
+  return { ...plan, days: days.filter(x => x.length), spare: plan.spare.filter(id => id !== gone) };      // taken out by hand: do not offer it again
+}
+// Puts one chosen place in the plan without touching the other days. With `day` it goes (or moves) to that day, else to the
+// day it fits best. A full day gives up a stop that is not in `keep`. Returns the new plan, or null when no day has room.
+export function addStop(city, plan, id, { day, nights = 1, pace, keep = new Set() } = {}) {
+  const m = byId(city), p = m.get(id), stops = (PACES.find(x => x.key === pace) || PACES[1]).stops;
+  if (!p || p.cat === 'stay') return null;
+  if (day === undefined && plan.days.flat().includes(id)) return plan;
+  const days = plan.days.map(d => d.filter(x => x !== id)), n = days.length, fresh = n < Math.min(MAX_DAYS, nights), loose = i => days[i].filter(x => !keep.has(x));
+  let d = day, out = [];
+  if (d === undefined && p.trip) {                                             // a day trip takes a day of its own, the one with the fewest chosen stops
+    d = fresh ? n : days.reduce((best, x, i) => (x.length - loose(i).length <= days[best].length - loose(best).length ? i : best), 0);
+    if (!fresh) out = loose(d);
+  } else if (d === undefined) {
+    const cost = i => { const x = days[i], near = distKm(centroid(x.map(id => m.get(id))), p) + 0.4 * x.length; return x.length < stops ? near : loose(i).length ? near + 0.5 : x.length < MAX_STOPS_PER_DAY ? near + 6 : Infinity; };
+    let best = fresh ? 1.5 : Infinity; d = n;
+    for (let i = 0; i < n; i++) if (cost(i) < best) { best = cost(i); d = i; }
+    if (best === Infinity) return null;
+    if (d < n && days[d].length >= stops) out = loose(d).sort((a, b) => (m.get(b).cat === p.cat) - (m.get(a).cat === p.cat)).slice(0, 1);
+  }
+  const left = (days[d] || []).filter(x => !out.includes(x));
+  if (left.length >= MAX_STOPS_PER_DAY) return null;
+  days[Math.min(d, n)] = orderDay(city, [...left, id], plan.stayId);
+  return { ...plan, days: days.filter(x => x.length), spare: [...plan.spare.filter(x => x !== id), ...out] };
+}
+// After a new plan is made: every locked place goes back to the day it was on. Whole days trade places where they can, so a day stays
+// in one part of town; otherwise the locked place trades with a stop that is not locked.
+export function holdDays(city, was, plan, ids) {
+  const m = byId(city), locked = new Set(ids), done = new Set(), days = plan.days.map(d => [...d]), at = (list, id) => list.findIndex(d => d.includes(id));
+  for (const id of [...locked].sort((a, b) => !!m.get(b)?.trip - !!m.get(a)?.trip)) {
+    const to = at(was.days, id), now = at(days, id);
+    if (to < 0 || now < 0 || to >= days.length) continue;
+    if (to !== now && ![...days[to], ...days[now]].some(x => done.has(x))) [days[to], days[now]] = [days[now], days[to]];
+    else if (to !== now) {
+      const loose = days[to].filter(x => !locked.has(x)), out = loose.find(x => m.get(x).cat === m.get(id).cat) || loose[0];
+      if (!out && days[to].length >= MAX_STOPS_PER_DAY) continue;
+      days[now] = days[now].filter(x => x !== id); days[to] = [...days[to].filter(x => x !== out), id]; if (out) days[now].push(out);
+    }
+    done.add(id);
+  }
+  return { ...plan, days: days.filter(d => d.length).map(d => orderDay(city, d, plan.stayId)) };
+}
+// Puts a chosen place where another stop was.
+export function replaceStop(city, plan, d, i, id) {
+  const days = plan.days.map(x => [...x]), old = days[d][i];
+  days[d][i] = id; days[d] = orderDay(city, days[d], plan.stayId);
+  return { ...plan, days, spare: [...plan.spare.filter(x => x !== id), old] };
 }
 
 // A plan as a short link: plan.html#c=lisbon&s=yes-lisbon-hostel&d=a,b,c|d,e
@@ -165,7 +213,7 @@ export const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 export const euro = n => '€' + n.toLocaleString('en-US', { maximumFractionDigits: 0 });
 
 // A trip as a link: the single-city link above, once per leg, with the arrival day and the nights added.
-export const encodeTrip = legs => legs.map(l => `${encodePlan(l.plan)}&a=${l.from}&n=${l.nights}${l.pace ? `&p=${l.pace}` : ''}`).join('&');
+export const encodeTrip = legs => legs.map(l => `${encodePlan(l.plan)}&a=${l.from}&n=${l.nights}${l.pace ? `&p=${l.pace}` : ''}${l.own ? '&o=1' : ''}`).join('&');
 export const splitTrip = hash => hash.replace(/^#/, '').split(/&(?=c=)/).filter(s => s.startsWith('c='));
 
 // What a trip could cost one person, in euros: beds, plus a day's spending in each city for each night there.

@@ -1,5 +1,5 @@
 import sys; sys.path.insert(0,D+'themes'); from lib import *
-TRIP=True; COLOR='#CDBDFF'; MOD=['globe.js','street.js']
+TRIP=True; COLOR='#CDBDFF'; MOD=['globe.js','street.js','seek.js']
 import glob as _g
 for f in _g.glob(D+'3d/toys/*.webp'): shutil.copy(f,O+'toy-'+os.path.basename(f))
 shutil.copy(D+'3d/toys/xcase.webp',O+'toy-new.webp')

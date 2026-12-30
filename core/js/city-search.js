@@ -1,6 +1,6 @@
 // A search box with a list of cities under it. Type part of a city or country, or open the list and pick.
 // Arrow keys, Enter and Escape work, and accents do not matter ("malaga" finds Málaga).
-const plain = s => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/ł/gi, 'l').toLowerCase();
+export const plain = s => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/ł/gi, 'l').toLowerCase();
 // Other names people type for the same place.
 const ALSO = { lisbon: 'lisboa', seville: 'sevilla', prague: 'praha', venice: 'venezia', krakow: 'cracow', london: 'england', edinburgh: 'scotland',
   'United Kingdom': 'uk great britain', Netherlands: 'holland', Czechia: 'czech republic' };
