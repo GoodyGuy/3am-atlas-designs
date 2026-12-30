@@ -12,6 +12,26 @@ import os,re,shutil,json,sys,glob
 SITE=_site(); SRC=SITE+'site/'; K=G+'core/'
 def sub(s,a,b,n=1):
     assert a in s,a[:110]; return s.replace(a,b,n) if n else s.replace(a,b)
+PLAN_EDITS=[("'line-color': '#1B0F52'","'line-color': globalThis.THEME?.core || '#1B0F52'"),("const r = await fetch('/api/send-itinerary', { method: 'POST', headers: { 'Content-Type': 'application/json' },","const r = await previewSend('/api/send-itinerary', { method: 'POST', headers: { 'Content-Type': 'application/json' },"),("const say = (kind, text)","// This is a design preview without the real site's email service, so sending stops here with a clear message.\nconst previewSend = async () => ({ json: async () => ({ ok: false, error: 'This is a design preview, so no email was sent. On the real site this button emails you the plan.' }) });\nconst say = (kind, text)"),
+  ("`${total} stops from Mady’s ${pool} pins.`","`${total} stops from Mady’s map.`")]
+def paint(f,to):      # the main site's fixed colours become the design's own
+    c=open(f).read(); c=re.sub(r'(?<![-\w])color: #fff(?![0-9a-fA-F])','color: var(--on, #fff)',c);
+    for x,y in [('#1B0F52','var(--onc, #1B0F52)'),('#40299F','var(--chip-h, #40299F)'),('#9F92E0','var(--faint, #9F92E0)'),('#E3DCFF','var(--ink-soft)'),('#5BE3AA','var(--mapbg, #5BE3AA)'),('rgba(228, 255, 243, .88)','var(--panel)'),('#0B5B4B','var(--panel-soft)'),('rgba(34, 19, 107, .95)','var(--panel)'),('display: grid; place-items: center; background: rgba(18, 10, 61, .72); color: var(--on, #fff)','display: grid; place-items: center; background: rgba(12, 12, 24, .72); color: #fff'),('.pick-x:hover { background: var(--chip); color: var(--on, #fff)','.pick-x:hover { background: var(--chip); color: var(--ink)'),('.stop .tools button:hover { color: var(--on, #fff)','.stop .tools button:hover { color: var(--ink)')]: c=c.replace(x,y)
+    open(to,'w').write(c)
+# The main site's trip planner (several cities, dates, a pace per city, price) for the designs that ask for it with TRIP=True
+# in their theme.py. The others keep the one-city planner in core/js/plan.js. Run it after the planner on the main site changes.
+def trip():
+    J=K+'js/'
+    def put(f,to,pairs):
+        s=open(SRC+'js/'+f).read()
+        for p in pairs: s=sub(s,*p)
+        open(J+to,'w').write(s)
+    put('content-core.js','content-core.js',[]); put('city-search.js','city-search.js',[('<span class="np chip">${c.count} pins</span>','')])
+    put('itinerary-core.js','trip-core.js',[("export const DAY_COLORS = [","export const DAY_COLORS = globalThis.THEME?.days || [")])
+    put('plan.js','trip.js',PLAN_EDITS+[("'./itinerary-core.js'","'./trip-core.js'")])
+    paint(SRC+'css/pages.css',K+'css/trip.css')
+ONE_CITY=[('about',"your cities and dates. It lines the pins up into days that each stay in one part of town, estimates the price, and","the city and how many days you have. It lines the pins up into days that each stay in one part of town, and"),
+  ('privacy','(cities, dates, pace)','(city, days, pace)'),('privacy','your trip (cities, dates and stops) are sent','the list of stops are sent')]
 def core():
     if _p.call(['node','tools/build-content.mjs'],cwd=SITE): raise SystemExit('The list of cities could not be built.')      # the real site keeps this list out of git, so a fresh or old folder has none, or a stale one
     if os.path.exists(K): shutil.rmtree(K)
@@ -30,11 +50,10 @@ def core():
     s=open(J+'ui.js').read(); a,b=s.index('export function pinSVG'),s.index('export const cursorSVG'); part=s[a:b].replace('fill="#1B0F52"','fill="${CORE}"').replace('"evenodd" d="${p}"','"evenodd" d="${p}"').replace('fill="#FFFFFF" fill-rule','fill="${MARK}" fill-rule').replace('font-size="19" fill="#FFFFFF"','font-size="19" fill="${MARK}"').replace('Nunito, sans-serif','${T.num || "Nunito"}, sans-serif'); s=s[:a]+part+s[b:]
     i=s.index("['#2A1A7A'"); j=s.index(']',i)+1; s=s[:i]+"(T.tile || "+s[i:j]+")"+s[j:]; open(J+'ui.js','w').write(s)
     ed('destinations.js',[("box-shadow:0 0 0 2.5px #1B0F52","box-shadow:0 0 0 2.5px ${globalThis.THEME?.core || '#1B0F52'}")])
-    ed('plan.js',[("'line-color': '#1B0F52'","'line-color': globalThis.THEME?.core || '#1B0F52'"),("const r = await fetch('/api/send-itinerary', { method: 'POST', headers: { 'Content-Type': 'application/json' },","const r = await previewSend('/api/send-itinerary', { method: 'POST', headers: { 'Content-Type': 'application/json' },"),("const say = (kind, text)","// This is a design preview without the real site's email service, so sending stops here with a clear message.\nconst previewSend = async () => ({ json: async () => ({ ok: false, error: 'This is a design preview, so no email was sent. On the real site this button emails you the plan.' }) });\nconst say = (kind, text)")])
+    ed('plan.js',PLAN_EDITS)
     ed('itinerary-core.js',[("export const DAY_COLORS = [","export const DAY_COLORS = globalThis.THEME?.days || [")])
     # No totals anywhere: the designs talk about places, not about how many there are.
     ed('page.js',[("`${names.length} cities are on the map so far, from ${names[0]} to ${names.at(-1)}. The rest are being pinned city by city.`","`From ${names[0]} to ${names.at(-1)}, with more being pinned city by city.`")])
-    ed('plan.js',[("`${total} stops from Mady’s ${pool} pins.`","`${total} stops from Mady’s map.`")])
     ed('destinations.js',[('<span class="chip">${c.places.length} pins</span>','')])
     ed('home.js',[('<span class="chip">${c.places.length} pins</span>',''),('Mady’s ${city.places.length} places','Mady’s places')])
     # A design can let its regions stand up (theme.lean, in degrees). A city (T.now) opens flat, as everywhere; its 3D button does the rest.
@@ -111,10 +130,7 @@ export function dressPage(name) { const top = document.querySelector('.page-top'
     for id_ in ['n-cities']: h=sub(h,f"document.getElementById('{id_}').textContent = ",f"if (document.getElementById('{id_}')) document.getElementById('{id_}').textContent = ")
     h=sub(h,"document.getElementById(b.dataset.to).scrollIntoView","document.getElementById(b.dataset.to)?.scrollIntoView")
     open(J+'home.js','w').write(h)
-    for f in glob.glob(K+'css/*.css'):
-        c=open(f).read(); c=re.sub(r'(?<![-\w])color: #fff(?![0-9a-fA-F])','color: var(--on, #fff)',c);
-        for x,y in [('#1B0F52','var(--onc, #1B0F52)'),('#40299F','var(--chip-h, #40299F)'),('#9F92E0','var(--faint, #9F92E0)'),('#E3DCFF','var(--ink-soft)'),('#5BE3AA','var(--mapbg, #5BE3AA)'),('rgba(228, 255, 243, .88)','var(--panel)'),('#0B5B4B','var(--panel-soft)'),('rgba(34, 19, 107, .95)','var(--panel)'),('display: grid; place-items: center; background: rgba(18, 10, 61, .72); color: var(--on, #fff)','display: grid; place-items: center; background: rgba(12, 12, 24, .72); color: #fff'),('.pick-x:hover { background: var(--chip); color: var(--on, #fff)','.pick-x:hover { background: var(--chip); color: var(--ink)'),('.stop .tools button:hover { color: var(--on, #fff)','.stop .tools button:hover { color: var(--ink)')]: c=c.replace(x,y)
-        open(f,'w').write(c)
+    for f in glob.glob(K+'css/*.css'): paint(f,f)
     shutil.copy(D+'src/been.json',K+'content/been.json')
     open(K+'css/adapter.css','w').write(open(D+'themes/adapter.css').read())
     shutil.copy(D+'themes/globes.js',J+'globes.js'); shutil.copy(D+'themes/theme-kit.js',J+'theme-kit.js'); shutil.copy(D+'3d/kit3d.js',J+'kit3d.js'); shutil.copy(D+'3d/toys.js',J+'toys.js'); shutil.copy(D+'3d/landmarks.js',J+'landmarks.js'); shutil.copy(D+'3d/sites.js',J+'sites.js'); shutil.copy(D+'3d/cutout.js',J+'cutout.js'); shutil.copy(D+'3d/grove.js',J+'grove.js'); shutil.copy(D+'3d/craft.js',J+'craft.js'); shutil.copy(D+'3d/nature.js',J+'nature.js'); shutil.copy(D+'3d/peaks.js',J+'peaks.js'); shutil.copy(D+'3d/three.js',K+'vendor/three.js'); shutil.copy(D+'src/cities.json',K+'js/cities.tmp'); os.remove(K+'js/cities.tmp'); open(J+'cities.js','w').write('window.CITIES='+json.dumps([{k:c[k] for k in ('id','name','country','lon','lat','blurb')} for c in json.load(open(D+'src/cities.json'))],ensure_ascii=False)+';'); L=open(D+'src/lands.json').read(); open(J+'lands.js','w').write('window.LANDS='+L+';\n')
@@ -128,10 +144,14 @@ def option(n,live=False):      # live: the copy that goes into the real site's r
     for f in ['theme.css','theme.js']: shutil.copy(T+f,O+f)
     for f in glob.glob(T+'files/*'): shutil.copy(f,O)
     for p in PAGES+['404']*live:
-        s=open(SRC+p+'.html').read(); s=re.sub(r'\n<link rel="preload"[^>]*>','',s)
+        t9=p=='plan' and ns.get('TRIP'); s=open(D+'src/plan-one.html' if p=='plan' and not t9 else SRC+p+'.html').read().replace('<script type="module" src="js/models.js"></script>\n','')      # models.js: the designs bring their own 3D models
+        if not ns.get('TRIP'):      # what the pages say about the planner, where it still plans one city
+            for q,a,b in ONE_CITY: s=sub(s,a,b) if q==p else s
+        if t9: s=s.replace('js/plan.js','js/trip.js').replace('css/pages.css','css/trip.css')
+        s=re.sub(r'\n<link rel="preload"[^>]*>','',s)
         if not live: s=re.sub(r'\n<meta (property|name)="(og|twitter):[^>]*>','',s); s=re.sub(r'\n<link rel="canonical"[^>]*>','',s)
         s=re.sub(r'(href|src)="(css|js|vendor|fonts|img)/',r'\1="../core/\2/',s)
-        s=re.sub(r'(<link rel="stylesheet" href="../core/css/(home|pages)\.css">)',r'\1\n<link rel="stylesheet" href="../core/css/adapter.css">\n<link rel="stylesheet" href="theme.css">',s)
+        s=re.sub(r'(<link rel="stylesheet" href="../core/css/(home|pages|trip)\.css">)',r'\1\n<link rel="stylesheet" href="../core/css/adapter.css">\n<link rel="stylesheet" href="theme.css">',s)
         if not live: s=s.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="robots" content="noindex">',1)
         k=s.index('<script type="module"'); extra='<script src="../core/js/lands.js"></script>\n' if p=='index' and ns.get('LANDS',True) else ''
         extra+='<script src="../core/js/globes.js"></script>\n'+('<script src="../core/js/cities.js"></script>\n' if ns.get('MOD') else '') if p=='index' else ''
@@ -163,7 +183,7 @@ def live():
             if rel.startswith('content/') and rel!='content/been.json' or rel=='js/cities.js': continue      # the real site's own content is used, and this list is made from it
             if rel.endswith(('.js','.css')):
                 s=here(b.decode()).replace('\r\n','\n')
-                if rel=='js/plan.js': s=re.sub(r"\n// This is a design preview[^\n]*\nconst previewSend = [^\n]*",'',s); s=sub(s,'await previewSend(','await fetch('); assert 'previewSend' not in s
+                if rel in ('js/plan.js','js/trip.js'): s=re.sub(r"\n// This is a design preview[^\n]*\nconst previewSend = [^\n]*",'',s); s=sub(s,'await previewSend(','await fetch('); assert 'previewSend' not in s
                 b=s.encode()
             if os.path.exists(SRC+rel) and open(SRC+rel,'rb').read().replace(b'\r\n',b'\n')==b.replace(b'\r\n',b'\n'): continue
             os.makedirs(os.path.dirname(LIVE+'core/'+rel),exist_ok=True); open(LIVE+'core/'+rel,'wb').write(b)
@@ -180,6 +200,7 @@ def live():
 if __name__=='__main__':
     a=sys.argv[1:]; pack='live' in a
     if 'core' in a: core()
+    if 'core' in a or 'trip' in a: trip()
     for n in a:
         if n.isdigit(): option(n); print('option',n)
     if pack: live()

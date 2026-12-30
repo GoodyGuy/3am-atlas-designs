@@ -17,6 +17,7 @@ export function parseCoords(s) {
 }
 export const slug = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
 const str = v => (v == null ? '' : String(v).trim());
+const num = (v, max) => Math.min(max, Math.max(0, +v || 0));
 
 // One place. Returns null if it cannot go on the map (no name, or coordinates that do not read).
 export function normPlace(p, used = new Set()) {
@@ -33,10 +34,10 @@ export function normPlace(p, used = new Set()) {
     what: str(p.what),
     // Placeholder notes and links stay in the editor (ticked as samples) but visitors never see them.
     why: p.whyIsSample === true ? '' : str(p.why), whyIsSample: p.whyIsSample === true,
-    price: str(p.price), when: WHENS.includes(str(p.when)) ? str(p.when) : 'afternoon', mins: Math.min(600, Math.max(10, Math.round(+p.mins) || 60)),
+    price: str(p.price), night: cat === 'stay' ? num(p.night, 5000) : 0, when: WHENS.includes(str(p.when)) ? str(p.when) : 'afternoon', mins: Math.min(600, Math.max(10, Math.round(+p.mins) || 60)),
     website: str(p.website),
     booking: { label: str(book.label), url: str(book.url) },
-    affiliate: aff.isSample === true ? { url: '', code: '', isSample: true } : { url: str(aff.url), code: str(aff.code), isSample: false },
+    affiliate: aff.isSample === true ? { url: '', code: '', off: 0, isSample: true } : { url: str(aff.url), code: str(aff.code), off: num(aff.off, 90), isSample: false },
     photos: (Array.isArray(p.photos) ? p.photos : []).filter(x => x && str(x.src)).slice(0, 3)
       .map(x => ({ src: str(x.src), alt: str(x.alt), credit: str(x.credit), license: str(x.license), source: str(x.source), from: str(x.from) })),
     google: { placeId: str(g.placeId), query: str(g.query) || [str(p.name), str(p.address)].filter(Boolean).join(', ') },
@@ -55,7 +56,7 @@ export function normCity(id, raw) {
   const center = pick ? [pick.lon, pick.lat] : pinBounds ? [(pinBounds[0][0] + pinBounds[1][0]) / 2, (pinBounds[0][1] + pinBounds[1][1]) / 2] : [0, 20];
   return {
     id, name: str(raw.name) || id, country: str(raw.country), blurb: str(raw.blurb), note: str(raw.note),
-    status: raw.status === 'draft' ? 'draft' : 'live',
+    status: raw.status === 'draft' ? 'draft' : 'live', daily: num(raw.daily, 5000),
     places, pinBounds: pinBounds || [[center[0] - 0.05, center[1] - 0.05], [center[0] + 0.05, center[1] + 0.05]], center,
     // How far the map may be dragged away from the city: about 250 km each way, enough for any day trip.
     maxBounds: [[center[0] - 3.2, center[1] - 2.2], [center[0] + 3.2, center[1] + 2.2]],

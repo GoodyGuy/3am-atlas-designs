@@ -28,3 +28,6 @@ footer.site{color:#F4F0FF;border-top:0}footer.site .foot-in p,footer.site .small
 .markers .lbl{transition:opacity .2s,background .15s}.markers .lbl.tucked{opacity:0;pointer-events:none}.marker:hover .lbl.tucked{opacity:1}
 @media(min-width:1000px) and (max-width:1240px){.dep9 .gt{display:none}.dep9{gap:0 20px}}
 @media(prefers-reduced-motion:reduce){.jet9,.dep9 i.fl b{animation:none}}
+
+.leg input.field{color-scheme:light}.leg .find .menu{box-shadow:0 0 0 2px #CDBDFF,0 14px 30px rgba(42,26,107,.28)}
+@media(min-width:1000px) and (max-width:1240px){.page-top[data-page=plan] .lead p{max-width:48%}}

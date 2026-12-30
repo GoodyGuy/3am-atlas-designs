@@ -152,6 +152,7 @@ Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and
 ## Worth knowing
 
 - In the previews the planner does not send emails, and the content is a copy from the day they were built.
+- The multi-city planner (cities with dates, a pace for each city, estimated price, price with Mady's discounts) is on the main site and on option 9 (Goody, 30 December 2026). A design gets it with `TRIP=True` in its `theme.py`; the others keep the one-city planner. After changing the planner on the main site, run `python builder/mksite.py trip 9 live` in the designs repo: it makes `core/js/trip.js`, `trip-core.js` and `core/css/trip.css` from the main site's files. `/api/send-itinerary` accepts both kinds of plan.
 - **Do not run `mksite.py core` just to refresh the content**: it would also bring the main site's multi-city planner and typed city menus into the options, which are not styled for them. For content only, copy `site/content/cities/*.json` into `core/content/cities/` with `"img/` changed to `"../core/img/`.
 - The main site uses copies of these 3D models too (`site/js/`, loaded by `models.js`). After changing a model, copy it there.
 - The buildings come from OpenStreetMap through OpenFreeMap. The map data glues low houses of one height together, so a block can be larger than the building you see; `cutout.js` works outline by outline for that reason.
