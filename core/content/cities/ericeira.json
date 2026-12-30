@@ -5,6 +5,7 @@
   "note": "Surf town",
   "blurb": "A white-and-blue surf town on the coast north-west of Lisbon.",
   "centre": "38.9720, -9.4170",
+  "daily": 40,
   "places": [
     {
       "name": "WOT Hostel",
@@ -25,7 +26,8 @@
       "google": {
         "query": "WOT Hostel, Rua do Paço, Ericeira, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 22
     },
     {
       "name": "Praia dos Pescadores",
@@ -66,7 +68,8 @@
       "google": {
         "query": "Tik Tak, Rua 5 de Outubro 7, Ericeira, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://restaurantetiktak.wordpress.com/"
     },
     {
       "name": "Hemingway's",
@@ -126,7 +129,8 @@
       "google": {
         "query": "GiG (Green is Good), Travessa da Misericórdia, Ericeira, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://gigericeira.com/"
     },
     {
       "name": "O Pãozinho das Marias",
@@ -208,7 +212,8 @@
       "google": {
         "query": "Secret Oven, Rua do Norte 37, 2655-330 Ericeira, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.secretovenpizza.com/"
     },
     {
       "name": "Tubo",
@@ -545,7 +550,8 @@
       "google": {
         "query": "Marisqueira Ribamar, EN 247, Ericeira, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.marisqueiraribamar.com/"
     },
     {
       "name": "Santa Marta Lounge Café",

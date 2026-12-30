@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Pierogi, candlelit bars in Kazimierz and a grand main square.",
   "centre": "50.0570, 19.9450",
+  "daily": 20,
   "places": [
     {
       "name": "Let's Rock Party Hostel",
@@ -25,7 +26,8 @@
       "google": {
         "query": "Let's Rock Party Hostel, Grodzka 34, 31-044 Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 11
     },
     {
       "name": "Main Square",
@@ -55,7 +57,8 @@
       "google": {
         "query": "Main Square, Rynek Główny, Krakow, Poland"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q770631"
+      "whatSource": "https://www.wikidata.org/wiki/Q770631",
+      "website": "https://krakow.travel/en/"
     },
     {
       "name": "Milk bar (Bar Mleczny Pod Temidą)",
@@ -76,7 +79,8 @@
       "google": {
         "query": "Milk bar (Bar Mleczny Pod Temidą), Grodzka 43, Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://podtemida.pl/"
     },
     {
       "name": "Alchemia",
@@ -127,7 +131,8 @@
       "google": {
         "query": "Cloth Hall, Rynek Główny 3, 31-042 Krakow, Poland"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1072350"
+      "whatSource": "https://www.wikidata.org/wiki/Q1072350",
+      "website": "https://mnk.pl/oddzialy/sukiennice/"
     },
     {
       "name": "Glonojad",
@@ -241,7 +246,8 @@
       "google": {
         "query": "Przystanek Pierogarnia, Bonerowska 14, 30-962 Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://przystanek-pierogarnia.pl/"
     },
     {
       "name": "Singer (now Kraina Szeptów)",
@@ -281,7 +287,8 @@
       "google": {
         "query": "Dragon's Den, Dragon's Den, Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://wawel.krakow.pl/en"
     },
     {
       "name": "Marble Cafe",
@@ -590,7 +597,8 @@
       "google": {
         "query": "Mercy Brown, Floriana Straszewskiego 28, 31-101 Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.mercybrown.pl/"
     },
     {
       "name": "Vistula boulevards",
@@ -672,7 +680,8 @@
       "google": {
         "query": "Sąsiedzi, Miodowa, Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://sasiedzi.oberza.pl/index.html"
     },
     {
       "name": "MOCAK",
@@ -785,7 +794,8 @@
       "google": {
         "query": "Wedel, Rynek Główny 46, Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://wedelpijalnie.pl/"
     },
     {
       "name": "Filthy Burger",
@@ -848,7 +858,8 @@
       "google": {
         "query": "Equipo, Kazimierza Pułaskiego 22, 30-305 Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://equipocyclingspot.cc/"
     },
     {
       "name": "Lajkonik",
@@ -868,7 +879,8 @@
       "google": {
         "query": "Lajkonik, Starowiślna, Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://lajkonik-pik.pl/en/"
     },
     {
       "name": "Yoko",
@@ -889,7 +901,8 @@
       "google": {
         "query": "Yoko, Lipowa 6A, 30-702 Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://yokokrk.pl/"
     },
     {
       "name": "Placek Wolnica",
@@ -971,7 +984,8 @@
       "google": {
         "query": "Pizzatopia, Senacka, Krakow, Poland"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://pizzatopia.com/"
     },
     {
       "name": "Starka",
@@ -1085,7 +1099,8 @@
       "google": {
         "query": "Nowa Huta, Krakow, Lesser Poland Voivodeship, Poland"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q9248441"
+      "whatSource": "https://www.wikidata.org/wiki/Q9248441",
+      "website": "https://muzeumkrakowa.pl/oddzialy/muzeum-nowej-huty"
     },
     {
       "name": "Wieliczka Salt Mine",
@@ -1116,7 +1131,8 @@
       "google": {
         "query": "Wieliczka Salt Mine, Wieliczka, Wieliczka County, Poland"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q454019"
+      "whatSource": "https://www.wikidata.org/wiki/Q454019",
+      "website": "https://www.wieliczka-saltmine.com/"
     },
     {
       "name": "Auschwitz-Birkenau",
@@ -1179,7 +1195,8 @@
       "google": {
         "query": "Zakopane, Zakopane, Tatra County, Poland"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q144786"
+      "whatSource": "https://www.wikidata.org/wiki/Q144786",
+      "website": "https://www.zakopane.pl/en"
     },
     {
       "name": "Ojców National Park",
@@ -1210,7 +1227,8 @@
       "google": {
         "query": "Ojców National Park, Ojców, Kraków County, Poland"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q842133"
+      "whatSource": "https://www.wikidata.org/wiki/Q842133",
+      "website": "https://opn.gov.pl/"
     }
   ]
 }

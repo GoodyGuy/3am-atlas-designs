@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Tiled churches, port cellars and sunset over the Douro.",
   "centre": "41.1480, -8.6150",
+  "daily": 45,
   "places": [
     {
       "name": "The Passenger Hostel",
@@ -25,7 +26,8 @@
       "google": {
         "query": "The Passenger Hostel, Praça Almeida Garrett, 4000-069 Porto, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 22
     },
     {
       "name": "Onefam Hostel",
@@ -46,7 +48,8 @@
       "google": {
         "query": "Onefam Hostel, Rua Chã 89, 4000-052 Porto, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 19
     },
     {
       "name": "Crystal Palace Gardens",
@@ -233,7 +236,8 @@
       "google": {
         "query": "Dom Luís I Bridge, Ponte Dom Luís I, Porto, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://visitporto.travel/en-GB/poi/5cd04b46f979e00001234af3"
     },
     {
       "name": "Mercado do Bolhão",
@@ -326,7 +330,8 @@
       "google": {
         "query": "Early, Rua dos Bragas 351, Porto, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://early.pt/"
     },
     {
       "name": "Donko Gelato",
@@ -346,7 +351,8 @@
       "google": {
         "query": "Donko Gelato, Rua de Rodrigues Sampaio 176, Porto, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.donko.pt/"
     },
     {
       "name": "Café Santiago",
@@ -522,7 +528,8 @@
       "google": {
         "query": "Cervejaria Gazela, Travessa de Cimo de Vila 4, 4000-171 Porto, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://cervejariagazela.pt/"
     },
     {
       "name": "Graham's Port Lodge",
@@ -542,7 +549,8 @@
       "google": {
         "query": "Graham's Port Lodge, Rua do Agro 141, 4400-003 Vila Nova de Gaia, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.grahams-port.com/visit-us"
     },
     {
       "name": "Emiglia",
@@ -604,7 +612,8 @@
       "google": {
         "query": "Taylor's, Rua do Choupelo 250, 4400-088 Vila Nova de Gaia, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.taylor.pt/en"
     },
     {
       "name": "Combi Coffee",
@@ -645,7 +654,8 @@
       "google": {
         "query": "Fábrica da Nata, Rua da Glória, Porto, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://fabricadanata.pt/"
     },
     {
       "name": "La Perpetua",
@@ -830,7 +840,8 @@
       "google": {
         "query": "São Bento station, Rua da Madeira, Porto, Portugal"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q579250"
+      "whatSource": "https://www.wikidata.org/wiki/Q579250",
+      "website": "https://www.cp.pt/en"
     },
     {
       "name": "Stage 79",
@@ -900,7 +911,8 @@
       "google": {
         "query": "Leitaria da Quinta do Paço, Praça Guilherme Gomes Fernandes 47/51, 4050-297 Porto, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://leitariadaquintadopaco.com/"
     },
     {
       "name": "Clérigos Tower",
@@ -961,7 +973,8 @@
       "google": {
         "query": "Time Out Market Porto, Praça de Almeida Garrett, Porto, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.timeout.com/time-out-market-porto"
     },
     {
       "name": "Rua das Flores",
@@ -1001,7 +1014,8 @@
       "google": {
         "query": "WOW Porto, Rua do Choupelo, Vila Nova de Gaia, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://wow.pt/"
     },
     {
       "name": "Pinhão, Douro Valley",
@@ -1063,7 +1077,8 @@
       "google": {
         "query": "Guimarães, Guimarães, Braga, Portugal"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q2658498"
+      "whatSource": "https://www.wikidata.org/wiki/Q2658498",
+      "website": "https://www.visitguimaraes.travel/"
     },
     {
       "name": "Aveiro",
@@ -1094,7 +1109,8 @@
       "google": {
         "query": "Aveiro, Aveiro, Portugal"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q485581"
+      "whatSource": "https://www.wikidata.org/wiki/Q485581",
+      "website": "https://www.cm-aveiro.pt/visitantes"
     },
     {
       "name": "Costa Nova",
@@ -1146,7 +1162,8 @@
       "google": {
         "query": "Peneda-Gerês National Park, Terras de Bouro, Braga, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://natural.pt/protected-areas/parque-nacional-peneda-geres"
     }
   ]
 }

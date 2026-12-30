@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Rooftops, parks, tapas and hidden cocktail bars in the Spanish capital.",
   "centre": "40.4180, -3.7000",
+  "daily": 45,
   "places": [
     {
       "name": "The Hat Madrid",
@@ -25,7 +26,8 @@
       "google": {
         "query": "The Hat Madrid, Calle Imperial 9, 28012 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 32
     },
     {
       "name": "2060 The Newton Hostel",
@@ -45,7 +47,9 @@
       "google": {
         "query": "2060 The Newton Hostel, Calle de la Cabeza 11, 28012 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 19,
+      "website": "https://2060hostelandmarket.com/"
     },
     {
       "name": "Parque de El Retiro",
@@ -75,7 +79,8 @@
       "google": {
         "query": "Parque de El Retiro, Paseo Julio Romero de Torres, Madrid, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1131807"
+      "whatSource": "https://www.wikidata.org/wiki/Q1131807",
+      "website": "https://www.madridcitytourism.com/en/points-of-interest/parque-del-retiro"
     },
     {
       "name": "Falafeleria",
@@ -96,7 +101,8 @@
       "google": {
         "query": "Falafeleria, Calle de Santa Bárbara 4, 28004 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.falafeleria.es/"
     },
     {
       "name": "The Pub Crawl Company",
@@ -116,7 +122,8 @@
       "google": {
         "query": "The Pub Crawl Company, Puerta del Sol, Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://thepubcrawlcompany.com/"
     },
     {
       "name": "Palacio de Cristal",
@@ -146,7 +153,8 @@
       "google": {
         "query": "Palacio de Cristal, Paseo Julio Romero de Torres, Madrid, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q2420025"
+      "whatSource": "https://www.wikidata.org/wiki/Q2420025",
+      "website": "https://www.madridcitytourism.com/en/points-of-interest/palacio-de-cristal"
     },
     {
       "name": "Federal Café",
@@ -166,7 +174,8 @@
       "google": {
         "query": "Federal Café, Plaza de las Comendadoras 9, 28015 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.federalcafe.es/"
     },
     {
       "name": "Delish Vegan Doughnuts",
@@ -228,7 +237,8 @@
       "google": {
         "query": "Salvador Bachiller, Calle de la Montera 37, 28013 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.salvadorbachiller.es/"
     },
     {
       "name": "Chuka Ramen Bar",
@@ -249,7 +259,8 @@
       "google": {
         "query": "Chuka Ramen Bar, Calle de Echegaray 9, 28014 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://chukaramenbar.com/"
     },
     {
       "name": "Teatro Kapital",
@@ -342,7 +353,8 @@
       "google": {
         "query": "Churrería Madrid 1883, Calle del Espíritu Santo 8, 28004 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.churreriamadrid1883.es/"
     },
     {
       "name": "Casa Macareno",
@@ -363,7 +375,8 @@
       "google": {
         "query": "Casa Macareno, Calle de San Vicente Ferrer 44, 28004 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://casamacareno.com/"
     },
     {
       "name": "Plaza Mayor",
@@ -383,7 +396,8 @@
       "google": {
         "query": "Plaza Mayor, Plaza Mayor 27, 28012 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.madridcitytourism.com/en/points-of-interest/plaza-mayor-madrid"
     },
     {
       "name": "Yerbabuena",
@@ -465,7 +479,8 @@
       "google": {
         "query": "Puerta del Sol, Puerta del Sol, Madrid, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q427163"
+      "whatSource": "https://www.wikidata.org/wiki/Q427163",
+      "website": "https://www.madridcitytourism.com/en/points-of-interest/puerta-del-sol"
     },
     {
       "name": "Zenith",
@@ -485,7 +500,8 @@
       "google": {
         "query": "Zenith, Calle del Desengaño, Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.zenithcaffe.es/"
     },
     {
       "name": "Antigua Pastelería del Pozo",
@@ -558,7 +574,8 @@
       "google": {
         "query": "El Rastro, Calle de Carlos Arniches 3-5, 28005 Madrid, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q2916187"
+      "whatSource": "https://www.wikidata.org/wiki/Q2916187",
+      "website": "https://www.madridcitytourism.com/en/points-of-interest/el-rastro"
     },
     {
       "name": "Mad Mad Vegan",
@@ -632,7 +649,8 @@
       "google": {
         "query": "Atocha station garden, Intercambiador de Atocha, Madrid, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q23093"
+      "whatSource": "https://www.wikidata.org/wiki/Q23093",
+      "website": "https://www.madridcitytourism.com/en/points-of-interest/estacion-de-atocha"
     },
     {
       "name": "Alma Nomad",
@@ -672,7 +690,8 @@
       "google": {
         "query": "The baking nuns (Corpus Christi), Plaza del Conde de Miranda 3, 28005 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.madrid.es/vgn-ext-templating/v/index.jsp?vgnextchannel=9e4c43db40317010VgnVCM100000dc0ca8c0RCRD&vgnextoid=e5f03d232e91f010VgnVCM1000000b205a0aRCRD"
     },
     {
       "name": "Casa Julio",
@@ -713,7 +732,8 @@
       "google": {
         "query": "Templo de Debod, Calle Profesor Martín Almagro Basch, Madrid, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1140249"
+      "whatSource": "https://www.wikidata.org/wiki/Q1140249",
+      "website": "https://www.madridcitytourism.com/en/points-of-interest/jardines-del-templo-de-debod"
     },
     {
       "name": "Malacatín",
@@ -775,7 +795,8 @@
       "google": {
         "query": "Corral de la Morería, Calle de la Morería 17, 28005 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.corraldelamoreria.com/"
     },
     {
       "name": "Pum Pum Café",
@@ -858,7 +879,8 @@
       "google": {
         "query": "Mercado de San Miguel, Plaza de San Miguel, 28005 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://mercadodesanmiguel.es/"
     },
     {
       "name": "Cardamomo",
@@ -878,7 +900,8 @@
       "google": {
         "query": "Cardamomo, Calle de Echegaray 15, 28014 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://cardamomo.com/en/"
     },
     {
       "name": "Takos al Pastor",
@@ -1023,7 +1046,8 @@
       "google": {
         "query": "Jack's Library, Calle de Santo Tomé 6, 28004 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.jackslibrary.com/"
     },
     {
       "name": "Misión Café",
@@ -1064,7 +1088,8 @@
       "google": {
         "query": "Healthy Poke, Calle de Toledo 26, 28005 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://healthypoke.com/en/"
     },
     {
       "name": "Bad Company 1920",
@@ -1084,7 +1109,8 @@
       "google": {
         "query": "Bad Company 1920, Calle de Miguel Moya 4, 28004 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://badcompany1920.com/"
     },
     {
       "name": "Playback",
@@ -1144,7 +1170,8 @@
       "google": {
         "query": "Salmon Guru, Calle de Echegaray 21, 28014 Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://salmonguru.es/"
     },
     {
       "name": "Toledo",
@@ -1175,7 +1202,8 @@
       "google": {
         "query": "Toledo, Toledo, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q5836"
+      "whatSource": "https://www.wikidata.org/wiki/Q5836",
+      "website": "https://turismo.toledo.es/"
     },
     {
       "name": "El Escorial",
@@ -1196,7 +1224,8 @@
       "google": {
         "query": "El Escorial, San Lorenzo de El Escorial, Community of Madrid, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.patrimonionacional.es/visita/real-monasterio-de-san-lorenzo-de-el-escorial"
     },
     {
       "name": "Ávila",
@@ -1227,7 +1256,8 @@
       "google": {
         "query": "Ávila, Ávila, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q15688"
+      "whatSource": "https://www.wikidata.org/wiki/Q15688",
+      "website": "https://www.avilaturismo.com/"
     }
   ]
 }

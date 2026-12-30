@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Cardamom buns, island museums and sunset lookouts on Söder.",
   "centre": "59.3250, 18.0700",
+  "daily": 45,
   "places": [
     {
       "name": "City Backpackers Hostel",
@@ -27,7 +28,8 @@
       "google": {
         "query": "City Backpackers Hostel, Upplandsgatan 2A, 111 23 Stockholm, Sweden"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 28
     },
     {
       "name": "Gamla Stan",
@@ -57,7 +59,8 @@
       "google": {
         "query": "Gamla Stan, Gamla stan, Stockholm, Sweden"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q579854"
+      "whatSource": "https://www.wikidata.org/wiki/Q579854",
+      "website": "https://www.visitstockholm.com/stockholms-districts/gamla-stan/"
     },
     {
       "name": "Korvkiosk (Günter's Korvar)",
@@ -130,7 +133,8 @@
       "google": {
         "query": "Stortorget, Stortorget, Stockholm, Sweden"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q3048023"
+      "whatSource": "https://www.wikidata.org/wiki/Q3048023",
+      "website": "https://www.visitstockholm.com/o/stortorget/"
     },
     {
       "name": "Café Pascal",
@@ -214,7 +218,8 @@
       "google": {
         "query": "Monteliusvägen, Monteliusvägen, Stockholm, Sweden"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitstockholm.com/o/monteliusvagen/"
     },
     {
       "name": "IKEA",
@@ -287,7 +292,8 @@
       "google": {
         "query": "Skinnarviksberget, Gamla Lundagatan, Stockholm, Sweden"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q10670194"
+      "whatSource": "https://www.wikidata.org/wiki/Q10670194",
+      "website": "https://www.visitstockholm.com/o/skinnarviksberget/"
     },
     {
       "name": "Village Bagels",
@@ -496,7 +502,8 @@
       "google": {
         "query": "Vete-Katten, Kungsgatan 55, Stockholm, Sweden"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://vetekatten.se/"
     },
     {
       "name": "Ta'emya",
@@ -548,7 +555,8 @@
       "google": {
         "query": "T-Centralen, Klarabergsgatan, Stockholm, Sweden"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1063602"
+      "whatSource": "https://www.wikidata.org/wiki/Q1063602",
+      "website": "https://www.visitstockholm.com/o/t-centralen/"
     },
     {
       "name": "Meatballs for the People",
@@ -642,7 +650,8 @@
       "google": {
         "query": "Drop Coffee, Wollmar Yxkullsgatan 10, 118 50 Stockholm, Sweden"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.dropcoffee.com/"
     },
     {
       "name": "Stora Bageriet",
@@ -872,7 +881,8 @@
       "google": {
         "query": "Gazza, Hornsgatan 66, 118 21 Stockholm, Sweden"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://gazzasthlm.se/"
     },
     {
       "name": "Centralbadsparken",
@@ -954,7 +964,8 @@
       "google": {
         "query": "Frippe, Ingmar Bergmans Plats, Stockholm, Sweden"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.frippe.se/"
     },
     {
       "name": "Vitabergsparken",
@@ -974,7 +985,8 @@
       "google": {
         "query": "Vitabergsparken, Gaveliusgatan, Stockholm, Sweden"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitstockholm.com/o/vita-bergen/"
     },
     {
       "name": "Urban Deli Nytorget",
@@ -1058,7 +1070,8 @@
       "google": {
         "query": "Kungsträdgården, Jussi Björlings Allé, Stockholm, Sweden"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q960098"
+      "whatSource": "https://www.wikidata.org/wiki/Q960098",
+      "website": "https://www.kungstradgarden.se/"
     },
     {
       "name": "Sperling & Co",
@@ -1223,7 +1236,8 @@
       "google": {
         "query": "Fjäderholmarna, Lidingö, Stockholm County, Sweden"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q753719"
+      "whatSource": "https://www.wikidata.org/wiki/Q753719",
+      "website": "https://www.visitstockholm.com/o/fjaderholmarna/"
     },
     {
       "name": "Drottningholm Palace",
@@ -1286,7 +1300,8 @@
       "google": {
         "query": "Vaxholm, Vaxholm, Stockholm County, Sweden"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1001109"
+      "whatSource": "https://www.wikidata.org/wiki/Q1001109",
+      "website": "https://www.visitstockholm.com/o/vaxholm/"
     },
     {
       "name": "Sandhamn",
@@ -1317,7 +1332,8 @@
       "google": {
         "query": "Sandhamn, Sandhamn, Stockholm County, Sweden"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q2837232"
+      "whatSource": "https://www.wikidata.org/wiki/Q2837232",
+      "website": "https://www.sandhamn.se/"
     },
     {
       "name": "Sigtuna",
@@ -1348,7 +1364,8 @@
       "google": {
         "query": "Sigtuna, Sigtuna, Stockholm County, Sweden"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q3183470"
+      "whatSource": "https://www.wikidata.org/wiki/Q3183470",
+      "website": "https://destinationsigtuna.se/en/"
     }
   ]
 }

@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Old pubs, castle views and beer gardens at sunset.",
   "centre": "50.0830, 14.4250",
+  "daily": 25,
   "places": [
     {
       "name": "MadHouse Prague",
@@ -25,7 +26,8 @@
       "google": {
         "query": "MadHouse Prague, Spálená 39, 11000 Prague, Czechia"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 20
     },
     {
       "name": "Dream Hostel",
@@ -45,7 +47,9 @@
       "google": {
         "query": "Dream Hostel, Ve Smečkách 23, 110 00 Prague, Czechia"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 25,
+      "website": "https://prague.eu/en/ubytovani/prague-dream-hostel"
     },
     {
       "name": "Charles Bridge",
@@ -65,7 +69,8 @@
       "google": {
         "query": "Charles Bridge, Karlův most, Prague, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q204871"
+      "whatSource": "https://www.wikidata.org/wiki/Q204871",
+      "website": "https://prague.eu/en/objevujte/charles-bridge-karluv-most/"
     },
     {
       "name": "Sisters Bistro",
@@ -180,7 +185,8 @@
       "google": {
         "query": "Angelato, Dejvická, Prague, Czechia"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://angelato.cz/"
     },
     {
       "name": "Naše maso",
@@ -232,7 +238,8 @@
       "google": {
         "query": "Golden Lane, Golden Lane, Prague, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1535529"
+      "whatSource": "https://www.wikidata.org/wiki/Q1535529",
+      "website": "https://www.hrad.cz/en/prague-castle-for-visitors/objects-for-visitors/golden-lane-10334"
     },
     {
       "name": "Paprika",
@@ -295,7 +302,8 @@
       "google": {
         "query": "Astronomical Clock, Old Town Square, Prague, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q729370"
+      "whatSource": "https://www.wikidata.org/wiki/Q729370",
+      "website": "https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/"
     },
     {
       "name": "Pilot Café Letná",
@@ -315,7 +323,8 @@
       "google": {
         "query": "Pilot Café Letná, Jirečkova, Prague, Czechia"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.pilotcafe.cz/"
     },
     {
       "name": "Lokál",
@@ -440,7 +449,8 @@
       "google": {
         "query": "Petřín lookout tower, křížová cesta, Prague, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q12256"
+      "whatSource": "https://www.wikidata.org/wiki/Q12256",
+      "website": "https://prague.eu/en/objevujte/petrin-tower-petrinska-rozhledna/"
     },
     {
       "name": "Tisse Bakery",
@@ -460,7 +470,8 @@
       "google": {
         "query": "Tisse Bakery, Krkonošská, Prague, Czechia"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://tisse.cz/"
     },
     {
       "name": "Neapolis Pizza",
@@ -512,7 +523,8 @@
       "google": {
         "query": "Letná beer garden, Letenské sady, Prague, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q3500624"
+      "whatSource": "https://www.wikidata.org/wiki/Q3500624",
+      "website": "https://www.letenskyzamecek.cz/"
     },
     {
       "name": "Grön",
@@ -584,7 +596,8 @@
       "google": {
         "query": "Vítkov Hill, U Památníku 1900, 130 00 Prague, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q3333173"
+      "whatSource": "https://www.wikidata.org/wiki/Q3333173",
+      "website": "https://www.vhu.cz/en/vitkov-national-memorial-with-the-tomb-of-the-unknown-soldier/"
     },
     {
       "name": "Café Louvre",
@@ -710,7 +723,8 @@
       "google": {
         "query": "Café-Bar Duende, Karoliny Světlé 277/30, 11000 Prague, Czechia"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.barduende.cz/"
     },
     {
       "name": "Wallenstein Garden",
@@ -740,7 +754,8 @@
       "google": {
         "query": "Wallenstein Garden, Valdštejnská, Prague, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q10719191"
+      "whatSource": "https://www.wikidata.org/wiki/Q10719191",
+      "website": "https://www.senat.cz/informace/pro_verejnost/valdstejnska_zahrada/"
     },
     {
       "name": "Skautský institut",
@@ -823,7 +838,8 @@
       "google": {
         "query": "Lennon Wall, Velkopřevorské náměstí, Prague, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1630131"
+      "whatSource": "https://www.wikidata.org/wiki/Q1630131",
+      "website": "https://prague.eu/en/objevujte/john-lennon-wall-zed-johna-lennona/"
     },
     {
       "name": "Hemingway Bar",
@@ -843,7 +859,8 @@
       "google": {
         "query": "Hemingway Bar, Karoliny Světlé 26, 11000 Prague, Czechia"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.hemingwaybar.cz/bar-prague"
     },
     {
       "name": "Náplavka farmers' market",
@@ -925,7 +942,8 @@
       "google": {
         "query": "Vyšehrad, K Rotundě, Prague, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q616334"
+      "whatSource": "https://www.wikidata.org/wiki/Q616334",
+      "website": "https://praha-vysehrad.cz/en/"
     },
     {
       "name": "Anonymous Bar",
@@ -1049,7 +1067,8 @@
       "google": {
         "query": "Roxy, Dlouhá 33, 110 00 Prague, Czechia"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.roxy.cz/"
     },
     {
       "name": "Český Krumlov",
@@ -1080,7 +1099,8 @@
       "google": {
         "query": "Český Krumlov, Český Krumlov, Czechia"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q188082"
+      "whatSource": "https://www.wikidata.org/wiki/Q188082",
+      "website": "https://www.ckrumlov.info/en/cesky-krumlov/"
     },
     {
       "name": "Karlštejn Castle",

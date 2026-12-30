@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Ruin bars, thermal baths and the Danube lit up at night.",
   "centre": "47.5030, 19.0550",
+  "daily": 25,
   "places": [
     {
       "name": "Wombat's City Hostel",
@@ -25,7 +26,8 @@
       "google": {
         "query": "Wombat's City Hostel, Király utca 20, 1061 Budapest, Hungary"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 22
     },
     {
       "name": "Maverick Hostel",
@@ -45,7 +47,9 @@
       "google": {
         "query": "Maverick Hostel, Kazinczy utca 24-26, 1075 Budapest, Hungary"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 23,
+      "website": "https://mavericklodges.com/venue/maverick-downtown/"
     },
     {
       "name": "The Hive Party Hostel",
@@ -65,7 +69,8 @@
       "google": {
         "query": "The Hive Party Hostel, Dob utca 19, 1074 Budapest, Hungary"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 18
     },
     {
       "name": "Széchenyi Baths",
@@ -200,7 +205,8 @@
       "google": {
         "query": "Vivina Café, Szerb utca 17, 1056 Budapest, Hungary"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://vivinacafe.com/"
     },
     {
       "name": "Pichler Chimney Cakes",
@@ -346,7 +352,8 @@
       "google": {
         "query": "Gellért Hill, Citadella sétány, Budapest, Hungary"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q577122"
+      "whatSource": "https://www.wikidata.org/wiki/Q577122",
+      "website": "https://www.budapestinfo.hu/gellert-hill"
     },
     {
       "name": "Random Bagel",
@@ -386,7 +393,8 @@
       "google": {
         "query": "Gelarto Rosa, Szent István tér 3, 1051 Budapest, Hungary"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://gelartorosa.com/"
     },
     {
       "name": "Frici Papa",
@@ -428,7 +436,8 @@
       "google": {
         "query": "St Stephen's Basilica, Szent István tér 1, 1051 Budapest, Hungary"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q338665"
+      "whatSource": "https://www.wikidata.org/wiki/Q338665",
+      "website": "https://bazilikabudapest.hu/"
     },
     {
       "name": "Gettó Gulyás",
@@ -606,7 +615,8 @@
       "google": {
         "query": "Shoes on the Danube Bank, Id. Antall József rakpart, Budapest, Hungary"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q473811"
+      "whatSource": "https://www.wikidata.org/wiki/Q473811",
+      "website": "https://www.budapestinfo.hu/shoes-on-the-danube-bank"
     },
     {
       "name": "Doboz",
@@ -717,7 +727,8 @@
       "google": {
         "query": "Margaret Island, 1007 Budapest, Hungary"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.budapestinfo.hu/margaret-island"
     },
     {
       "name": "Klub Vittula",
@@ -903,7 +914,8 @@
       "google": {
         "query": "High Note SkyBar, Hercegprímás utca 5, 1051 Budapest, Hungary"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://highnoteskybar.hu/"
     },
     {
       "name": "Instant-Fogas",
@@ -955,7 +967,8 @@
       "google": {
         "query": "Szentendre, Szentendre, Pest, Hungary"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q390798"
+      "whatSource": "https://www.wikidata.org/wiki/Q390798",
+      "website": "https://iranyszentendre.hu/en/"
     },
     {
       "name": "Visegrád",
@@ -976,7 +989,8 @@
       "google": {
         "query": "Visegrád, Visegrád, Pest, Hungary"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q548097"
+      "whatSource": "https://www.wikidata.org/wiki/Q548097",
+      "website": "https://visitvisegrad.hu/en/"
     },
     {
       "name": "Esztergom",
@@ -1007,7 +1021,8 @@
       "google": {
         "query": "Esztergom, Esztergom, Komárom-Esztergom, Hungary"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q991832"
+      "whatSource": "https://www.wikidata.org/wiki/Q991832",
+      "website": "https://bazilika-esztergom.hu/en/"
     },
     {
       "name": "Eger",
@@ -1028,7 +1043,8 @@
       "google": {
         "query": "Eger, Eger, Heves, Hungary"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q167109"
+      "whatSource": "https://www.wikidata.org/wiki/Q167109",
+      "website": "https://visiteger.com/en"
     },
     {
       "name": "Lake Balaton",
@@ -1049,7 +1065,8 @@
       "google": {
         "query": "Lake Balaton, Siófok, Somogy, Hungary"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q245126"
+      "whatSource": "https://www.wikidata.org/wiki/Q245126",
+      "website": "https://balaton.hu/"
     }
   ]
 }

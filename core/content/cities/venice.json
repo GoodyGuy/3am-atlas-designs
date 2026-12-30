@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Cicchetti, spritz and quiet canals away from the crowds.",
   "centre": "45.4370, 12.3350",
+  "daily": 95,
   "places": [
     {
       "name": "Anda Venice Hostel",
@@ -24,7 +25,9 @@
       "google": {
         "query": "Anda Venice Hostel, Via Ortigara 10, 30171 Venice, Italy"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 23,
+      "website": "https://www.andavenice.com/"
     },
     {
       "name": "2€ gondola (Santa Sofia traghetto)",
@@ -54,7 +57,8 @@
       "google": {
         "query": "2€ gondola (Santa Sofia traghetto), Campo Santa Sofia, Venice, Italy"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q56514108"
+      "whatSource": "https://www.wikidata.org/wiki/Q56514108",
+      "website": "https://www.comune.venezia.it/it/content/traghetti-parada"
     },
     {
       "name": "Bacareto da Lele",
@@ -199,7 +203,8 @@
       "google": {
         "query": "Scala Contarini del Bovolo, Corte Contarini del Bovolo, Venice, Italy"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.gioiellinascostidivenezia.it/en/"
     },
     {
       "name": "Antico Forno",
@@ -220,7 +225,8 @@
       "google": {
         "query": "Antico Forno, San Polo 973, 30125 Venice, Italy"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://anticofornovenezia.it/"
     },
     {
       "name": "Vino Vero",
@@ -271,7 +277,8 @@
       "google": {
         "query": "Rialto Market, Campo della Pescaria, Venice, Italy"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1921148"
+      "whatSource": "https://www.wikidata.org/wiki/Q1921148",
+      "website": "https://www.veneziaunica.it/en/things-to-do-in-venice/venice-areas/markets"
     },
     {
       "name": "Rosa Salva",
@@ -312,7 +319,8 @@
       "google": {
         "query": "Suso, Sotoportego de la Bissa, Venice, Italy"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://suso.gelatoteca.it/"
     },
     {
       "name": "Osteria al Squero",
@@ -333,7 +341,8 @@
       "google": {
         "query": "Osteria al Squero, Fondamenta Nani, Venice, Italy"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://osteriaalsquero.wordpress.com/"
     },
     {
       "name": "St Mark's Basilica",
@@ -405,7 +414,8 @@
       "google": {
         "query": "Al Timon, Fondamenta dei Ormesini 2754, 30121 Venice, Italy"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.altimon.it/"
     },
     {
       "name": "Doge's Palace",
@@ -435,7 +445,8 @@
       "google": {
         "query": "Doge's Palace, Piazzetta San Marco, Venice, Italy"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q189883"
+      "whatSource": "https://www.wikidata.org/wiki/Q189883",
+      "website": "https://palazzoducale.visitmuve.it/en/"
     },
     {
       "name": "Torrefazione Cannaregio",
@@ -527,7 +538,8 @@
       "google": {
         "query": "The Jewish Ghetto, Campo de Gheto Novo, Venice, Italy"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.ghettovenezia.com/en/"
     },
     {
       "name": "Dal Nono Colussi",
@@ -547,7 +559,8 @@
       "google": {
         "query": "Dal Nono Colussi, Calle Lunga de San Barnaba, Venice, Italy"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://dalnonocolussi.com/"
     },
     {
       "name": "Peggy Guggenheim Collection",
@@ -628,7 +641,8 @@
       "google": {
         "query": "San Giorgio Maggiore bell tower, San Giorgio, Venice, Italy"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q713558"
+      "whatSource": "https://www.wikidata.org/wiki/Q713558",
+      "website": "https://www.abbaziasangiorgio.it/"
     },
     {
       "name": "Caffè Florian",
@@ -669,7 +683,8 @@
       "google": {
         "query": "Zattere, Fondamenta Zattere al Ponte Longo, Venice, Italy"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.veneziaunica.it/en/things-to-do-in-venice/itineraries/dorsoduro-the-art-district"
     },
     {
       "name": "MQ10",
@@ -781,7 +796,8 @@
       "google": {
         "query": "Burano, Burano, Venice, Italy"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q52439"
+      "whatSource": "https://www.wikidata.org/wiki/Q52439",
+      "website": "https://www.comune.venezia.it/it/content/burano-e-torcello"
     },
     {
       "name": "Murano",
@@ -812,7 +828,8 @@
       "google": {
         "query": "Murano, Murano, Venice, Italy"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q52437"
+      "whatSource": "https://www.wikidata.org/wiki/Q52437",
+      "website": "https://museovetro.visitmuve.it/en/"
     },
     {
       "name": "Lido",
@@ -864,7 +881,8 @@
       "google": {
         "query": "Verona, Verona, Italy"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q16314"
+      "whatSource": "https://www.wikidata.org/wiki/Q16314",
+      "website": "https://www.visitverona.it/en"
     }
   ]
 }

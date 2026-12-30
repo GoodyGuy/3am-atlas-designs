@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Canals, brown cafés, hidden courtyards and very good bakeries.",
   "centre": "52.3720, 4.8950",
+  "daily": 55,
   "places": [
     {
       "name": "The Flying Pig",
@@ -25,7 +26,8 @@
       "google": {
         "query": "The Flying Pig, Nieuwendijk 100, 1012MR Amsterdam, Netherlands"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 32
     },
     {
       "name": "St Christopher's at The Winston",
@@ -42,13 +44,15 @@
       "affiliate": {
         "url": "https://www.st-christophers.co.uk/",
         "code": "INNMR55",
-        "isSample": false
+        "isSample": false,
+        "off": 10
       },
       "id": "st-christophers-at-the-winston",
       "google": {
         "query": "St Christopher's at The Winston, Warmoesstraat 129, 1012JA Amsterdam, Netherlands"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 32
     },
     {
       "name": "Begijnhof",
@@ -78,7 +82,8 @@
       "google": {
         "query": "Begijnhof, Begijnhof, Amsterdam, Netherlands"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1629214"
+      "whatSource": "https://www.wikidata.org/wiki/Q1629214",
+      "website": "https://begijnhofkapelamsterdam.nl/"
     },
     {
       "name": "Fabel Friet",
@@ -245,7 +250,8 @@
       "google": {
         "query": "Our Lord in the Attic, Oudezijds Voorburgwal 40, 1012GE Amsterdam, Netherlands"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q493160"
+      "whatSource": "https://www.wikidata.org/wiki/Q493160",
+      "website": "https://opsolder.nl/"
     },
     {
       "name": "Herring cart (Stubbe's Haring)",
@@ -380,7 +386,8 @@
       "google": {
         "query": "Albert Cuyp Market, Albert Cuypstraat 1073, 1073 BD Amsterdam, Netherlands"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://albertcuyp-markt.amsterdam/"
     },
     {
       "name": "Wertheimpark",
@@ -513,7 +520,8 @@
       "google": {
         "query": "Stroopperie, Damrak 37, 1012 LK Amsterdam, Netherlands"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://stroopperie.nl/"
     },
     {
       "name": "Haesje Claes",
@@ -669,7 +677,8 @@
       "google": {
         "query": "Massimo Gelato, Jan Hanzenstraat 13-15, 1053SJ Amsterdam, Netherlands"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.massimogelato.nl/"
     },
     {
       "name": "Bird Thai",
@@ -742,7 +751,8 @@
       "google": {
         "query": "Arendsnest, Herengracht 90, 1015BS Amsterdam, Netherlands"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.arendsnest.nl/en/enjoy-beer-from-dutch-brewers/"
     },
     {
       "name": "Van Gogh Museum",
@@ -846,7 +856,8 @@
       "google": {
         "query": "Vondelpark, Vondelpark, Amsterdam, Netherlands"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1419691"
+      "whatSource": "https://www.wikidata.org/wiki/Q1419691",
+      "website": "https://www.hetvondelpark.net/"
     },
     {
       "name": "The Pizza Project",
@@ -962,7 +973,8 @@
       "google": {
         "query": "Kikkie van de Prinsensluis, Prinsenstraat 30, 1015 DD Amsterdam, Netherlands"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.kikkie.amsterdam/"
     },
     {
       "name": "STRAAT Museum",
@@ -1067,7 +1079,8 @@
       "google": {
         "query": "Dinamo Pizza, Elandsgracht 64, 1016 TX Amsterdam, Netherlands"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://dinamopizza.com/"
     },
     {
       "name": "Maijard Smashburgers",
@@ -1129,7 +1142,8 @@
       "google": {
         "query": "Lagom, Snoekjessteeg, Amsterdam, Netherlands"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.lagomamsterdam.nl/"
     },
     {
       "name": "Tacos & Tequila",
@@ -1256,7 +1270,8 @@
       "google": {
         "query": "Zaandam, Zaandam, North Holland, Netherlands"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q801653"
+      "whatSource": "https://www.wikidata.org/wiki/Q801653",
+      "website": "https://www.dezaanseschans.nl/en"
     },
     {
       "name": "Utrecht",
@@ -1287,7 +1302,8 @@
       "google": {
         "query": "Utrecht, Utrecht, Netherlands"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q803"
+      "whatSource": "https://www.wikidata.org/wiki/Q803",
+      "website": "https://www.discover-utrecht.com/"
     },
     {
       "name": "Keukenhof",
@@ -1350,7 +1366,8 @@
       "google": {
         "query": "Giethoorn, Giethoorn, Overijssel, Netherlands"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1025664"
+      "whatSource": "https://www.wikidata.org/wiki/Q1025664",
+      "website": "https://giethoorn.com/"
     }
   ]
 }

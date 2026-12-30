@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Markets, tiny pubs, free museums and queues worth joining.",
   "centre": "51.5130, -0.1250",
+  "daily": 55,
   "places": [
     {
       "name": "St Christopher's Inn London Bridge",
@@ -20,13 +21,16 @@
       "affiliate": {
         "url": "https://www.st-christophers.co.uk/",
         "code": "INNMR55",
-        "isSample": false
+        "isSample": false,
+        "off": 10
       },
       "id": "st-christophers-inn-london-bridge",
       "google": {
         "query": "St Christopher's Inn London Bridge, 161 Borough High Street, London SE1 1HR, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 24,
+      "website": "https://www.st-christophers.co.uk/london-bridge-inn-hostel/"
     },
     {
       "name": "Wombat's City Hostel London",
@@ -47,7 +51,8 @@
       "google": {
         "query": "Wombat's City Hostel London, 7 Dock Street, London E1 8JN, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 37
     },
     {
       "name": "St Dunstan in the East",
@@ -67,7 +72,8 @@
       "google": {
         "query": "St Dunstan in the East, St. Dunstan's Hill, London, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q12408518"
+      "whatSource": "https://www.wikidata.org/wiki/Q12408518",
+      "website": "https://www.cityoflondon.gov.uk/things-to-do/city-gardens/find-a-garden/st-dunstan-in-the-east-church-garden"
     },
     {
       "name": "The Black Pig",
@@ -161,7 +167,8 @@
       "google": {
         "query": "Milk Beach, 14 Greek Street, London W1D 4DP, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.milkbeach.com/"
     },
     {
       "name": "Bread Ahead",
@@ -203,7 +210,8 @@
       "google": {
         "query": "Kappacasein, 1 Stoney Street, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.kappacasein.com/"
     },
     {
       "name": "Neal's Yard",
@@ -223,7 +231,8 @@
       "google": {
         "query": "Neal's Yard, Neal's Yard, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitlondon.com/things-to-do/place/42235615-neal-s-yard"
     },
     {
       "name": "Bun House",
@@ -307,7 +316,8 @@
       "google": {
         "query": "Willows, 11 The Polygon, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.willowsrestaurants.com/"
     },
     {
       "name": "Tiny Mammoth",
@@ -452,7 +462,8 @@
       "google": {
         "query": "Columbia Road Flower Market, Ezra Street, London, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q3683798"
+      "whatSource": "https://www.wikidata.org/wiki/Q3683798",
+      "website": "https://columbiaroad.info/"
     },
     {
       "name": "Boxcar",
@@ -472,7 +483,8 @@
       "google": {
         "query": "Boxcar, 7a Wyndham Place, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://boxcar.co.uk/"
     },
     {
       "name": "Mello",
@@ -513,7 +525,8 @@
       "google": {
         "query": "Dumpling Shack, 6b Lamb Street, London E1 6EA, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://dumplingshack.co.uk/"
     },
     {
       "name": "Portobello Road Market",
@@ -543,7 +556,8 @@
       "google": {
         "query": "Portobello Road Market, Portobello Road, London, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1813941"
+      "whatSource": "https://www.wikidata.org/wiki/Q1813941",
+      "website": "https://www.visitportobello.com/"
     },
     {
       "name": "M. Manze",
@@ -616,7 +630,8 @@
       "google": {
         "query": "Little Venice, London, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q2916164"
+      "whatSource": "https://www.wikidata.org/wiki/Q2916164",
+      "website": "https://canalrivertrust.org.uk/canals-and-rivers/regents-canal"
     },
     {
       "name": "Eggslut",
@@ -667,7 +682,8 @@
       "google": {
         "query": "Myka, 14 St Christopher's Place, London W1U 1NP, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://mykagreek.com/"
     },
     {
       "name": "Pho London Bridge",
@@ -688,7 +704,8 @@
       "google": {
         "query": "Pho London Bridge, Joiner Street, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.phocafe.co.uk/"
     },
     {
       "name": "The Artist's Garden",
@@ -708,7 +725,8 @@
       "google": {
         "query": "The Artist's Garden, Temple, London, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q3624241"
+      "whatSource": "https://www.wikidata.org/wiki/Q3624241",
+      "website": "https://www.thecolab.art/"
     },
     {
       "name": "Marugame Udon",
@@ -729,7 +747,8 @@
       "google": {
         "query": "Marugame Udon, 449 Strand, London WC2R 0QU, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://marugame.co.uk/"
     },
     {
       "name": "Cahoots",
@@ -749,7 +768,8 @@
       "google": {
         "query": "Cahoots, 13 Kingly Court, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.cahoots.co.uk/"
     },
     {
       "name": "British Museum",
@@ -800,7 +820,8 @@
       "google": {
         "query": "Juliet's Quality Foods, 110 Mitcham Road, London SW17 9NG, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.juliets.london/"
     },
     {
       "name": "Rise & Bun",
@@ -841,7 +862,8 @@
       "google": {
         "query": "Bao, 56 James Street, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://baolondon.com/"
     },
     {
       "name": "Natural History Museum",
@@ -904,7 +926,8 @@
       "google": {
         "query": "Bar Termini, 7 Old Compton Street, London W1D 5JE, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://bar-termini-soho.com/"
     },
     {
       "name": "Tate Modern",
@@ -1102,7 +1125,8 @@
       "google": {
         "query": "Primrose Hill, St Edmund's Terrace, London, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q149942"
+      "whatSource": "https://www.wikidata.org/wiki/Q149942",
+      "website": "https://www.royalparks.org.uk/visit/parks/regents-park-primrose-hill"
     },
     {
       "name": "Nessa",
@@ -1122,7 +1146,8 @@
       "google": {
         "query": "Nessa, 86 Brewer Street, London W1B 5DW, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.nessasoho.com/"
     },
     {
       "name": "Roll Boys",
@@ -1142,7 +1167,8 @@
       "google": {
         "query": "Roll Boys, St Giles Square, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://rollboys.co.uk/"
     },
     {
       "name": "Flat Iron",
@@ -1257,7 +1283,8 @@
       "google": {
         "query": "Granger & Co, 175 Westbourne Grove, London W11 2RS, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.grangerandco.com/"
     },
     {
       "name": "Brasserie Zédel",
@@ -1278,7 +1305,8 @@
       "google": {
         "query": "Brasserie Zédel, Sherwood Street, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.brasseriezedel.com/brasserie-zedel/"
     },
     {
       "name": "Blacklock",
@@ -1372,7 +1400,8 @@
       "google": {
         "query": "Soho, Soho, London, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitlondon.com/things-to-do/london-areas/soho"
     },
     {
       "name": "Shoreditch",
@@ -1423,7 +1452,8 @@
       "google": {
         "query": "Oxford, Oxford, Oxfordshire, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q34217"
+      "whatSource": "https://www.wikidata.org/wiki/Q34217",
+      "website": "https://www.experienceoxfordshire.org/"
     },
     {
       "name": "Cambridge",
@@ -1454,7 +1484,8 @@
       "google": {
         "query": "Cambridge, Cambridge, Cambridgeshire, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q21713103"
+      "whatSource": "https://www.wikidata.org/wiki/Q21713103",
+      "website": "https://www.visitcambridge.org/"
     },
     {
       "name": "Bath",
@@ -1475,7 +1506,8 @@
       "google": {
         "query": "Bath, Bath, Somerset, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitbath.co.uk/"
     },
     {
       "name": "Brighton",

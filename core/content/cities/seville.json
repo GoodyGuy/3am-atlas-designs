@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Orange trees, tapas bars, palaces and flamenco in the south of Spain.",
   "centre": "37.3880, -5.9930",
+  "daily": 40,
   "places": [
     {
       "name": "Joy Plaza de Armas Hostel",
@@ -24,7 +25,9 @@
       "google": {
         "query": "Joy Plaza de Armas Hostel, Calle Almirante Ulloa 1, 41001 Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 18,
+      "website": "https://www.joyhostelsevilla.com/"
     },
     {
       "name": "La Banda Hostel",
@@ -45,7 +48,8 @@
       "google": {
         "query": "La Banda Hostel, Calle Dos de Mayo 16, 41001 Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 28
     },
     {
       "name": "Plaza del Cabildo",
@@ -148,7 +152,8 @@
       "google": {
         "query": "Plaza de España, Plaza de España, Seville, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q956018"
+      "whatSource": "https://www.wikidata.org/wiki/Q956018",
+      "website": "https://visitasevilla.es/plaza-de-espana/"
     },
     {
       "name": "La Cacharrería",
@@ -312,7 +317,8 @@
       "google": {
         "query": "La Giralda, Puerta de Palos, Seville, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q834479"
+      "whatSource": "https://www.wikidata.org/wiki/Q834479",
+      "website": "https://www.catedraldesevilla.es/en/"
     },
     {
       "name": "Jester",
@@ -352,7 +358,8 @@
       "google": {
         "query": "Mito Gelato, Calle Asunción 9, 41010 Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://gelateriamito.com/"
     },
     {
       "name": "Bodeguita Casablanca",
@@ -403,7 +410,8 @@
       "google": {
         "query": "Las Setas (Metropol Parasol), Plaza de la Encarnación, Seville, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q3087671"
+      "whatSource": "https://www.wikidata.org/wiki/Q3087671",
+      "website": "https://setasdesevilla.com/en/"
     },
     {
       "name": "Bar Alfalfa",
@@ -474,7 +482,8 @@
       "google": {
         "query": "Barrio Santa Cruz, Santa Cruz, Seville, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q2421643"
+      "whatSource": "https://www.wikidata.org/wiki/Q2421643",
+      "website": "https://visitasevilla.es/en/santa-cruz-square/"
     },
     {
       "name": "Late",
@@ -514,7 +523,8 @@
       "google": {
         "query": "Confitería La Campana, Calle Sierpes 1, 41004 Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.confiterialacampana.com/"
     },
     {
       "name": "Espacio Eslava",
@@ -588,7 +598,8 @@
       "google": {
         "query": "Balino Yoga Cafe, Calle Julio César 12, 41001 Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.balinoyogacafe.com/"
     },
     {
       "name": "La Carbonería",
@@ -628,7 +639,8 @@
       "google": {
         "query": "Triana, Triana, Seville, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q957828"
+      "whatSource": "https://www.wikidata.org/wiki/Q957828",
+      "website": "https://visitasevilla.es/triana-el-encanto-de-lo-singular/"
     },
     {
       "name": "Parcería Café",
@@ -669,7 +681,8 @@
       "google": {
         "query": "Convento de San Leandro, Plaza de San Ildefonso 1, Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://monasteriodesanleandro.es/"
     },
     {
       "name": "La Malinche",
@@ -793,7 +806,8 @@
       "google": {
         "query": "Gusto, Calle Álvarez Quintero, Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.gustosevilla.com/"
     },
     {
       "name": "Terraza Hotel Doña María",
@@ -813,7 +827,8 @@
       "google": {
         "query": "Terraza Hotel Doña María, Calle Don Remondo 19, 41004 Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.hdmaria.com/"
     },
     {
       "name": "La Terraza de EME",
@@ -854,7 +869,8 @@
       "google": {
         "query": "Antique Theatro, Calle Matemáticos Rey Pastor y Castro, Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://antiquetheatro.com/"
     },
     {
       "name": "Abba Hotel Rooftop Bar",
@@ -874,7 +890,8 @@
       "google": {
         "query": "Abba Hotel Rooftop Bar, Plaza de la Encarnación 19, 41003 Seville, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.abbahoteles.com/en/home"
     },
     {
       "name": "Córdoba",
@@ -927,7 +944,8 @@
       "google": {
         "query": "Cádiz, Cádiz, Bay of Cádiz, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q15682"
+      "whatSource": "https://www.wikidata.org/wiki/Q15682",
+      "website": "https://turismo.cadiz.es/en"
     },
     {
       "name": "Jerez de la Frontera",
@@ -958,7 +976,8 @@
       "google": {
         "query": "Jerez de la Frontera, Jerez, Campiña de Jerez, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q12303"
+      "whatSource": "https://www.wikidata.org/wiki/Q12303",
+      "website": "https://www.jerez.es/"
     },
     {
       "name": "Ronda",
@@ -979,7 +998,8 @@
       "google": {
         "query": "Ronda, Ronda, Serranía de Ronda, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://turismoderonda.es/en"
     }
   ]
 }

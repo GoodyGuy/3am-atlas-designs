@@ -5,6 +5,7 @@
   "note": "Surf and cliffs",
   "blurb": "Golden cliffs, sea caves and a small old town that stays up late, on Portugal’s Algarve coast.",
   "centre": "37.1020, -8.6740",
+  "daily": 50,
   "places": [
     {
       "name": "Top City Hostel",
@@ -24,7 +25,9 @@
       "google": {
         "query": "Top City Hostel, Rua Mendonça Pessanha 27, Lagos, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 20,
+      "website": "https://hostel-topcity.com/"
     },
     {
       "name": "Cloud 9 Hostel",
@@ -44,7 +47,9 @@
       "google": {
         "query": "Cloud 9 Hostel, Rua Soeiro da Costa 9, 8600-282 Lagos, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 27,
+      "website": "https://www.cloud9hostel.com/"
     },
     {
       "name": "Rising Cock",
@@ -64,7 +69,9 @@
       "google": {
         "query": "Rising Cock, Travessa do Forno, Lagos, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 27,
+      "website": "https://www.risingcock.com/"
     },
     {
       "name": "Meia Praia",
@@ -435,7 +442,8 @@
       "google": {
         "query": "Stevie Ray's, Rua da Senhora da Graça, Lagos, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.stevie-rays.com/"
     },
     {
       "name": "Rocha Negra viewpoint",
@@ -476,7 +484,8 @@
       "google": {
         "query": "Pom Pom Bagels, Rua Luís de Azevedo, Lagos, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.pompombagels.com/"
     },
     {
       "name": "Gloosi",
@@ -598,7 +607,8 @@
       "google": {
         "query": "Taquelim Gonçalves, Rua da Porta de Portugal, Lagos, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://taquelimgoncalves.pt/"
     },
     {
       "name": "Pomò",
@@ -661,7 +671,8 @@
       "google": {
         "query": "Travia Wine Bar, Rua Marreiros Neto 41, 8600-282 Lagos, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.traviawineandfood.com/menu"
     },
     {
       "name": "Abigail's Cafe",
@@ -806,7 +817,8 @@
       "google": {
         "query": "Bon Vivant, Rua da Vedoria, Lagos, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.bonvivantbarinlagos.com/"
     },
     {
       "name": "Coffee & Waves",
@@ -847,7 +859,8 @@
       "google": {
         "query": "Seven Hanging Valleys Trail, Lagoa, Faro, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://visitalgarve.pt/"
     },
     {
       "name": "Benagil Cave",
@@ -899,7 +912,8 @@
       "google": {
         "query": "Albufeira, Albufeira, Faro, Portugal"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q373813"
+      "whatSource": "https://www.wikidata.org/wiki/Q373813",
+      "website": "https://visitalbufeira.pt/"
     },
     {
       "name": "Ferragudo",
@@ -992,7 +1006,8 @@
       "google": {
         "query": "Monchique, Monchique, Faro, Portugal"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q957663"
+      "whatSource": "https://www.wikidata.org/wiki/Q957663",
+      "website": "https://cm-monchique.pt/pt/Default.aspx"
     }
   ]
 }

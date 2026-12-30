@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Old pubs, steep closes, a castle and hills to climb for sunset.",
   "centre": "55.9500, -3.1950",
+  "daily": 50,
   "places": [
     {
       "name": "St Christopher's Inn Edinburgh",
@@ -21,13 +22,15 @@
       "affiliate": {
         "url": "https://www.st-christophers.co.uk/",
         "code": "INNMR55",
-        "isSample": false
+        "isSample": false,
+        "off": 10
       },
       "id": "st-christophers-inn-edinburgh",
       "google": {
         "query": "St Christopher's Inn Edinburgh, 9-13 Market Street, Edinburgh EH1 1DE, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 23
     },
     {
       "name": "Arthur's Seat",
@@ -57,7 +60,8 @@
       "google": {
         "query": "Arthur's Seat, Piper's Walk, Edinburgh, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q712311"
+      "whatSource": "https://www.wikidata.org/wiki/Q712311",
+      "website": "https://www.historicenvironment.scot/visit/all/holyrood-park/"
     },
     {
       "name": "Oink",
@@ -130,7 +134,8 @@
       "google": {
         "query": "Calton Hill, Calton Hill Drive, Edinburgh, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1199959"
+      "whatSource": "https://www.wikidata.org/wiki/Q1199959",
+      "website": "https://www.collective-edinburgh.art/"
     },
     {
       "name": "Edinburgh Larder",
@@ -193,7 +198,8 @@
       "google": {
         "query": "The Gilded Saloon, 47 Lothian Street, Edinburgh EH1 1HB, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://thegildedsaloon.co.uk/"
     },
     {
       "name": "Edinburgh Castle",
@@ -349,7 +355,8 @@
       "google": {
         "query": "Makars Gourmet Mash Bar, 12 Bank Street, Edinburgh EH1 2LN, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://makarsmash.com/"
     },
     {
       "name": "Victoria Street",
@@ -431,7 +438,8 @@
       "google": {
         "query": "Sandy Bell's, 25 Forrest Road, Edinburgh EH1 2QH, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://sandybells.com/"
     },
     {
       "name": "Circus Lane",
@@ -471,7 +479,8 @@
       "google": {
         "query": "New Town Deli, Henderson Row, Edinburgh, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.thenewtowndeli.com/"
     },
     {
       "name": "Basement Gelato",
@@ -647,7 +656,8 @@
       "google": {
         "query": "Company Bakery, Station Road, Musselburgh, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://companybakery.co.uk/pages/cafe"
     },
     {
       "name": "The Witchery by the Castle",
@@ -772,7 +782,8 @@
       "google": {
         "query": "Greyfriars Kirkyard, Candlemaker Row, Edinburgh, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q2876448"
+      "whatSource": "https://www.wikidata.org/wiki/Q2876448",
+      "website": "https://greyfriarskirk.com/"
     },
     {
       "name": "The Haven",
@@ -855,7 +866,8 @@
       "google": {
         "query": "Mary King's Close, Mary King's Close, Edinburgh, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1084992"
+      "whatSource": "https://www.wikidata.org/wiki/Q1084992",
+      "website": "https://www.realmarykingsclose.com/"
     },
     {
       "name": "Chez Jules",
@@ -959,7 +971,8 @@
       "google": {
         "query": "Wee Buddha, 2b Jamaica Street, Edinburgh EH3 6HH, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.weebuddha.co.uk/"
     },
     {
       "name": "La P'tite Folie",
@@ -1084,7 +1097,8 @@
       "google": {
         "query": "Manahatta, 28 Rose Street, Edinburgh EH2 2QA, United Kingdom"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.manahatta.co.uk/bars/edinburgh"
     },
     {
       "name": "Swanston Farm",
@@ -1105,7 +1119,8 @@
       "google": {
         "query": "Swanston Farm, City of Edinburgh, Scotland, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q7653753"
+      "whatSource": "https://www.wikidata.org/wiki/Q7653753",
+      "website": "https://swanston.co.uk/"
     },
     {
       "name": "Loch Ness and the Highlands",
@@ -1200,7 +1215,8 @@
       "google": {
         "query": "St Andrews, St Andrews, Fife, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q207736"
+      "whatSource": "https://www.wikidata.org/wiki/Q207736",
+      "website": "https://www.standrews.com/"
     },
     {
       "name": "North Berwick",
@@ -1231,7 +1247,8 @@
       "google": {
         "query": "North Berwick, North Berwick, East Lothian, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1012054"
+      "whatSource": "https://www.wikidata.org/wiki/Q1012054",
+      "website": "https://visiteastlothian.org/"
     },
     {
       "name": "Glasgow",
@@ -1262,7 +1279,8 @@
       "google": {
         "query": "Glasgow, Glasgow, Glasgow City, United Kingdom"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q4093"
+      "whatSource": "https://www.wikidata.org/wiki/Q4093",
+      "website": "https://www.visitglasgow.com/"
     },
     {
       "name": "The Kelpies",

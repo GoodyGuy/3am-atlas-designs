@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Picasso, tapas counters and grilled sardines on the beach.",
   "centre": "36.7200, -4.4200",
+  "daily": 50,
   "places": [
     {
       "name": "Málaga Cathedral",
@@ -106,7 +107,8 @@
       "google": {
         "query": "Alcazaba, Paseo Don Juan Temboury, Málaga, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q3127243"
+      "whatSource": "https://www.wikidata.org/wiki/Q3127243",
+      "website": "https://alcazabaygibralfaro.malaga.eu/en/"
     },
     {
       "name": "Next Level Specialty Coffee",
@@ -146,7 +148,8 @@
       "google": {
         "query": "Casa Mira, Calle Marqués de Larios 5, 29015 Málaga, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://dimasmiraehijos.es/"
     },
     {
       "name": "Lo Güeno",
@@ -261,7 +264,8 @@
       "google": {
         "query": "Mirador de Gibralfaro, Calle Campos Elíseos, Málaga, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://alcazabaygibralfaro.malaga.eu/es/"
     },
     {
       "name": "Mia Coffee Shop",
@@ -354,7 +358,8 @@
       "google": {
         "query": "Casa Lola, Calle Granada 46, 29015 Málaga, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://grupocasalola.com/"
     },
     {
       "name": "Mañana Cocktail Bar",
@@ -684,7 +689,8 @@
       "google": {
         "query": "Mercado de Atarazanas, Calle Atarazanas, Málaga, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q10894370"
+      "whatSource": "https://www.wikidata.org/wiki/Q10894370",
+      "website": "https://www.andalucia.org/listing/mercado-central-de-las-atarazanas/16095102/"
     },
     {
       "name": "Casa Aranda",
@@ -704,7 +710,8 @@
       "google": {
         "query": "Casa Aranda, Calle Horno 3, 29005 Málaga, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "http://www.casa-aranda.net/"
     },
     {
       "name": "Parque de Málaga",
@@ -866,7 +873,8 @@
       "google": {
         "query": "AC Hotel Málaga Palacio rooftop, Calle Cortina del Muelle 1, 29015 Málaga, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.marriott.com/en-us/hotels/agpmg-ac-hotel-malaga-palacio/overview/"
     },
     {
       "name": "La Terraza de Larios",
@@ -1024,7 +1032,8 @@
       "google": {
         "query": "Ronda, Ronda, Serranía de Ronda, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://turismoderonda.es/en"
     }
   ]
 }

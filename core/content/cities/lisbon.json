@@ -5,6 +5,7 @@
   "note": "Second home",
   "blurb": "Seven hills, tiled streets and a sunset from every viewpoint. Mady’s second home.",
   "centre": "38.7223, -9.1393",
+  "daily": 50,
   "places": [
     {
       "name": "Yes! Lisbon Hostel",
@@ -26,7 +27,8 @@
       "google": {
         "query": "Yes! Lisbon Hostel, Rua de São Julião 148, Lisboa"
       },
-      "whatSource": "https://yeshostels.com/dinner/"
+      "whatSource": "https://yeshostels.com/dinner/",
+      "night": 20
     },
     {
       "name": "Home Lisbon Hostel",
@@ -48,7 +50,8 @@
       "google": {
         "query": "Home Lisbon Hostel, Rua de São Nicolau 13, Lisboa"
       },
-      "whatSource": "https://www.homelisbonhostel.com/section/mammas-dinner/"
+      "whatSource": "https://www.homelisbonhostel.com/section/mammas-dinner/",
+      "night": 28
     },
     {
       "name": "Time Out Market Lisboa",
@@ -263,7 +266,8 @@
       "google": {
         "query": "Torre de Belém, Avenida Brasília, Lisboa"
       },
-      "whatSource": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower"
+      "whatSource": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower",
+      "website": "https://www.museusemonumentos.pt/en/museus-e-monumentos/belem-tower"
     },
     {
       "name": "Mosteiro dos Jerónimos",
@@ -294,7 +298,8 @@
       "google": {
         "query": "Mosteiro dos Jerónimos, Praça do Império, Lisboa"
       },
-      "whatSource": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery"
+      "whatSource": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery",
+      "website": "https://www.museusemonumentos.pt/en/museus-e-monumentos/jeronimos-monastery"
     },
     {
       "name": "LX Factory",
@@ -373,7 +378,8 @@
       "google": {
         "query": "Miradouro da Senhora do Monte, Largo Monte, Lisboa"
       },
-      "whatSource": "https://pt.wikipedia.org/wiki/Miradouro_da_Senhora_do_Monte"
+      "whatSource": "https://pt.wikipedia.org/wiki/Miradouro_da_Senhora_do_Monte",
+      "website": "https://www.visitlisboa.com/en/places/miradouro-da-senhora-do-monte"
     },
     {
       "name": "Pink Street",
@@ -490,7 +496,8 @@
       "google": {
         "query": "Miradouro de São Pedro de Alcântara, Rua de São Pedro de Alcântara, Lisboa"
       },
-      "whatSource": "https://pt.wikipedia.org/wiki/Jardim_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara"
+      "whatSource": "https://pt.wikipedia.org/wiki/Jardim_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara",
+      "website": "https://www.visitlisboa.com/en/places/miradouro-de-s-pedro-de-alcantara"
     },
     {
       "name": "Feira da Ladra",
@@ -510,7 +517,8 @@
       "google": {
         "query": "Feira da Ladra, Campo de Santa Clara, Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitlisboa.com/en/places/feira-da-ladra-flea-market"
     },
     {
       "name": "Fabric",
@@ -552,7 +560,8 @@
       "google": {
         "query": "Bairro Alto, Bairro Alto, Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitlisboa.com/en/places/bairro-alto"
     },
     {
       "name": "Miradouro da Graça",
@@ -572,7 +581,8 @@
       "google": {
         "query": "Miradouro da Graça, Miradouro Sophia de Mello Breyner Andresen, Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitlisboa.com/en/places/miradouro-da-graca"
     },
     {
       "name": "Copenhagen Coffee Lab",
@@ -592,7 +602,8 @@
       "google": {
         "query": "Copenhagen Coffee Lab, Rua do Salitre, Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://copenhagencoffeelab.com/en"
     },
     {
       "name": "Vegan Nata",
@@ -612,7 +623,8 @@
       "google": {
         "query": "Vegan Nata, Rua do 4 de Infantaria 29B, 1350-268 Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://vegannata.pt/"
     },
     {
       "name": "Honest Greens",
@@ -654,7 +666,8 @@
       "google": {
         "query": "Miradouro do Adamastor, Rua dos Cordoeiros, Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitlisboa.com/en/places/miradouro-de-santa-catarina"
     },
     {
       "name": "Bonjardim",
@@ -735,7 +748,8 @@
       "google": {
         "query": "Comoba, Rua da Boavista, Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.comoba-lisboa.com/"
     },
     {
       "name": "Quest",
@@ -879,7 +893,8 @@
       "google": {
         "query": "Alfama, Alfama, Lisbon, Portugal"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q985517"
+      "whatSource": "https://www.wikidata.org/wiki/Q985517",
+      "website": "https://www.visitlisboa.com/en/places/alfama"
     },
     {
       "name": "Neighbourhood Cafe",
@@ -995,7 +1010,8 @@
       "google": {
         "query": "Gambrinus, Rua das Portas de Santo Antão, Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.gambrinuslisboa.com/"
     },
     {
       "name": "Coyote",
@@ -1140,7 +1156,8 @@
       "google": {
         "query": "Lova, Rua de São Marçal 1, 1200-418 Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://lovacakes.com/pages/lova-sao-bento"
     },
     {
       "name": "Mattoli Gelato",
@@ -1202,7 +1219,8 @@
       "google": {
         "query": "O Tasco do Vigário, Rua do Vigário 18, 1100-615 Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://otascodovigario.eatbu.com/?lang=en"
     },
     {
       "name": "Praça das Flores",
@@ -1376,7 +1394,8 @@
       "google": {
         "query": "Amorino, Rua Garrett 49, 1200-204 Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.amorino.com/"
     },
     {
       "name": "La Matta",
@@ -1397,7 +1416,8 @@
       "google": {
         "query": "La Matta, Travessa do Monte 22, 1100-255 Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://lamattapizzeria.com/"
     },
     {
       "name": "Pronto Ravioli",
@@ -1418,7 +1438,8 @@
       "google": {
         "query": "Pronto Ravioli, Largo Doutor António Sousa de Macedo, Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.prontocucinaitaliana.online/"
     },
     {
       "name": "Lust in Rio",
@@ -1438,7 +1459,8 @@
       "google": {
         "query": "Lust in Rio, Rua da Cintura do Porto de Lisboa, 1200-109 Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://lustinrio.pt/"
     },
     {
       "name": "DoBeco",
@@ -1500,7 +1522,8 @@
       "google": {
         "query": "Palms Pizzeria, Travessa dos Mastros 25, Lisbon, Portugal"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.palmspizzeria.com/"
     },
     {
       "name": "Lisboa Rio",
@@ -1657,7 +1680,8 @@
       "google": {
         "query": "Cascais, Cascais, Lisbon, Portugal"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q273059"
+      "whatSource": "https://www.wikidata.org/wiki/Q273059",
+      "website": "https://www.visitcascais.com/en"
     },
     {
       "name": "Évora",
@@ -1688,7 +1712,8 @@
       "google": {
         "query": "Évora, Évora, Portugal"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q179948"
+      "whatSource": "https://www.wikidata.org/wiki/Q179948",
+      "website": "https://www.visitevora.net/en/"
     }
   ]
 }

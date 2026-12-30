@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "Gaudí, the beach, tapas streets and big clubs, all in one city.",
   "centre": "41.3950, 2.1650",
+  "daily": 45,
   "places": [
     {
       "name": "St Christopher's Inn Barcelona",
@@ -21,13 +22,15 @@
       "affiliate": {
         "url": "https://www.st-christophers.co.uk/",
         "code": "INNMR55",
-        "isSample": false
+        "isSample": false,
+        "off": 10
       },
       "id": "st-christophers-inn-barcelona",
       "google": {
         "query": "St Christopher's Inn Barcelona, Carrer de Bergara 3, 08007 Barcelona, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 33
     },
     {
       "name": "Barceloneta Beach",
@@ -57,7 +60,8 @@
       "google": {
         "query": "Barceloneta Beach, Passeig Marítim de la Barceloneta - Oriol Bohigas i Guardiola, Barcelona, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1053014"
+      "whatSource": "https://www.wikidata.org/wiki/Q1053014",
+      "website": "https://www.barcelona.cat/en/what-to-do-in-bcn/bathing-and-beaches/barceloneta-beach"
     },
     {
       "name": "Macchina Pasta",
@@ -78,7 +82,8 @@
       "google": {
         "query": "Macchina Pasta, Via Laietana 55, 08003 Barcelona, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://macchinapastabar.com/"
     },
     {
       "name": "Razzmatazz",
@@ -139,7 +144,8 @@
       "google": {
         "query": "Hivernacle, Parc de la Ciutadella, Passeig de Pujades 10I, 08003 Barcelona, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q47170775"
+      "whatSource": "https://www.wikidata.org/wiki/Q47170775",
+      "website": "https://www.barcelona.cat/en/discoverbcn/ciutadella-knowledge-hub/greenhouse/history"
     },
     {
       "name": "Cometa",
@@ -274,7 +280,8 @@
       "google": {
         "query": "L'Ovella Negra, Carrer de les Sitges 5, 08001 Barcelona, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://ovellanegraramblas.com/"
     },
     {
       "name": "Montjuïc",
@@ -398,7 +405,8 @@
       "google": {
         "query": "Park Güell, Carrer d'Olot, Barcelona, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q212867"
+      "whatSource": "https://www.wikidata.org/wiki/Q212867",
+      "website": "https://parkguell.barcelona/en"
     },
     {
       "name": "Cervecería Catalana",
@@ -607,7 +615,8 @@
       "google": {
         "query": "Paradiso, Carrer de Rere Palau 4, 08003 Barcelona, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://paradiso.cat/"
     },
     {
       "name": "Chez Paulette",
@@ -719,7 +728,8 @@
       "google": {
         "query": "Bunkers del Carmel, Carrer de Marià Labèrnia, Barcelona, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q11953660"
+      "whatSource": "https://www.wikidata.org/wiki/Q11953660",
+      "website": "https://www.barcelona.cat/museuhistoria/en/heritages/museum-sites/turo-de-la-rovira"
     },
     {
       "name": "Galante",
@@ -884,7 +894,8 @@
       "google": {
         "query": "Mercat de Sant Antoni, Carrer del Comte Borrell 56 B, 08015 Barcelona, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q3753734"
+      "whatSource": "https://www.wikidata.org/wiki/Q3753734",
+      "website": "https://mercatdesantantoni.com/"
     },
     {
       "name": "Achaar Bar",
@@ -945,7 +956,8 @@
       "google": {
         "query": "Marmot, Carrer del Rosselló, Barcelona, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://marmotcafe.com/"
     },
     {
       "name": "Granja La Pallaresa",
@@ -986,7 +998,8 @@
       "google": {
         "query": "Circolo Popolare, Passeig de Gràcia 44, 08007 Barcelona, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.circolopopolare.com/es/restaurantes/circolopopolare-barcelona"
     },
     {
       "name": "Pimentel",
@@ -1028,7 +1041,8 @@
       "google": {
         "query": "Opium, Passeig Marítim de la Barceloneta 34, 08003 Barcelona, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://opiumbarcelona.com/"
     },
     {
       "name": "The Coffee House",
@@ -1109,7 +1123,8 @@
       "google": {
         "query": "Caju, Carrer de Rere Palau, Barcelona, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://cajugelato.com/"
     },
     {
       "name": "Spritz",
@@ -1192,7 +1207,8 @@
       "google": {
         "query": "Sitges, Sitges, Garraf, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q15551"
+      "whatSource": "https://www.wikidata.org/wiki/Q15551",
+      "website": "https://www.visitsitges.com/en/"
     },
     {
       "name": "Girona",
@@ -1223,7 +1239,8 @@
       "google": {
         "query": "Girona, Girona, Gironès, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q7038"
+      "whatSource": "https://www.wikidata.org/wiki/Q7038",
+      "website": "https://web.girona.cat/"
     },
     {
       "name": "Tossa de Mar",
@@ -1254,7 +1271,8 @@
       "google": {
         "query": "Tossa de Mar, Tossa de Mar, la Selva, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q13006"
+      "whatSource": "https://www.wikidata.org/wiki/Q13006",
+      "website": "https://visittossa.com/"
     },
     {
       "name": "Cadaqués",
@@ -1285,7 +1303,8 @@
       "google": {
         "query": "Cadaqués, Cadaqués, Upper Empordà, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q11263"
+      "whatSource": "https://www.wikidata.org/wiki/Q11263",
+      "website": "https://www.visitcadaques.org/"
     }
   ]
 }

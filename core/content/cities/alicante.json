@@ -5,6 +5,7 @@
   "note": "",
   "blurb": "A castle above the sea, rice dishes and beach days on the Costa Blanca.",
   "centre": "38.3560, -0.4750",
+  "daily": 45,
   "places": [
     {
       "name": "VAD Hostel",
@@ -25,7 +26,8 @@
       "google": {
         "query": "VAD Hostel, Carrer del General Pintos 1, 03010 Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "night": 23
     },
     {
       "name": "Castillo de Santa Bárbara",
@@ -55,7 +57,8 @@
       "google": {
         "query": "Castillo de Santa Bárbara, Carrer del Pare Calpena, Alicante, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q429562"
+      "whatSource": "https://www.wikidata.org/wiki/Q429562",
+      "website": "https://castillodesantabarbara.com/"
     },
     {
       "name": "El Rollito Thai",
@@ -76,7 +79,8 @@
       "google": {
         "query": "El Rollito Thai, Calle Capitán Segarra 32, Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://elrollito.es/"
     },
     {
       "name": "Parabarap",
@@ -117,7 +121,8 @@
       "google": {
         "query": "Barrio Santa Cruz, Santa Creu, Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://alicanteturismo.com/monumentos/barrio-de-santa-cruz/"
     },
     {
       "name": "Madness Specialty Coffee",
@@ -270,7 +275,8 @@
       "google": {
         "query": "Explanada de España, Passeig de l'Esplanada d'Espanya, Alicante, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q4889350"
+      "whatSource": "https://www.wikidata.org/wiki/Q4889350",
+      "website": "https://alicanteturismo.com/en/jardines/the-explanada-de-espana/"
     },
     {
       "name": "Baker & Co",
@@ -310,7 +316,8 @@
       "google": {
         "query": "Borgonesse, Rambla de Méndez Núñez 7, 03001 Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.borgonesse.com/"
     },
     {
       "name": "Cervecería Layton",
@@ -351,7 +358,8 @@
       "google": {
         "query": "Parque de la Ereta, Carrer del Degà Zaragoza, Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://alicanteturismo.com/sendero/parque-de-la-ereta/"
     },
     {
       "name": "Mercado Central",
@@ -495,7 +503,8 @@
       "google": {
         "query": "Manero, Calle Médico Manero Mollá 7, Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://barmanero.es/"
     },
     {
       "name": "MUBAG",
@@ -547,7 +556,8 @@
       "google": {
         "query": "Racó del Pla, Carrer del Doctor Nieto, Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://restauranteracodelpla.com/"
     },
     {
       "name": "Upikum",
@@ -598,7 +608,8 @@
       "google": {
         "query": "Playa de San Juan, Alicante, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q9060728"
+      "whatSource": "https://www.wikidata.org/wiki/Q9060728",
+      "website": "https://alicanteturismo.com/en/playas/san-juan-beach/"
     },
     {
       "name": "Savage Coffee",
@@ -639,7 +650,8 @@
       "google": {
         "query": "La Taberna del Gourmet, Carrer de Sant Ferran, Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://tabernadelgourmet.com/"
     },
     {
       "name": "Nou Manolín",
@@ -722,7 +734,8 @@
       "google": {
         "query": "Piripi, Avinguda d'Òscar Esplà 30, Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://grupogastronou.com/"
     },
     {
       "name": "Hospes Amérigo rooftop",
@@ -742,7 +755,8 @@
       "google": {
         "query": "Hospes Amérigo rooftop, Carrer de Rafael Altamira, Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.hospes.com/amerigo/"
     },
     {
       "name": "Playa Bol Nou",
@@ -815,7 +829,8 @@
       "google": {
         "query": "Tabarca island, Alicante, Alacant / Alicante, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q1548344"
+      "whatSource": "https://www.wikidata.org/wiki/Q1548344",
+      "website": "https://alicanteturismo.com/en/tabarca-island/"
     },
     {
       "name": "Villajoyosa",
@@ -846,7 +861,8 @@
       "google": {
         "query": "Villajoyosa, la Vila Joiosa, Alacant / Alicante, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q935589"
+      "whatSource": "https://www.wikidata.org/wiki/Q935589",
+      "website": "https://www.turismolavilajoiosa.com/"
     },
     {
       "name": "Altea",
@@ -877,7 +893,8 @@
       "google": {
         "query": "Altea, Altea, Alacant / Alicante, Spain"
       },
-      "whatSource": "https://www.wikidata.org/wiki/Q436491"
+      "whatSource": "https://www.wikidata.org/wiki/Q436491",
+      "website": "https://www.visitaltea.es/"
     },
     {
       "name": "Fonts de l'Algar",
@@ -898,7 +915,8 @@
       "google": {
         "query": "Fonts de l'Algar, Callosa d'en Sarrià, Alacant / Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://lasfuentesdelalgar.com/en/home-english/"
     },
     {
       "name": "Balcón del Mediterráneo",
@@ -919,7 +937,8 @@
       "google": {
         "query": "Balcón del Mediterráneo, Benidorm, Alacant / Alicante, Spain"
       },
-      "whatSource": "OpenStreetMap"
+      "whatSource": "OpenStreetMap",
+      "website": "https://www.visitbenidorm.es/"
     }
   ]
 }
