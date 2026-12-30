@@ -81,13 +81,13 @@ export function makeTilt(ctx) {
   }
   // The sight with the most of her other places within a walk of it.
   function middle(some, all) { let best = null, n = -1; for (const p of some) { const c = all.filter(q => Math.hypot((q.lon - p.lon) * Math.cos(p.lat * Math.PI / 180), q.lat - p.lat) < 0.009).length; if (c > n) { n = c; best = p; } } return best && [best.lon, best.lat]; }
-  function stop({ move = true, ms = 900, flat = false } = {}) {
-    if (LEAN && !flat) { const was = on; on = false; leaning = true; turn(0); if (was) { mark(false); ctx.say(''); } if (!was && Math.abs(map?.getPitch() - LEAN) < 1 && Math.abs(map.getBearing()) < 1 || !map) return Promise.resolve(); lean(true); if (!move || ctx.calm()) { map.jumpTo({ pitch: LEAN, bearing: 0 }); return Promise.resolve(); } return new Promise(r => { map.easeTo({ pitch: LEAN, bearing: 0, duration: ms, essential: true }); map.once('moveend', r); }); }
+  function stop({ move = true, ms = 900 } = {}) {
+    if (LEAN && !T.now) { const was = on; on = false; leaning = true; turn(0); if (was) { mark(false); ctx.say(''); } if (!was && Math.abs(map?.getPitch() - LEAN) < 1 && Math.abs(map.getBearing()) < 1 || !map) return Promise.resolve(); lean(true); if (!move || ctx.calm()) { map.jumpTo({ pitch: LEAN, bearing: 0 }); return Promise.resolve(); } return new Promise(r => { map.easeTo({ pitch: LEAN, bearing: 0, duration: ms, essential: true }); map.once('moveend', r); }); }
     if (!on) return Promise.resolve();
     on = false; turn(0); mark(false); hands(false); unorder(); ctx.say('');
     const done = () => { map.setMaxPitch(FLAT); show(false); T.tilt3d?.(false, map); };
     if (!move || ctx.calm()) { map.jumpTo({ pitch: 0, bearing: 0 }); done(); return Promise.resolve(); }
-    return new Promise(r => { map.easeTo({ pitch: 0, bearing: 0, duration: ms, essential: true }); map.once('moveend', () => { if (!on) done(); r(); }); });
+    return new Promise(r => { map.easeTo({ pitch: 0, bearing: 0, duration: ms, essential: true }); map.once('moveend', () => { if (!on && !leaning) done(); r(); }); });
   }
   // The turn buttons keep turning while they are held.
   function turn(dir) { cancelAnimationFrame(turning); turning = 0; if (!dir || !on) return; let last = performance.now(); const go = now => { if (!on) return; map.setBearing(map.getBearing() + dir * (now - last) * 0.06); last = now; turning = requestAnimationFrame(go); }; turning = requestAnimationFrame(go); }
@@ -95,7 +95,7 @@ export function makeTilt(ctx) {
   return {
     get on() { return on; },
     attach(m) { map = m; map.on('idle', claim); map.on('move', () => { if (on || leaning) order(); }); T.street3d?.(map); },
-    toggle: () => on ? stop({ flat: true }) : start(), stop, turn, lean, get leaning() { return leaning; },
+    toggle: () => on ? stop() : start(), stop, turn, lean, get leaning() { return leaning; },
     forget() { mine.clear(); map?.getSource('mine')?.setData(EMPTY); },
   };
 }

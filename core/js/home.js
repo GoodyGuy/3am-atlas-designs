@@ -253,7 +253,7 @@ const viewPad = () => compact() ? { left: 34, right: 34, top: 132, bottom: Math.
 const pinOffset = () => compact() ? [0, -Math.round(Math.min(app.clientHeight * 0.26, 240))] : TH.pads ? [(TH.pads(true, gut()).left - TH.pads(true, gut()).right) / 2, 60 - (TH.pads(true, gut()).bottom ?? 60) / 2] : [(leftPad() - (gut() + 420)) / 2, 30];
 function cityCamera(c) {
   const cam = map.cameraForBounds(c.pinBounds, { padding: viewPad(), maxZoom: 14.5 });
-  return { lon: cam.center.lng, lat: cam.center.lat, zoom: cam.zoom - (TH.lean ? 0.12 : 0) };
+  return { lon: cam.center.lng, lat: cam.center.lat, zoom: cam.zoom };
 }
 
 // Inside a city the map can be pulled back to roughly the surrounding region, and dragged about 250 km each way
@@ -264,7 +264,7 @@ const CITY_MIN_ZOOM = 6, FAR_ZOOM = 10.6;
 const ZA = 3.2, ZB = 4.4;                                    // hand-over band, in map zoom levels
 const zOf = (k, lat) => Math.log2((2 * Math.PI * globe.R0 * k * Math.cos(lat * RAD)) / 512);   // globe scale -> equivalent map zoom
 let globeOn = true, band = [ZA, ZB];                          // an area close-up stops at a lower zoom, so it hands over sooner
-const leanAt = (Z = 99) => TH.lean ? { pitch: tilt.leaning || Z !== 99 ? TH.lean * smooth(clamp((Z - band[1] + 0.7) / 1.7, 0, 1)) : 0, bearing: 0 } : {};
+const leanAt = (Z = 99) => TH.lean ? { pitch: !TH.now && (tilt.leaning || Z !== 99) ? TH.lean * smooth(clamp((Z - band[1] + 0.7) / 1.7, 0, 1)) : 0, bearing: 0 } : {};
 function setZoom(Z, cam, Z0) {
   const a = smooth(clamp((Z - band[0]) / (band[1] - band[0]), 0, 1));
   globe.k = 2 ** (Math.min(Z, band[1] + 0.4) - Z0);
@@ -304,10 +304,10 @@ async function flyToCity(id) {
   if (token !== nav || !c) return;
   say('');
   if (state === 'area') {                                               // already close: carry on down from here
-    setCityUI(c); removeSpots(); setState('flying'); globe.highlight = c.countryCode; if (TH.lean) { TH.now = c.id; tilt.lean(true); }
+    setCityUI(c); removeSpots(); setState('flying'); globe.highlight = c.countryCode; if (TH.lean) TH.now = c.id;
     map.setMinZoom(0); map.setMaxBounds(null);
     const cam = cityCamera(c);
-    map.flyTo({ center: [cam.lon, cam.lat], zoom: cam.zoom, ...(TH.lean ? { pitch: TH.lean, bearing: 0 } : {}), duration: calm.matches ? 0 : 3000, curve: 1.2, essential: true });
+    map.flyTo({ center: [cam.lon, cam.lat], zoom: cam.zoom, ...(TH.lean ? { pitch: 0, bearing: 0 } : {}), duration: calm.matches ? 0 : 3000, curve: 1.2, essential: true });
     await new Promise(r => map.once('moveend', r));
     if (token !== nav) return;
     arrive(c, cam); setHash(`#/${c.id}`);
@@ -315,7 +315,7 @@ async function flyToCity(id) {
   }
   if (state === 'city') { if (city.id === id) return; await zoomOut(2.5, 1500); if (token !== nav) return; }
   band = [ZA, ZB]; setCityUI(c);
-  setState('flying'); globe.lite = true; globe.highlight = c.countryCode; if (TH.lean) { TH.now = c.id; TH.around = [c.lon, c.lat]; tilt.lean(true); }
+  setState('flying'); globe.lite = true; globe.highlight = c.countryCode; if (TH.lean) { TH.now = c.id; TH.around = [c.lon, c.lat]; }
   map.setMinZoom(0); map.setMaxBounds(null);
   const cam = cityCamera(c);
   map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom });           // start fetching the arrival tiles while the globe is still turning
@@ -332,7 +332,7 @@ async function flyToCity(id) {
   setHash(`#/${c.id}`);
 }
 function arrive(c, cam) {
-  if (TH.lean) { TH.now = c.id; tilt.lean(true); }
+  if (TH.lean) { TH.now = c.id; tilt.lean(false); }
   globe.lite = false; globeOn = false; mapEl.style.opacity = 1; band = [ZA, ZB];
   map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom, ...leanAt() });
   map.setMinZoom(CITY_MIN_ZOOM); map.setMaxBounds(c.maxBounds);

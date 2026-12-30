@@ -1,7 +1,7 @@
 // Option 9: the 3D planet.
 window.THEME = { disc: '#FFD23F', core: '#FFFFFF', mark: '#2A1A6B', num: 'Fredoka', cats: { stay: '#FF5A3C', eat: '#FFB020', do: '#2F8DF5', drink: '#8A6CFF' }, days: ['#FF5A3C', '#2F8DF5', '#FFB020', '#8A6CFF', '#43B86B'], tile: ['#CDBDFF', '#FF5A3C', '#FFD23F', '#3E95FF', '#2A1A6B', '#6FDB7E'],
   lead: ['lisbon', 'london', 'budapest', 'barcelona', 'venice', 'stockholm', 'toronto'],
-  lean: 46,      // the map never lies flat unless asked to: degrees it stands up at in a region and over a city
+  lean: 46,      // degrees the map stands up at in a region; a city opens flat, with the 3D button
   view: { lon: -4, lat: innerWidth < 1000 ? 40 : 38 }, gap: [50, 38], nearer: .25,
   standIn: () => '<svg width="54" height="54" viewBox="0 0 44 44"><circle class="hit" cx="22" cy="22" r="21" fill="transparent"/></svg>',
   areaIn: c => `<span class="hit in9"><img src="toy-${c.id}.webp" alt="" width="400" height="360" draggable="false"></span>`,

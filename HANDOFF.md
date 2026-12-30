@@ -138,7 +138,7 @@ Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and
 - No "19 cities" or "888 pins" wording anywhere.
 - Do not use the same drawing again and again on one page.
 - Pins and "Open the map" must work everywhere.
-- The street map has a 3D button on the live site and on all options. Option 9 shows modelled attractions there, and stands up in 3D at the region and city zoom too.
+- The street map has a 3D button on the live site and on all options. Option 9 shows modelled attractions there, and stands up in 3D at the region zoom too. On every site a city opens in 2D, the 3D button stands it up and pressing it again lays it flat (Goody, 30 December 2026; `tests/flat.mjs`).
 - Every zoom (region, city, 3D) carries the colours, texture and feel of that site's home page, so it feels like one place and not like a separate map.
 - No clouds on a zoomed-in map, flat or 3D. Clouds belong to the globe on the home page.
 - Picking a place in the list always moves the map to its pin, also when the pin was off the map, and lights it up.
@@ -157,6 +157,6 @@ Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and
 
 ## What is left
 
-- The new option 9 (landmarks at their real size, mountains, trees; 30 December 2026) is only here and on GitHub Pages. Goody asked to keep the main site as it is: do not pack or push it to the real site's repo or Netlify until Goody says so. Then: `python -X utf8 mksite.py live` and the checks named above.
+- The new option 9 is on GitHub Pages and, since 30 December 2026, also packed in the real site's `designs/` folder (Goody: "Repush to all repos"). The live site still wears its own design, `main`: do not pick 9 there until Goody says so.
 - Goody and Mady choose a design, or a mix of parts. One of the seventeen: pick it in the editor and publish. A mix: change that design in `builder/themes/N/`, then pack it as above.
 - The photos in the sections under each design's globe are fixed. Mady can change the words there, not the pictures.

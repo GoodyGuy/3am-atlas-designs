@@ -37,7 +37,7 @@ def core():
     ed('plan.js',[("`${total} stops from Mady’s ${pool} pins.`","`${total} stops from Mady’s map.`")])
     ed('destinations.js',[('<span class="chip">${c.places.length} pins</span>','')])
     ed('home.js',[('<span class="chip">${c.places.length} pins</span>',''),('Mady’s ${city.places.length} places','Mady’s places')])
-    # A design can keep the map standing up at every zoom (theme.lean, in degrees): the region, the city and the way there.
+    # A design can let its regions stand up (theme.lean, in degrees). A city (T.now) opens flat, as everywhere; its 3D button does the rest.
     ed('tilt.js',[("let map = null, on = false,","const LEAN = T.lean || 0;\n  let map = null, on = false, leaning = false,"),
       ("const rise = v => ['interpolate', ['linear'], ['zoom'], 13.8, 0, 15, v];","const rise = v => ['interpolate', ['linear'], ['zoom'], ...(globalThis.THEME?.lean ? [13, 0, 14.2, v] : [13.8, 0, 15, v])];"),
       ("minzoom: 13.8, filter:","minzoom: LEAN ? 13 : 13.8, filter:"),
@@ -50,10 +50,11 @@ def core():
 
   function start() {
     leaning = false; on = true;"""),
-      ("function stop({ move = true, ms = 900 } = {}) {\n    if (!on) return Promise.resolve();","""function stop({ move = true, ms = 900, flat = false } = {}) {
-    if (LEAN && !flat) { const was = on; on = false; leaning = true; turn(0); if (was) { mark(false); ctx.say(''); } if (!was && Math.abs(map?.getPitch() - LEAN) < 1 && Math.abs(map.getBearing()) < 1 || !map) return Promise.resolve(); lean(true); if (!move || ctx.calm()) { map.jumpTo({ pitch: LEAN, bearing: 0 }); return Promise.resolve(); } return new Promise(r => { map.easeTo({ pitch: LEAN, bearing: 0, duration: ms, essential: true }); map.once('moveend', r); }); }
+      ("function stop({ move = true, ms = 900 } = {}) {\n    if (!on) return Promise.resolve();","""function stop({ move = true, ms = 900 } = {}) {
+    if (LEAN && !T.now) { const was = on; on = false; leaning = true; turn(0); if (was) { mark(false); ctx.say(''); } if (!was && Math.abs(map?.getPitch() - LEAN) < 1 && Math.abs(map.getBearing()) < 1 || !map) return Promise.resolve(); lean(true); if (!move || ctx.calm()) { map.jumpTo({ pitch: LEAN, bearing: 0 }); return Promise.resolve(); } return new Promise(r => { map.easeTo({ pitch: LEAN, bearing: 0, duration: ms, essential: true }); map.once('moveend', r); }); }
     if (!on) return Promise.resolve();"""),
-      ("toggle: () => on ? stop() : start(), stop, turn,","toggle: () => on ? stop({ flat: true }) : start(), stop, turn, lean, get leaning() { return leaning; },"),
+      ("if (!on) done(); r(); });","if (!on && !leaning) done(); r(); });"),
+      ("stop, turn,","stop, turn, lean, get leaning() { return leaning; },"),
       ("map.on('move', () => { if (on) order(); });","map.on('move', () => { if (on || leaning) order(); });")])
     for f in ['home.js','city-search.js']:
         t=open(J+f).read(); t2=re.sub(r'<span class="np chip">\$\{c\.[^}]*\} pins</span>','',t); assert t2!=t,f; open(J+f,'w').write(t2)
@@ -80,12 +81,11 @@ export function dressPage(name) { const top = document.querySelector('.page-top'
     # theme.lean: see tilt.js above
     h=sub(h,"dragRotate: false, touchPitch: false, maxPitch: 0,","dragRotate: false, touchPitch: false, maxPitch: TH.lean ? 72 : 0,")
     h=sub(h,"  if (a > 0) map.jumpTo({ center: [cam.lon, cam.lat], zoom: Z });","  if (a > 0) map.jumpTo({ center: [cam.lon, cam.lat], zoom: Z, ...leanAt(Z) });")
-    h=sub(h,"function setZoom(Z, cam, Z0) {","const leanAt = (Z = 99) => TH.lean ? { pitch: tilt.leaning || Z !== 99 ? TH.lean * smooth(clamp((Z - band[1] + 0.7) / 1.7, 0, 1)) : 0, bearing: 0 } : {};\nfunction setZoom(Z, cam, Z0) {")
-    h=sub(h,"return { lon: cam.center.lng, lat: cam.center.lat, zoom: cam.zoom };","return { lon: cam.center.lng, lat: cam.center.lat, zoom: cam.zoom - (TH.lean ? 0.12 : 0) };")
-    h=sub(h,"zoom: cam.zoom, duration: calm.matches ? 0 : 3000,","zoom: cam.zoom, ...(TH.lean ? { pitch: TH.lean, bearing: 0 } : {}), duration: calm.matches ? 0 : 3000,")
-    h=sub(h,"  setState('flying'); globe.lite = true; globe.highlight = c.countryCode;\n  map.setMinZoom(0);","  setState('flying'); globe.lite = true; globe.highlight = c.countryCode; if (TH.lean) { TH.now = c.id; TH.around = [c.lon, c.lat]; tilt.lean(true); }\n  map.setMinZoom(0);")
-    h=sub(h,"setCityUI(c); removeSpots(); setState('flying'); globe.highlight = c.countryCode;","setCityUI(c); removeSpots(); setState('flying'); globe.highlight = c.countryCode; if (TH.lean) { TH.now = c.id; tilt.lean(true); }")
-    h=sub(h,"function arrive(c, cam) {","function arrive(c, cam) {\n  if (TH.lean) { TH.now = c.id; tilt.lean(true); }")
+    h=sub(h,"function setZoom(Z, cam, Z0) {","const leanAt = (Z = 99) => TH.lean ? { pitch: !TH.now && (tilt.leaning || Z !== 99) ? TH.lean * smooth(clamp((Z - band[1] + 0.7) / 1.7, 0, 1)) : 0, bearing: 0 } : {};\nfunction setZoom(Z, cam, Z0) {")
+    h=sub(h,"zoom: cam.zoom, duration: calm.matches ? 0 : 3000,","zoom: cam.zoom, ...(TH.lean ? { pitch: 0, bearing: 0 } : {}), duration: calm.matches ? 0 : 3000,")
+    h=sub(h,"  setState('flying'); globe.lite = true; globe.highlight = c.countryCode;\n  map.setMinZoom(0);","  setState('flying'); globe.lite = true; globe.highlight = c.countryCode; if (TH.lean) { TH.now = c.id; TH.around = [c.lon, c.lat]; }\n  map.setMinZoom(0);")
+    h=sub(h,"setCityUI(c); removeSpots(); setState('flying'); globe.highlight = c.countryCode;","setCityUI(c); removeSpots(); setState('flying'); globe.highlight = c.countryCode; if (TH.lean) TH.now = c.id;")
+    h=sub(h,"function arrive(c, cam) {","function arrive(c, cam) {\n  if (TH.lean) { TH.now = c.id; tilt.lean(false); }")
     h=sub(h,"band = [ZA, ZB];\n  map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom });\n  map.setMinZoom(CITY_MIN_ZOOM);","band = [ZA, ZB];\n  map.jumpTo({ center: [cam.lon, cam.lat], zoom: cam.zoom, ...leanAt() });\n  map.setMinZoom(CITY_MIN_ZOOM);")
     h=sub(h,"  removeSpots(); removePins(); closeCard(); setState('flying'); globe.lite = true; globe.highlight = null;","  removeSpots(); removePins(); closeCard(); setState('flying'); globe.lite = true; globe.highlight = null; if (TH.lean) { TH.now = ''; TH.around = middle(cs); tilt.lean(true); }")
     h=sub(h,"zoom: cam.zoom, duration: calm.matches ? 0 : 1600, essential: true });","zoom: cam.zoom, ...leanAt(), duration: calm.matches ? 0 : 1600, essential: true });")
