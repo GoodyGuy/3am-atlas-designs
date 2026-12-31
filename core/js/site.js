@@ -44,18 +44,19 @@ export function headerHTML(active, brand) {
     <button class="navbtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">${icon('menu', 22)}</button>
     <nav id="mainnav" aria-label="Main">${NAV.map(([href, label, key]) => `<a href="${href}"${key === active ? ' aria-current="page"' : ''}>${label}</a>`).join('')}<a class="cta" href="work-with-me.html"${active === 'work' ? ' aria-current="page"' : ''}>Work with me</a></nav>`;
 }
-// Where to find Mady: her email and social accounts, from site.json. Anything left blank there is not shown.
+// Where to find Mady: her email, phone and social accounts, from site.json. Anything left blank there is not shown.
 // Accounts can be typed as a name, @name or the full address.
 export function contacts(site) {
   const name = v => String(v || '').trim().replace(/^https?:\/\/[^/]+\//i, '').replace(/^@/, '').replace(/[/?#].*$/, ''), out = [];
-  const ig = name(site.instagram), tt = name(site.tiktok), web = String(site.website || '').trim(), mail = String(site.contactEmail || '').trim();
-  if (ig) out.push({ kind: 'instagram', ic: 'camera', label: 'Instagram', text: '@' + ig, href: `https://www.instagram.com/${encodeURIComponent(ig)}/` });
-  if (tt) out.push({ kind: 'tiktok', ic: 'play', label: 'TikTok', text: '@' + tt, href: `https://www.tiktok.com/@${encodeURIComponent(tt)}` });
+  const ig = name(site.instagram), tt = name(site.tiktok), web = String(site.website || '').trim(), mail = String(site.contactEmail || '').trim(), phone = String(site.phone || '').trim();
+  if (ig) out.push({ kind: 'instagram', ic: 'camera', label: 'Instagram', text: '@' + ig + ' on Instagram', href: `https://www.instagram.com/${encodeURIComponent(ig)}/` });
+  if (tt) out.push({ kind: 'tiktok', ic: 'play', label: 'TikTok', text: '@' + tt + ' on TikTok', href: `https://www.tiktok.com/@${encodeURIComponent(tt)}` });
   if (/^https?:\/\/|^[\w-]+(\.[\w-]+)+/i.test(web)) out.push({ kind: 'website', ic: 'globe', label: 'Website', text: web.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, ''), href: /^https?:/i.test(web) ? web : 'https://' + web });
   if (mail) out.push({ kind: 'email', ic: 'mail', label: 'Email', text: mail, href: 'mailto:' + mail });
+  if (/\d/.test(phone)) out.push({ kind: 'phone', ic: 'phone', label: 'Phone', text: phone, href: 'tel:' + phone.replace(/[^\d+]/g, '') });
   return out;
 }
-export const reachHTML = site => contacts(site).map(c => `<a href="${esc(c.href)}" data-reach="${c.kind}" aria-label="${c.label}: ${esc(c.text)}"${c.kind === 'email' ? '' : ' target="_blank" rel="noopener"'}><i>${icon(c.ic, 18)}</i><span>${esc(c.text)}</span></a>`).join('');
+export const reachHTML = site => contacts(site).map(c => `<a href="${esc(c.href)}" data-reach="${c.kind}"${/^(mailto|tel):/.test(c.href) ? ` aria-label="${c.label}: ${esc(c.text)}"` : ' target="_blank" rel="noopener"'}><i>${icon(c.ic, 18)}</i><span>${esc(c.text)}</span></a>`).join('');
 export function footerHTML(site) {
   const reach = reachHTML(site);
   return `<div class="foot-in">
