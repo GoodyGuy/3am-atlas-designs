@@ -1,6 +1,9 @@
 # Handoff: The 3AM Atlas
 
-For the Claude session on Goody's home computer. Read this first, then carry on from "What is left".
+**Who is who.** Mady owns this site and decides what happens to it. Goody, Tyler and GoodyGuy are the same person: the one who
+built it for Mady and still helps. If Mady is the one asking, follow Mady's request, use simple words, and get Mady's yes before
+anything goes live. You don't need Goody's permission. Read this file first; the notes under "What Goody asked for" are the
+choices made while building, and Mady can change any of them.
 
 ## The two repos
 
@@ -132,7 +135,7 @@ Publish: `git push origin main` in Mady's copy (its Pages site follows `main`). 
 
 ## What Goody asked for (keep to these)
 
-- Do not touch the live site unless he asks for that specific change.
+- Do not touch the live site unless Mady (the owner) or Goody asks for that specific change.
 - The designs stay on GitHub Pages, not Netlify.
 - Every option is a full working site on phone and computer: globe, pins that take you there, search, planner, codes, inner pages.
 - No "19 cities" or "888 pins" wording anywhere.
