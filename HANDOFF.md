@@ -6,8 +6,8 @@ For the Claude session on Goody's home computer. Read this first, then carry on 
 
 | Repo | What it is | Where it is live |
 | --- | --- | --- |
-| `GoodyGuy/Mady-Wesbite-Working` | The real site (yes, the repo name has a typo). Netlify publishes it on every push to `main`. | https://3amatlas.netlify.app |
-| `GoodyGuy/3am-atlas-designs` | Sixteen design options for Mady to choose from. Published by GitHub Pages from the branch `gh-pages`. | https://goodyguy.github.io/3am-atlas-designs/ |
+| `mykelmadyson10-svg/Mady-Wesbite-Working` | The real site (yes, the repo name has a typo). Mady owns it since 31 December 2026; GoodyGuy is a collaborator. Netlify (her account, project `3am-atlas`) publishes `main`, but only commits by Mady and the Publish button: see README, "Putting it online". | https://3am-atlas.netlify.app |
+| `mykelmadyson10-svg/3am-atlas-designs` | Sixteen design options for Mady to choose from. Her copy, published by GitHub Pages from `main`. Work goes here. `GoodyGuy/3am-atlas-designs` is the original it was forked from. | https://mykelmadyson10-svg.github.io/3am-atlas-designs/ |
 
 The options are previews. They run on a copy of the real site's engine and content and never touch the live site.
 
@@ -31,7 +31,7 @@ git log --oneline origin/main..HEAD
 git switch main
 git pull --ff-only origin main
 npm install
-git clone https://github.com/GoodyGuy/3am-atlas-designs.git
+git clone https://github.com/mykelmadyson10-svg/3am-atlas-designs.git
 cd 3am-atlas-designs/builder
 npm install
 ```
@@ -107,7 +107,7 @@ node tests/plan.mjs 9          # the planner's map: the design's own colours, bu
 node tests/home.mjs 9          # the home page at five computer sizes: nothing over anything else, the city menu fully visible
 ```
 
-Publish: `git push origin main main:gh-pages`. Pages can take a few minutes, and browsers keep the old page for up to ten.
+Publish: `git push origin main` in Mady's copy (its Pages site follows `main`). Pages can take a few minutes, and browsers keep the old page for up to ten.
 
 ## The options
 

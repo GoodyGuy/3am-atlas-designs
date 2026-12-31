@@ -1,7 +1,7 @@
 // Adds someone who ticked "email me" to Mady's list in Kit (kit.com), and adds what happens next to the message in `box`.
 // This runs in the visitor's own browser because Kit checks for robots: when it is not sure, it answers with a page where the
 // visitor shows they are a person, and only then adds them. They are on the list at once: Kit's confirmation email is off (Goody, 31 December 2026).
-const FORM = 10412578;      // the Kit form "Website sign-ups"; its number is not a secret
+const FORM = 10412861;      // the Kit form "Website sign-ups"; its number is not a secret
 export async function joinList(box, email, name) {
   let out = {};
   try {
