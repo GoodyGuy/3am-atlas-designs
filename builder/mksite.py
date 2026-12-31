@@ -26,7 +26,7 @@ def trip():
         s=open(SRC+'js/'+f).read()
         for p in pairs: s=sub(s,*p)
         open(J+to,'w').write(s)
-    put('content-core.js','content-core.js',[]); put('city-search.js','city-search.js',[('<span class="np chip">${c.count} pins</span>','')])
+    put('content-core.js','content-core.js',[]); put('join-list.js','join-list.js',[]); put('city-search.js','city-search.js',[('<span class="np chip">${c.count} pins</span>','')])
     put('itinerary-core.js','trip-core.js',[("export const DAY_COLORS = [","export const DAY_COLORS = globalThis.THEME?.days || [")])
     put('plan.js','trip.js',PLAN_EDITS+[("'./itinerary-core.js'","'./trip-core.js'")])
     paint(SRC+'css/pages.css',K+'css/trip.css')

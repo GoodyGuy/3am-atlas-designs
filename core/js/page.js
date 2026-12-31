@@ -1,6 +1,7 @@
 // Set-up for the plain content pages: header, footer, hills, cursor, and the email links.
 import { initPage, reachHTML } from './site.js';
 import { dressPage } from './decor.js';
+import { joinList } from './join-list.js';
 import { esc } from './ui.js';
 
 const page = document.querySelector('script[data-page]').dataset.page;
@@ -55,7 +56,9 @@ function inquiry(form) {
     try {
       const r = await fetch(location.pathname, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() });
       if (!r.ok) throw new Error(r.status);
-      form.reset(); say('ok', 'Sent. Mady will write back to you by email.');
+      say('ok', 'Sent. Mady will write back to you by email.');
+      if (el.news.checked) await joinList(box, el.email.value.trim(), el.name.value);
+      form.reset();
     } catch { say('err', `That did not go through. Please try again, or write to ${site.contactEmail}.`); }
     btn.disabled = false; btn.textContent = label;
   });

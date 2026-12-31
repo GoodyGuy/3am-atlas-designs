@@ -2,6 +2,7 @@
 import { initPage, loadCity, saved, icon, esc } from './site.js';
 import { CAT, googleMapsUrl } from './ui.js';
 import { dressPage } from './decor.js';
+import { joinList } from './join-list.js';
 import { citySearch, plain } from './city-search.js';
 import { buildMapStyle } from './mapstyle.js';
 import { dress } from './mapskin.js';
@@ -415,8 +416,9 @@ form.addEventListener('submit', async e => {
     const r = await previewSend('/api/send-itinerary', { method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ name, email, trip: legs.map(l => ({ city: l.id, from: l.from, nights: l.nights, pace: l.pace, stayId: l.plan.stayId, days: l.plan.days })), optIn: f.get('optIn') === 'on', website: f.get('website') || '' }) });
     const out = await r.json().catch(() => ({ ok: false, error: 'The email could not be sent just now. Please try again in a minute.' }));
-    if (out.ok) say('ok', out.mode === 'outbox' ? `Test mode: email sending is not connected yet, so the message for ${email} was saved in the outbox folder.` : `Sent to ${email}. If it is not there in a minute, check your spam folder.${out.list ? ' A second email asks you to confirm that you want to hear about new cities.' : ''}`);
+    if (out.ok) say('ok', out.mode === 'outbox' ? `Test mode: email sending is not connected yet, so the message for ${email} was saved in the outbox folder.` : `Sent to ${email}. If it is not there in a minute, check your spam folder.`);
     else say('err', out.error || 'The email could not be sent just now. Please try again in a minute.');
+    if (out.list) await joinList(status, email, name);
   } catch { say('err', 'The email could not be sent. Check your connection and try again.'); }
   btn.textContent = 'Email me this plan'; syncSend();
 });
