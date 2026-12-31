@@ -101,8 +101,8 @@ h3 { font-size: 22px; font-weight: 600; }
 .stepper button { width: 34px; height: 34px; border-radius: 99px; display: grid; place-items: center; background: var(--panel); }
 .stepper button:disabled { opacity: .35; cursor: default; }
 .stepper output { min-width: 4.6em; text-align: center; font: 800 18px var(--display); }
-select.field, input.field { width: 100%; padding: 10px 14px; border-radius: 14px; border: 0; background: var(--chip); color: var(--ink); font: 600 15.5px var(--body); box-shadow: inset 0 0 0 2px transparent; }
-select.field:focus-visible, input.field:focus-visible { outline: none; box-shadow: inset 0 0 0 2px var(--sun); }
+select.field, textarea.field, input.field { width: 100%; padding: 10px 14px; border-radius: 14px; border: 0; background: var(--chip); color: var(--ink); font: 600 15.5px var(--body); box-shadow: inset 0 0 0 2px transparent; }
+select.field:focus-visible, textarea.field:focus-visible, input.field:focus-visible { outline: none; box-shadow: inset 0 0 0 2px var(--sun); }
 input.field::placeholder { color: var(--faint, #9F92E0); }
 
 .planwrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(380px, 42%); gap: 28px; margin-top: 30px; align-items: start; }
@@ -156,6 +156,10 @@ input.field::placeholder { color: var(--faint, #9F92E0); }
 .send .btn[disabled] { background: var(--chip); color: #8F82D6; opacity: 1; }
 .send label.f { display: block; font: 800 13px var(--body); color: var(--panel-soft); }
 .send label.f input { margin-top: 6px; }
+#inquiry { margin-top: 0; }
+#inquiry .row { margin-bottom: 12px; }
+.send textarea.field { display: block; margin-top: 6px; resize: vertical; line-height: 1.5; }
+.send label.f select { margin-top: 6px; }
 .send .opt { display: flex; gap: 12px; align-items: flex-start; margin-top: 16px; padding: 12px 14px; border-radius: 14px; background: var(--panel-2); color: var(--ink); font-size: 15.5px; }
 .send .opt input { width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--accent); flex: none; }
 .send .fine { margin-top: 12px; color: var(--panel-soft); font-size: 13.5px; }
@@ -207,7 +211,7 @@ input.field::placeholder { color: var(--faint, #9F92E0); }
   .ctl { padding: 12px 14px 14px; }
   .seg span { padding: 10px 15px; font-size: 15px; }
   .stepper button { width: 42px; height: 42px; }
-  select.field, input.field { font-size: 16px; padding: 13px 14px; }       /* 16px stops phones zooming in on focus */
+  select.field, textarea.field, input.field { font-size: 16px; padding: 13px 14px; }       /* 16px stops phones zooming in on focus */
   .planwrap { gap: 20px; margin-top: 22px; }
   .planmap { height: 300px; }
   .planhead { align-items: flex-start; }

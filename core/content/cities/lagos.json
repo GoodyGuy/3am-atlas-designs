@@ -19,6 +19,7 @@
       "when": "night",
       "mins": 60,
       "affiliate": {
+        "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FTop-City-Hostel-Suites%2FLagos%2F279621",
         "isSample": false
       },
       "id": "top-city-hostel",
@@ -41,6 +42,7 @@
       "when": "night",
       "mins": 60,
       "affiliate": {
+        "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FCloud-9-Hostel%2FLagos%2F49873",
         "isSample": false
       },
       "id": "cloud-9-hostel",
@@ -63,6 +65,7 @@
       "when": "night",
       "mins": 60,
       "affiliate": {
+        "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FRising-Cock-Party-Hostel%2FLagos%2F10729",
         "isSample": false
       },
       "id": "rising-cock",

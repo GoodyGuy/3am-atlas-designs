@@ -29,6 +29,24 @@
     },
     {
       "show": true,
+      "name": "Prague Dream Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Prague map.",
+      "code": "MADYSON5",
+      "url": "https://praguedreamhostel.cz/",
+      "city": "Prague"
+    },
+    {
+      "show": true,
+      "name": "The Flying Pig",
+      "kind": "Hostels",
+      "text": "A hostel on my Amsterdam map. Book it on the St Christopher’s site.",
+      "code": "INNMR55",
+      "url": "https://www.st-christophers.co.uk/",
+      "city": "Amsterdam"
+    },
+    {
+      "show": true,
       "name": "GetYourGuide",
       "kind": "Tours and tickets",
       "text": "Tours, tickets and day trips.",
@@ -64,39 +82,174 @@
       "city": ""
     },
     {
+      "show": true,
+      "name": "VAD Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Alicante map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FVad-Hostel-Alicante%2FAlicante%2F317558",
+      "city": "Alicante"
+    },
+    {
+      "show": true,
+      "name": "Wombat's City Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Budapest map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fhostels%2Fp%2F56291%2Fwombat-s-city-hostel-budapest%2F",
+      "city": "Budapest"
+    },
+    {
+      "show": true,
+      "name": "The Hive Party Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Budapest map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FThe-Hive-Party-Hostel-Budapest%2FBudapest%2F96091",
+      "city": "Budapest"
+    },
+    {
+      "show": true,
+      "name": "WOT Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Ericeira map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FWOT-Ericeira-Surf-Social%2FEriceira%2F285736",
+      "city": "Ericeira"
+    },
+    {
+      "show": true,
+      "name": "El Granado Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Granada map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fhostels%2Fp%2F23574%2Fel-granado-hostel%2F",
+      "city": "Granada"
+    },
+    {
+      "show": true,
+      "name": "Let's Rock Party Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Krakow map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FLet-s-Rock-Party-Hostel%2FKrakow%2F29686",
+      "city": "Krakow"
+    },
+    {
+      "show": true,
+      "name": "Top City Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Lagos map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FTop-City-Hostel-Suites%2FLagos%2F279621",
+      "city": "Lagos"
+    },
+    {
+      "show": true,
+      "name": "Cloud 9 Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Lagos map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FCloud-9-Hostel%2FLagos%2F49873",
+      "city": "Lagos"
+    },
+    {
+      "show": true,
+      "name": "Rising Cock",
+      "kind": "Hostels",
+      "text": "A hostel on my Lagos map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FRising-Cock-Party-Hostel%2FLagos%2F10729",
+      "city": "Lagos"
+    },
+    {
+      "show": true,
+      "name": "Yes! Lisbon Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Lisbon map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FYes-Lisbon-Hostel%2FLisbon%2F36649",
+      "city": "Lisbon"
+    },
+    {
+      "show": true,
+      "name": "The Hat Madrid",
+      "kind": "Hostels",
+      "text": "A hostel on my Madrid map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FThe-Hat-Madrid%2FMadrid%2F83281",
+      "city": "Madrid"
+    },
+    {
+      "show": true,
+      "name": "2060 The Newton Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Madrid map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2F2060-The-Newton-Hostel%2FMadrid%2F282289",
+      "city": "Madrid"
+    },
+    {
+      "show": true,
+      "name": "The Passenger Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Porto map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FThe-Passenger-Hostel%2FPorto%2F279606",
+      "city": "Porto"
+    },
+    {
+      "show": true,
+      "name": "Onefam Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Porto map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FOnefam-Ribeira%2FPorto%2F299858",
+      "city": "Porto"
+    },
+    {
+      "show": true,
+      "name": "MadHouse Prague",
+      "kind": "Hostels",
+      "text": "A hostel on my Prague map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FThe-MadHouse-Prague%2FPrague%2F60936",
+      "city": "Prague"
+    },
+    {
+      "show": true,
+      "name": "Joy Plaza de Armas Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Seville map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FJOY-Plaza-de-Armas%2FSeville%2F46975",
+      "city": "Seville"
+    },
+    {
+      "show": true,
+      "name": "Anda Venice Hostel",
+      "kind": "Hostels",
+      "text": "A hostel on my Venice map. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FAnda-Venice%2FVenice%2F285768",
+      "city": "Venice"
+    },
+    {
+      "show": true,
+      "name": "YellowSquare Florence",
+      "kind": "Hostels",
+      "text": "A hostel in Florence. Book it through my link.",
+      "code": "",
+      "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FYellowSquare-Florence%2FFlorence%2F312244",
+      "city": ""
+    },
+    {
       "show": false,
       "name": "Worldpackers",
       "kind": "Work exchange",
       "text": "Swap a few hours of help for a place to stay.",
       "code": "MADYSON",
       "url": "https://www.worldpackers.com/promo/MADYSON?utm_campaign=MADYSON&utm_medium=referral&utm_source=affiliate",
-      "city": ""
-    },
-    {
-      "show": false,
-      "name": "Yes! Hostel",
-      "kind": "Hostels",
-      "text": "Code coming soon.",
-      "code": "",
-      "url": "",
-      "city": "Lisbon"
-    },
-    {
-      "show": false,
-      "name": "Wombat's Hostels",
-      "kind": "Hostels",
-      "text": "Code coming soon.",
-      "code": "",
-      "url": "",
-      "city": "London"
-    },
-    {
-      "show": false,
-      "name": "YellowSquare Hostels",
-      "kind": "Hostels",
-      "text": "Code coming soon.",
-      "code": "",
-      "url": "",
       "city": ""
     }
   ]

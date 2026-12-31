@@ -21,3 +21,5 @@ html{font-synthesis:none}body{font-size:18px;line-height:1.5;font-weight:400}h1,
 @media(min-width:1000px){.app.state-area .mapctl{bottom:26px}.app.state-area .attrib{bottom:26px;left:var(--gut)}}
 
 @media(min-width:1000px){.tilted .opening.plain{bottom:362px;left:50%}}
+
+.send label.f{box-shadow:none!important}

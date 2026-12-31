@@ -44,9 +44,28 @@
       <figure class="panel quote"><blockquote style="margin:0"><p>Madyson is a super smart, creative, and knowledgeable marketing specialist.</p></blockquote><footer>Paul Cuifo, President, Huron Waves</footer></figure>
     </div>
   </section>
-  <section class="panel contact">
+  <form class="send panel" id="inquiry" name="work-with-me" method="post" data-netlify="true" netlify-honeypot="fax" novalidate>
+    <input type="hidden" name="form-name" value="work-with-me"><input type="hidden" name="subject" value="New inquiry from the website">
     <h2 id="contact-h">Excited to work together? Let’s talk.</h2>
-    <a class="btn" id="mail-work" href="#">Email Mady</a>
+    <p class="sub">Tell me about your brand and what you need. This goes straight to my inbox.</p>
+    <div class="row">
+      <label class="f">Your name<input class="field" name="name" autocomplete="name" required maxlength="80"></label>
+      <label class="f">Your email<input class="field" name="email" type="email" autocomplete="email" required maxlength="254"></label>
+    </div>
+    <div class="row">
+      <label class="f">Brand or company (optional)<input class="field" name="company" autocomplete="organization" maxlength="120"></label>
+      <label class="f">What you need<select class="field" name="service" id="inquiry-service"><option>Social media marketing</option><option>Content creation</option><option>Something else</option></select></label>
+    </div>
+    <label class="f">Your message<textarea class="field" name="message" rows="5" required maxlength="4000"></textarea></label>
+    <div class="hp" aria-hidden="true"><label>Leave this empty<input name="fax" tabindex="-1" autocomplete="off"></label></div>
+    <label class="opt"><input type="checkbox" name="news" value="yes"><span>Also email me when you add new cities. I can ask to be removed any time.</span></label>
+    <div class="go"><button class="btn" type="submit">Send inquiry</button></div>
+    <p class="fine">Only used to answer you, unless you tick the box. <a href="privacy.html">Privacy</a></p>
+    <div class="status" id="inquiry-status" role="status"></div>
+  </form>
+  <section class="panel contact">
+    <h2>Rather write an email?</h2>
+    <a class="btn quiet" id="mail-work" href="#">Email Mady</a>
     <a class="btn quiet" id="mail-pin" href="#">Suggest a place for the map</a>
   </section>
 </main>

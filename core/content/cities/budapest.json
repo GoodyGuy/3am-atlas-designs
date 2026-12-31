@@ -20,6 +20,7 @@
       "mins": 60,
       "website": "https://www.wombats-hostels.com/budapest/",
       "affiliate": {
+        "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fhostels%2Fp%2F56291%2Fwombat-s-city-hostel-budapest%2F",
         "isSample": false
       },
       "id": "wombats-city-hostel",
@@ -63,6 +64,7 @@
       "when": "night",
       "mins": 60,
       "affiliate": {
+        "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FThe-Hive-Party-Hostel-Budapest%2FBudapest%2F96091",
         "isSample": false
       },
       "id": "the-hive-party-hostel",

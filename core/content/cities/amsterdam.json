@@ -20,7 +20,10 @@
       "mins": 60,
       "website": "https://www.flyingpig.nl/",
       "affiliate": {
-        "isSample": false
+        "url": "https://www.st-christophers.co.uk/",
+        "code": "INNMR55",
+        "isSample": false,
+        "off": 10
       },
       "id": "the-flying-pig",
       "google": {

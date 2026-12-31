@@ -20,6 +20,7 @@
       "mins": 60,
       "website": "https://www.themadhouseprague.com/",
       "affiliate": {
+        "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FThe-MadHouse-Prague%2FPrague%2F60936",
         "isSample": false
       },
       "id": "madhouse-prague",
@@ -41,6 +42,8 @@
       "when": "night",
       "mins": 60,
       "affiliate": {
+        "url": "https://praguedreamhostel.cz/",
+        "code": "MADYSON5",
         "isSample": false
       },
       "id": "dream-hostel",
@@ -49,7 +52,7 @@
       },
       "whatSource": "OpenStreetMap",
       "night": 25,
-      "website": "https://prague.eu/en/ubytovani/prague-dream-hostel"
+      "website": "https://praguedreamhostel.cz/"
     },
     {
       "name": "Charles Bridge",

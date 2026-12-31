@@ -20,6 +20,7 @@
       "mins": 60,
       "website": "https://thepassengerhostel.com/",
       "affiliate": {
+        "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FThe-Passenger-Hostel%2FPorto%2F279606",
         "isSample": false
       },
       "id": "the-passenger-hostel",
@@ -42,6 +43,7 @@
       "mins": 60,
       "website": "https://onefamhostels.com/ribeira-onefam-hostel-porto/",
       "affiliate": {
+        "url": "https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FOnefam-Ribeira%2FPorto%2F299858",
         "isSample": false
       },
       "id": "onefam-hostel",

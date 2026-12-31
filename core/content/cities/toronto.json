@@ -21,8 +21,7 @@
       "mins": 60,
       "website": "https://www.theplanettraveler.com/",
       "affiliate": {
-        "url": "https://www.theplanettraveler.com/",
-        "isSample": true
+        "isSample": false
       },
       "photos": [
         {

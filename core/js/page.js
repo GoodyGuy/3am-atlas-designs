@@ -39,6 +39,27 @@ function mdToHTML(md) {
   }
   return out.join('\n');
 }
+// The form on Work with me. Netlify keeps what is sent and emails it to Mady (README, "Inquiries").
+function inquiry(form) {
+  const btn = form.querySelector('[type=submit]'), box = $id('inquiry-status'), label = btn.textContent, el = form.elements;
+  const say = (kind, text) => { box.className = 'status ' + kind; box.textContent = text; };
+  const bad = (field, text) => { say('err', text); field.focus(); };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!el.name.value.trim()) return bad(el.name, 'Add your name first.');
+    if (!el.email.value.trim() || !el.email.checkValidity()) return bad(el.email, 'That email address does not look right. Check it and try again.');
+    if (!el.message.value.trim()) return bad(el.message, 'Write a short message first.');
+    if (/^(localhost|127\.0\.0\.1)$|\.github\.io$/.test(location.hostname)) return say('ok', 'This is a test copy of the site, so nothing was sent. On the live site this goes to Mady.');
+    el.subject.value = `New inquiry from ${el.name.value.trim()}`;
+    btn.disabled = true; btn.textContent = 'Sending';
+    try {
+      const r = await fetch(location.pathname, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() });
+      if (!r.ok) throw new Error(r.status);
+      form.reset(); say('ok', 'Sent. Mady will write back to you by email.');
+    } catch { say('err', `That did not go through. Please try again, or write to ${site.contactEmail}.`); }
+    btn.disabled = false; btn.textContent = label;
+  });
+}
 const mady = site.mady || {}, about = site.about || {}, work = site.work || {};
 if (page === 'about') {
   txt('about-h', about.heading); txt('about-intro', about.intro); txt('about-countries', mady.countries);
@@ -57,6 +78,8 @@ if (page === 'work') {
   if (work.services && work.services.length) $id('services').innerHTML = work.services.filter(Boolean).map(s => `<div class="panel tile"><b>${esc(s)}</b></div>`).join('');
   if (work.testimonials && work.testimonials.length) $id('quotes').innerHTML = work.testimonials.filter(q => q && q.quote).map(q =>
     `<figure class="panel quote"><blockquote style="margin:0"><p>${esc(q.quote)}</p></blockquote>${q.name ? `<footer>${esc(q.name)}</footer>` : ''}</figure>`).join('');
+  $id('inquiry-service').innerHTML = [...(work.services || []).filter(Boolean), 'Something else'].map(s => `<option>${esc(s)}</option>`).join('');
+  inquiry($id('inquiry'));
 }
 
 // Email links are filled in from site.json so the address lives in one place.
