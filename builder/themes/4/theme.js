@@ -1,4 +1,4 @@
-// Option 4: the marked-up map. A paper globe on a stand; on the street maps Mady's own notes are written next to her pins.
+// Option 4: the marked-up map. A paper globe on a stand; on the street maps Mady's own notes are written next to the pins.
 (() => {
   let app, home, notes = [], stand; const LAT = 21;
   const ring = (c, x, y, r, i) => { c.beginPath(); c.ellipse(x, y, r * 1.15, r, i, .3, 6.9); c.stroke(); };
@@ -25,7 +25,7 @@
     place({ w, h, compact, hero }) { stand = document.querySelector('.stand'); if (KIT.flat()) return { cx: .75, cy: .48, R: h * .36 }; if (!compact) { const l = 44 + Math.min(440, w * .34); return { cx: (l + (w - l) / 2) / w, cy: .46, R: Math.min((w - l) * .4, h * .338) }; } const R = Math.max(110, Math.min(w * .42, (h - hero - 26) * .375)); return { cx: .5, cy: (hero + 30 + R) / h, R }; },
     ready(x) { app = x.app; home = x.home; KIT.links(home);
       const b = document.createElement('div'); b.className = 'unfold'; b.innerHTML = '<span>Or unfold one of these</span>' + [['lisbon', 'Lisbon'], ['venice', 'Venice'], ['edinburgh', 'Edinburgh']].filter(([i]) => x.live.some(c => c.id === i)).map(([i, n]) => `<button type="button" data-u="${i}">${n}</button>`).join(''); document.querySelector('.hero').append(b); b.addEventListener('click', e => { const t = e.target.closest('[data-u]'); if (t) home.flyToCity(t.dataset.u); }); dispatchEvent(new Event('resize')); },
-    // In a city: her words, in pen, beside the pins they belong to. Notes that would run into each other wait until there is room.
+    // In a city: Mady’s words, in pen, beside the pins they belong to. Notes that would run into each other wait until there is room.
     state(s, city) { const box = document.querySelector('.notes4'); if (!box) return; notes = []; box.textContent = ''; if (s !== 'city' || !city) return; const mine = (window.NOTES || {})[city.id] || {}; let tries = 0;
       const start = () => { const pins = [...document.querySelectorAll('.pin')]; if (!pins.length && tries++ < 20) return setTimeout(start, 150); notes = pins.map(p => { const pl = city.places[+p.dataset.i], w = pl && mine[pl.name]; if (!w) return null; const n = document.createElement('p'); n.innerHTML = `<b>${pl.name.replace('Miradouro da ', '')}</b>${w.length > 62 ? w.split('. ')[0].replace(/\.$/, '') : w.replace(/\.$/, '')}`; n.style.setProperty('--d', notes.length); box.append(n); return { p, n }; }).filter(Boolean);
         notes.forEach((o, i) => { o.n.classList.toggle('b', i % 2 === 1); o.w = o.n.offsetWidth; o.h = o.n.offsetHeight; }); lay(); if (!home.map.__pen) { home.map.__pen = 1; home.map.on('move', lay); } };

@@ -80,6 +80,18 @@ html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city
 .pick-dots button { width: 18px; height: 16px; display: grid; place-items: center; }
 .pick-dots button::before { content: ""; width: 7px; height: 7px; border-radius: 99px; background: #fff; opacity: .4; }
 .pick-dots button[aria-current]::before { opacity: 1; background: var(--sun); }
+/* Beside the moon, never over it: --moon is how far the moon's near glow reaches past the middle of the moon (scene.css: 35.5%
+   across, 170 units wide), with some air. The card stays centred on the globe until it would touch that, then it moves
+   right. A long text wraps, and the buttons go under it when there is no room beside it. */
+@media (min-width: 1000px) {
+  .pick { --moon: calc(64 * var(--u) + 28px); max-width: min(670px, 64.5% - var(--moon) - var(--gut)); transform: translateX(max(-50%, var(--moon) - 31vw)); }
+  .pick-in { flex-wrap: wrap; gap: 8px 14px; }
+  .pick-txt { flex: 1 1 160px; }
+  .pick-act { flex: 0 1 auto; flex-wrap: wrap; }
+  .pick small, .pick b, .pick-txt span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .pick small { -webkit-line-clamp: 1; }
+}
+@media (min-width: 1000px) and (max-height: 700px) { .pick-txt span { -webkit-line-clamp: 1; } }
 .state-flying .pick, .state-city .pick { opacity: 0; visibility: hidden; pointer-events: none; }
 
 /* city dots on the globe */
@@ -305,14 +317,16 @@ html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city
   .opt { padding: 13px 20px; }
   .legend, .hint { display: none; }
   .pick { position: relative; left: auto; top: auto; transform: none; width: min(470px, 100%); max-width: none; margin-top: 10px; padding: 6px 34px 6px 14px; border-radius: 16px; }
-  /* one slim row: the name, the code, the button. The name itself opens the city, with a small pin to say so. */
-  .pick-in { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 7px; }
-  .pick-act { display: contents; }
-  .pick-txt { grid-area: 1 / 1; }
+  /* one slim row: the name, the code, the button. The name itself opens the city, with a small pin to say so.
+     With a long name or code the buttons get a row of their own. */
+  .pick-in { position: relative; flex-wrap: wrap; gap: 5px 7px; }
+  .pick-act { flex: 0 1 auto; min-width: 0; }
+  .pick-txt { flex: 1 1 115px; }
   .pick small { font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .pick b { font-size: 15px; text-wrap: balance; }
+  .pick b { font-size: 15px; text-wrap: balance; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
   .pick-txt span, .pick-code .ic { display: none; }
-  .pick-act .pick-city { grid-area: 1 / 1; padding: 1px 0 0; align-items: flex-start; background: none; font-size: 0; color: var(--sun); }
+  .pick .pick-code, .pick .pick-go { position: relative; z-index: 1; display: block; min-width: 0; line-height: 36px; overflow: hidden; text-overflow: ellipsis; }
+  .pick-act .pick-city { position: absolute; inset: 0; padding: 1px 0 0; align-items: flex-start; background: none; font-size: 0; color: var(--sun); }
   .pick-act .pick-city .ic { width: 13px; height: 13px; }
   .pick-in:has(.pick-city) small { padding-left: 16px; }
   .pick-x { width: 32px; height: 100%; right: 1px; top: 0; }
@@ -423,8 +437,6 @@ html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city
 }
 @media (max-width: 999px) {
   .citybar .menu { left: -62px; right: -62px; }
-  .opt .np { flex: none; }
-  .opt .oc { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   /* bigger targets for fingers, same look */
   .marker .lbl::after { content: ""; position: absolute; inset: -8px -5px; }
   .marker .pi::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; pointer-events: auto; }
@@ -434,14 +446,18 @@ html.locked .app { height: 100vh; height: 100dvh; }                 /* in a city
 }
 @media (max-width: 400px) { .attrib .pre { display: none; } }
 
-/* room for Netlify's badge while it is on the page (site.js) */
+/* room for Netlify's badge while it is on the page (site.js): it takes the bottom right corner, 197 x 64 px */
 @media (min-width: 1000px) {
   .badge .more, .badge .mapctl { bottom: 72px; }
   .badge .card { max-height: calc(100% - 172px); }
 }
+/* the map buttons stand higher then, so the map credit above them does too */
+@media (min-width: 1191px) { .badge .state-city.card-open .attrib { bottom: 128px; } }
+@media (min-width: 1000px) and (max-width: 1240px) { .badge .state-city:not(.state-area):not(.card-open) .attrib { bottom: 128px; } }
 @media (max-width: 999px) {
   .badge .more { right: auto; left: 16px; transform: none; }
   .badge .areabar { bottom: calc(66px + env(safe-area-inset-bottom)); }
-  .badge .side { --foot: calc(54px + env(safe-area-inset-bottom)); }
-  .badge .card-nav { padding-bottom: 60px; }
+  .badge .side { --foot: max(66px, env(safe-area-inset-bottom)); }
+  .badge .places { margin-bottom: var(--foot); padding-bottom: 14px; }          /* the list ends above it, so no place is half under it */
+  .badge .card-nav { padding-bottom: 72px; }
 }

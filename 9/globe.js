@@ -1,4 +1,4 @@
-// Option 9: the toy planet. A smooth little world with crisp coasts, real mountain ranges and woods, and a model of every
+// Option 9: the 3D planet. A smooth little world with crisp coasts, real mountain ranges and woods, and a model of every
 // city standing on it; poke it and it wobbles.
 import { T, world, at, stand, landMap, tex, rnd } from '../core/js/kit3d.js';
 import { studio, finish, geometry, box, cyl, cone, ball } from '../core/js/craft.js';

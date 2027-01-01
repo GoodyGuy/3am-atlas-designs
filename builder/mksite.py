@@ -30,7 +30,7 @@ def trip():
     put('itinerary-core.js','trip-core.js',[("export const DAY_COLORS = [","export const DAY_COLORS = globalThis.THEME?.days || [")])
     put('plan.js','trip.js',PLAN_EDITS+[("'./itinerary-core.js'","'./trip-core.js'")])
     paint(SRC+'css/pages.css',K+'css/trip.css')
-ONE_CITY=[('about',"your cities and dates. It lines the pins up into days that each stay in one part of town, estimates the price, and","the city and how many days you have. It lines the pins up into days that each stay in one part of town, and"),
+ONE_CITY=[
   ('privacy','(cities, dates, pace)','(city, days, pace)'),('privacy','your trip (cities, dates and stops) are sent','the list of stops are sent')]
 def core():
     if _p.call(['node','tools/build-content.mjs'],cwd=SITE): raise SystemExit('The list of cities could not be built.')      # the real site keeps this list out of git, so a fresh or old folder has none, or a stale one
@@ -50,8 +50,7 @@ def core():
     s=open(J+'ui.js').read(); a,b=s.index('export function pinSVG'),s.index('export const cursorSVG'); part=s[a:b].replace('fill="#1B0F52"','fill="${CORE}"').replace('"evenodd" d="${p}"','"evenodd" d="${p}"').replace('fill="#FFFFFF" fill-rule','fill="${MARK}" fill-rule').replace('font-size="19" fill="#FFFFFF"','font-size="19" fill="${MARK}"').replace('Nunito, sans-serif','${T.num || "Nunito"}, sans-serif'); s=s[:a]+part+s[b:]
     i=s.index("['#2A1A7A'"); j=s.index(']',i)+1; s=s[:i]+"(T.tile || "+s[i:j]+")"+s[j:]; open(J+'ui.js','w').write(s)
     ed('destinations.js',[("box-shadow:0 0 0 2.5px #1B0F52","box-shadow:0 0 0 2.5px ${globalThis.THEME?.core || '#1B0F52'}")])
-    ed('plan.js',PLAN_EDITS)
-    ed('itinerary-core.js',[("export const DAY_COLORS = [","export const DAY_COLORS = globalThis.THEME?.days || [")])
+    for a,b in [('plan-one.js','js/plan.js'),('itinerary-one.js','js/itinerary-core.js'),('plan-one.css','css/plan-one.css')]: shutil.copy(D+'src/'+a,K+b)      # the one-city planner lives here: the main site's has several cities, see trip()
     # No totals anywhere: the designs talk about places, not about how many there are.
     ed('page.js',[("`${names.length} cities are on the map so far, from ${names[0]} to ${names.at(-1)}. The rest are being pinned city by city.`","`From ${names[0]} to ${names.at(-1)}, with more being pinned city by city.`")])
     ed('destinations.js',[('<span class="chip">${c.places.length} pins</span>','')])
@@ -148,10 +147,11 @@ def option(n,live=False):      # live: the copy that goes into the real site's r
         if not ns.get('TRIP'):      # what the pages say about the planner, where it still plans one city
             for q,a,b in ONE_CITY: s=sub(s,a,b) if q==p else s
         if t9: s=s.replace('js/plan.js','js/trip.js').replace('css/pages.css','css/trip.css')
+        elif p=='plan': s=s.replace('css/pages.css','css/plan-one.css')
         s=re.sub(r'\n<link rel="preload"[^>]*>','',s)
         if not live: s=re.sub(r'\n<meta (property|name)="(og|twitter):[^>]*>','',s); s=re.sub(r'\n<link rel="canonical"[^>]*>','',s)
         s=re.sub(r'(href|src)="(css|js|vendor|fonts|img)/',r'\1="../core/\2/',s)
-        s=re.sub(r'(<link rel="stylesheet" href="../core/css/(home|pages|trip)\.css">)',r'\1\n<link rel="stylesheet" href="../core/css/adapter.css">\n<link rel="stylesheet" href="theme.css">',s)
+        s=re.sub(r'(<link rel="stylesheet" href="../core/css/(home|pages|trip|plan-one)\.css">)',r'\1\n<link rel="stylesheet" href="../core/css/adapter.css">\n<link rel="stylesheet" href="theme.css">',s)
         if not live: s=s.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="robots" content="noindex">',1)
         k=s.index('<script type="module"'); extra='<script src="../core/js/lands.js"></script>\n' if p=='index' and ns.get('LANDS',True) else ''
         extra+='<script src="../core/js/globes.js"></script>\n'+('<script src="../core/js/cities.js"></script>\n' if ns.get('MOD') else '') if p=='index' else ''

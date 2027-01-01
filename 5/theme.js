@@ -1,4 +1,4 @@
-// Option 5: the 3AM text. The home page is a conversation with Mady; the globe listens to it and turns to what she says.
+// Option 5: Text Mady. The home page is a conversation with Mady; the globe listens to it and turns to what Mady says.
 (() => {
   let home, app, g, turn = null; const K = { stay: '#FF6F91', eat: '#FFC04D', do: '#5CC4E0', drink: '#B08CF5' }, stars = Array.from({ length: 90 }, (_, i) => [(i * .618034) % 1, (i * .41421 + (i % 7) * .09) % 1, .5 + (i % 5) * .28]);
   window.THEME = { disc: '#FF7F61', core: '#2B1438', mark: '#FFFFFF', num: 'Figtree', cats: K, days: ['#FF6F91', '#FFC04D', '#5CC4E0', '#B08CF5', '#7EDCB0'], tile: ['#4A2360', '#FF7F61', '#FFD667', '#5CC4E0', '#2B1438', '#FBE9DC'],

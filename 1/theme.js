@@ -1,4 +1,4 @@
-// Option 1: Earth at 3AM. A satellite Earth with its lights on; the sun can be moved.
+// Option 1: Earth at night. A satellite Earth with its lights on; the sun can be moved.
 (() => {
   let hour = 3, g = null; const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, sunLon = h => -15 * (h - 12);
   window.THEME = { disc: '#FFD08A', core: '#0B1222', mark: '#FFFFFF', num: 'Hanken', cats: { stay: '#FF8FA8', eat: '#FFC76B', do: '#7DB2FF', drink: '#B79BFF' }, days: ['#FF8FA8', '#FFC76B', '#7DB2FF', '#B79BFF', '#7FE0C2'], tile: ['#101B38', '#F28B5B', '#FFD08A', '#7DB2FF', '#060A14', '#A9B8D6'],

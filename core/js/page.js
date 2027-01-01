@@ -1,8 +1,8 @@
-// Set-up for the plain content pages: header, footer, hills, cursor, and the email links.
+// Set-up for the plain content pages: header, footer, hills, cursor, the forms to write to Mady, and the email links.
 import { initPage, reachHTML } from './site.js';
 import { dressPage } from './decor.js';
-import { joinList } from './join-list.js';
-import { esc } from './ui.js';
+import { choices, writeForms } from './forms.js';
+import { pinSVG } from './ui.js';
 
 const page = document.querySelector('script[data-page]').dataset.page;
 const site = await initPage(page);
@@ -11,6 +11,7 @@ dressPage(page);
 // Words set in the content editor (site.json). The page keeps its built-in text for anything left blank.
 const $id = id => document.getElementById(id);
 const txt = (id, v) => { const el = $id(id); if (el && v) el.textContent = v; };
+const safeLink = v => /^(https?:|mailto:|tel:|#|[^:]*$)/i.test(v.replace(/[\s\u0000-\u001f]/g, ''));
 // The About text comes from a rich-text box: keep headings, paragraphs, lists, links and emphasis, drop anything else.
 function cleanHTML(html) {
   const ok = new Set(['H2', 'H3', 'P', 'UL', 'OL', 'LI', 'A', 'STRONG', 'EM', 'B', 'I', 'BR', 'BLOCKQUOTE']);
@@ -18,7 +19,7 @@ function cleanHTML(html) {
   (function walk(node) {
     for (const el of [...node.children]) {
       if (!ok.has(el.tagName)) { if (/^(SCRIPT|STYLE|IFRAME|OBJECT|EMBED)$/.test(el.tagName)) el.remove(); else { walk(el); el.replaceWith(...el.childNodes); } continue; }
-      for (const a of [...el.attributes]) if (!(el.tagName === 'A' && a.name === 'href' && !/^\s*javascript:/i.test(a.value))) el.removeAttribute(a.name);
+      for (const a of [...el.attributes]) if (!(el.tagName === 'A' && a.name === 'href' && safeLink(a.value))) el.removeAttribute(a.name);
       if (el.tagName === 'A' && /^https?:/i.test(el.getAttribute('href') || '')) { el.target = '_blank'; el.rel = 'noopener'; }
       walk(el);
     }
@@ -40,29 +41,6 @@ function mdToHTML(md) {
   }
   return out.join('\n');
 }
-// The form on Work with me. Netlify keeps what is sent and emails it to Mady (README, "Inquiries").
-function inquiry(form) {
-  const btn = form.querySelector('[type=submit]'), box = $id('inquiry-status'), label = btn.textContent, el = form.elements;
-  const say = (kind, text) => { box.className = 'status ' + kind; box.textContent = text; };
-  const bad = (field, text) => { say('err', text); field.focus(); };
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    if (!el.name.value.trim()) return bad(el.name, 'Add your name first.');
-    if (!el.email.value.trim() || !el.email.checkValidity()) return bad(el.email, 'That email address does not look right. Check it and try again.');
-    if (!el.message.value.trim()) return bad(el.message, 'Write a short message first.');
-    if (/^(localhost|127\.0\.0\.1)$|\.github\.io$/.test(location.hostname)) return say('ok', 'This is a test copy of the site, so nothing was sent. On the live site this goes to Mady.');
-    el.subject.value = `New inquiry from ${el.name.value.trim()}`;
-    btn.disabled = true; btn.textContent = 'Sending';
-    try {
-      const r = await fetch(location.pathname, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() });
-      if (!r.ok) throw new Error(r.status);
-      say('ok', 'Sent. Mady will write back to you by email.');
-      if (el.news.checked) await joinList(box, el.email.value.trim(), el.name.value);
-      form.reset();
-    } catch { say('err', `That did not go through. Please try again, or write to ${site.contactEmail}.`); }
-    btn.disabled = false; btn.textContent = label;
-  });
-}
 const mady = site.mady || {}, about = site.about || {}, work = site.work || {};
 if (page === 'about') {
   txt('about-h', about.heading); txt('about-intro', about.intro); txt('about-countries', mady.countries);
@@ -70,25 +48,22 @@ if (page === 'about') {
   $id('reach-list').innerHTML = reachHTML(site); $id('reach').hidden = !$id('reach-list').innerHTML;
   txt('job-h', about.jobTitle); txt('job-text', about.jobText);
   if (about.body && about.body.trim()) $id('about-body').innerHTML = cleanHTML(/^\s*</.test(about.body) ? about.body : mdToHTML(about.body));
-  const img = document.querySelector('.page-top .portrait img'); if (img && mady.photo) img.src = mady.photo;
+  const img = document.querySelector('.page-top .portrait img'); if (img && mady.photo) { img.src = mady.photo; if (/photo-coming-soon/.test(mady.photo)) img.alt = 'Photo coming soon'; }
   (about.tags || []).slice(0, 2).forEach((t, i) => { const el = document.querySelector(`.page-top .tagchip.${'ab'[i]}`); if (el && t) el.textContent = t; });
   const names = site.cities.filter(c => c.status === 'live' && c.count > 0).map(c => c.name);
   if (names.length > 5) txt('about-cities', `From ${names[0]} to ${names.at(-1)}, with more being pinned city by city.`);
   else if (names.length) txt('about-cities', `${names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names.at(-1) + ' are' : names[0] + ' is'} on the map so far. The rest are being pinned city by city.`);
 }
 if (page === 'work') {
-  txt('work-intro', work.intro); txt('brands', work.brands); txt('brands-line', work.brandsLine); txt('contact-h', work.contactTitle);
-  if (work.services && work.services.length) $id('services').innerHTML = work.services.filter(Boolean).map(s => `<div class="panel tile"><b>${esc(s)}</b></div>`).join('');
-  if (work.testimonials && work.testimonials.length) $id('quotes').innerHTML = work.testimonials.filter(q => q && q.quote).map(q =>
-    `<figure class="panel quote"><blockquote style="margin:0"><p>${esc(q.quote)}</p></blockquote>${q.name ? `<footer>${esc(q.name)}</footer>` : ''}</figure>`).join('');
-  $id('inquiry-service').innerHTML = [...(work.services || []).filter(Boolean), 'Something else'].map(s => `<option>${esc(s)}</option>`).join('');
-  inquiry($id('inquiry'));
+  txt('work-intro', work.intro); txt('contact-h', work.contactTitle);
+  choices($id('services'), work.services);
+  $id('follow').innerHTML = reachHTML(site, c => c.kind !== 'write');
+  $id('pins').innerHTML = [['stay', 74], ['eat', 96], ['do', 120], ['drink', 84]].map(([cat, size]) => pinSVG(cat, size)).join('');
+  writeForms(site);
 }
 
 // Email links are filled in from site.json so the address lives in one place.
 const mail = (id, subject) => { const a = document.getElementById(id); if (a && site.contactEmail) a.href = `mailto:${site.contactEmail}?subject=${encodeURIComponent(subject)}`; };
-mail('mail-work', 'Working together');
-mail('mail-pin', 'A place for the map');
 mail('mail-q', 'A question about the site');
 window.__ready = true;
 export { site };

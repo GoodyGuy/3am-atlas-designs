@@ -10,6 +10,7 @@ import { skyHTML, orbitHTML, hillsHTML, starsHTML, layCamp, driveOn, CAMP } from
 import { buildMapStyle } from './mapstyle.js';
 import { dress } from './mapskin.js';
 import { makeTilt } from './tilt.js';
+import { matchCities } from './city-search.js';
 import { loadSite, loadCity, saved, headerHTML, footerHTML, initCursor } from './site.js';
 import { googlePhotos } from './google-photos.js';
 import { linesToHTML } from './content-core.js';
@@ -37,9 +38,9 @@ $('.legend').innerHTML = CATS.map(c => `<span class="lg" style="--c:${c.color}">
 $('.mapctl').innerHTML = `<button type="button" data-act="in" aria-label="Zoom in">${icon('plus', 18)}</button><button type="button" data-act="out" aria-label="Zoom out">${icon('minus', 18)}</button>
   <button type="button" data-act="left" aria-label="Turn the view left">${icon('turnl', 20)}</button><button type="button" data-act="right" aria-label="Turn the view right">${icon('turnr', 20)}</button><button type="button" data-act="tilt" aria-pressed="false" aria-label="See the buildings in 3D"><b>3D</b></button>
   <button type="button" data-act="fit" aria-label="Show all pins">${icon('frame', 18)}<span>All pins</span></button><button type="button" data-act="globe" aria-label="Back to the globe">${icon('globe', 18)}<span>Globe</span></button>`;
-const menuHTML = () => `<div class="grp">Live now</div>` + live.map(c => `<button class="opt" role="option" data-id="${c.id}"><span class="on">${esc(c.name)}</span><span class="oc">${esc(c.country)}</span></button>`).join('') +
+const menuHTML = () => `<div class="grp">Live now</div><div role="listbox" aria-label="Cities">` + live.map(c => `<button class="opt" role="option" data-id="${c.id}"><span class="on">${esc(c.name)}</span><span class="oc">${esc(c.country)}</span></button>`).join('') + '</div><p class="none" role="status"></p>' +
   `<p class="menu-foot">More cities are on the way. <a href="destinations.html">See all destinations</a></p>`;
-const pickerHTML = (label, value) => `<button class="picker-btn" type="button" aria-haspopup="listbox" aria-expanded="false"><span class="txt"><span class="pl">${label}</span><span class="pv">${value}</span></span><span class="chev">${icon('chev', 22)}</span></button><div class="menu" role="listbox">${menuHTML()}</div>`;
+const pickerHTML = (label, value) => `<button class="picker-btn" type="button" aria-haspopup="listbox" aria-expanded="false"><span class="txt"><span class="pl">${label}</span><span class="pv">${value}</span></span><span class="chev">${icon('chev', 22)}</span></button><div class="menu"><label class="seek">${icon('search', 18)}<input type="text" aria-label="Search for a city" placeholder="Type a city or country" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"></label>${menuHTML()}</div>`;
 $('#pick-hero').innerHTML = pickerHTML('Where are you headed?', 'Choose a city');
 $('#pick-city').innerHTML = pickerHTML('City', 'Choose a city');
 $('.top .brand').after($('.citybar'));            // the city switcher sits in the top bar, between the brand and the menu
@@ -49,7 +50,7 @@ $('.more').insertAdjacentHTML('beforeend', icon('chev', 20));
 document.querySelector('footer.site').innerHTML = footerHTML(site);
 const mady = site.mady || {};
 const txt = (sel, v) => { if (v) for (const el of document.querySelectorAll(sel)) el.textContent = v; };
-if (mady.photo) for (const img of document.querySelectorAll('.who img, #meet .portrait img')) img.src = mady.photo;
+if (mady.photo) for (const img of document.querySelectorAll('.who img, #meet .portrait img')) { img.src = mady.photo; if (img.alt && /photo-coming-soon/.test(mady.photo)) img.alt = 'Photo coming soon'; }
 txt('.who b', mady.hello); txt('.who small', mady.helloSmall); txt('#meet-h', mady.hello ? mady.hello.replace(/([^.!?…])$/, '$1.') : '');
 txt('#meet .big', mady.lead); txt('#meet .txt > p:not(.big)', mady.body); txt('#n-countries', mady.countries);
 (mady.tags || []).slice(0, 2).forEach((t, i) => txt(`#meet .tagchip.${'ab'[i]}`, t));
@@ -554,6 +555,19 @@ function filter(key) {
   filter.was = key;
   $$('.place').forEach((el, i) => { const off = !kept(city.places[i]); el.classList.toggle('dim', off); el.parentElement.classList.toggle('off', off); });
 }
+// The list in an open picker: only what fits the typed letters, best first. Enter takes the lit one, the arrows move it.
+function seek(menu, typed) {
+  const hits = matchCities(live, typed), list = $('[role=listbox]', menu), all = new Map($$('.opt', menu).map(o => [o.dataset.id, o]));
+  for (const o of all.values()) o.hidden = true;
+  hits.forEach((c, i) => { const o = all.get(c.id); o.hidden = false; o.classList.toggle('is-hover', !!typed.trim() && !i); list.append(o); });
+  $('.grp', menu).hidden = !!typed.trim(); $('.none', menu).textContent = hits.length ? '' : `“${typed.trim()}” is not on the map yet.`; menu.scrollTop = 0;
+}
+// The list ends inside the screen, above a phone's keyboard, and scrolls; with little room below it opens upward.
+function roomFor(p, turn) {
+  const a = app.getBoundingClientRect(), b = p.getBoundingClientRect(), v = window.visualViewport, end = Math.min(a.bottom, v ? v.offsetTop + v.height : a.bottom), below = end - b.bottom - 28, above = b.top - a.top - 24;
+  if (turn) { const up = !!getComputedStyle($('.menu', p)).getPropertyValue('--up').trim() || below < 230 && above > below; p.classList.toggle('up', up); }
+  $('.menu', p).style.maxHeight = clamp(p.classList.contains('up') ? above : below, 200, 440) + 'px';
+}
 const closeMenus = () => $$('.picker').forEach(p => { p.classList.remove('open'); $('.picker-btn', p).setAttribute('aria-expanded', 'false'); });
 
 /* ---------- events ---------- */
@@ -562,9 +576,9 @@ app.addEventListener('click', async e => {
   let el;
   if ((el = t('.opt'))) return flyToCity(el.dataset.id);
   if ((el = t('.picker-btn'))) { const p = el.parentElement, on = !p.classList.contains('open'); closeMenus(); p.classList.toggle('open', on); el.setAttribute('aria-expanded', String(on));
-    if (on) {                                                                 // the list ends inside the screen and scrolls; with little room below it opens upward
-      const a = app.getBoundingClientRect(), b = p.getBoundingClientRect(), below = a.bottom - b.bottom - 28, above = b.top - a.top - 24, up = !!getComputedStyle($('.menu', p)).getPropertyValue('--up').trim() || below < 230 && above > below;
-      p.classList.toggle('up', up); $('.menu', p).style.maxHeight = clamp(up ? above : below, 200, 440) + 'px';
+    if (on) {
+      const box = $('.seek input', p); box.value = ''; seek($('.menu', p), ''); roomFor(p, true);
+      if (matchMedia('(hover: hover)').matches) box.focus({ preventScroll: true });      // on a phone the keyboard waits for a tap in the box
     }
     return; }
   if ((el = t('.marker'))) return el.dataset.id ? flyToCity(el.dataset.id) : flyToArea(el.dataset.ids.split(' '));
@@ -591,6 +605,14 @@ app.addEventListener('click', async e => {
 });
 for (const [k, d] of [['left', 1], ['right', -1]]) { const b = $(`.mapctl [data-act="${k}"]`); b.addEventListener('pointerdown', () => tilt.turn(d)); for (const ev of ['pointerup', 'pointerleave', 'pointercancel', 'blur']) b.addEventListener(ev, () => tilt.turn(0)); b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { tilt.turn(d); setTimeout(() => tilt.turn(0), 400); } }); }
 async function copy(text) { try { await navigator.clipboard.writeText(text); } catch { /* clipboard blocked: nothing to do */ } }
+app.addEventListener('input', e => { const m = e.target.closest('.picker .menu'); if (m) seek(m, e.target.value); });
+app.addEventListener('keydown', e => {
+  const m = e.target.closest('.picker .menu'), typing = e.target.matches('.seek input'); if (!m || !typing || !['ArrowDown', 'ArrowUp', 'Enter'].includes(e.key)) return;
+  e.preventDefault(); const L = $$('.opt', m).filter(o => !o.hidden), at = L.findIndex(o => o.classList.contains('is-hover')); if (!L.length) return;
+  if (e.key === 'Enter') { if (at >= 0) flyToCity(L[at].dataset.id); return; }
+  L[at]?.classList.remove('is-hover'); const o = L[e.key === 'ArrowDown' ? (at + 1) % L.length : (at < 1 ? L.length : at) - 1]; o.classList.add('is-hover'); o.scrollIntoView({ block: 'nearest' });
+});
+window.visualViewport?.addEventListener('resize', () => { const p = $('.picker.open'); if (p) roomFor(p); });
 addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('.picker.open')) { const b = $('.picker.open .picker-btn'); closeMenus(); b.focus(); } else if (state === 'area') backToWorld(); else closeCard(); } });
 
 // Drag the globe to spin it. On phones .grip lies over the round of the globe, so a finger there spins it and the page

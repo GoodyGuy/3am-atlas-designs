@@ -74,8 +74,19 @@ export function normPicks(raw) {
   return (Array.isArray(raw.items) ? raw.items : []).filter(x => x && x.show === true && str(x.title)).slice(0, 4)
     .map(x => ({ label: str(x.label), title: str(x.title), text: str(x.text), code: str(x.code), url: link(x.url), button: str(x.button) || 'Get the deal', city: slug(x.city) }));
 }
-// Everything on the Discounts page (content/discounts.json).
+// Everything on the Discounts page (content/discounts.json): only what has a code, and grouped by category in this order.
+// The editor offers the same list (tools/make-pages-config.mjs). A category that is not on it goes under "Other".
+export const DEAL_KINDS = ['Hostels', 'Tours and activities', 'Travel accessories', 'eSIM and internet', 'Work and volunteer', 'Other'];
+const dealKind = v => DEAL_KINDS.find(k => k.toLowerCase() === str(v).toLowerCase()) || 'Other';
 export function normDiscounts(raw) {
-  return (raw && Array.isArray(raw.items) ? raw.items : []).filter(x => x && x.show === true && str(x.name))
-    .map(x => ({ name: str(x.name), kind: str(x.kind), text: str(x.text), code: str(x.code), url: link(x.url), city: slug(x.city) }));
+  return (raw && Array.isArray(raw.items) ? raw.items : []).filter(x => x && x.show === true && str(x.name) && str(x.code))
+    .map(x => ({ name: str(x.name), kind: dealKind(x.kind), text: str(x.text), code: str(x.code), url: link(x.url), city: slug(x.city) }))
+    .sort((a, b) => DEAL_KINDS.indexOf(a.kind) - DEAL_KINDS.indexOf(b.kind));
+}
+// The hostels under the codes: no code, only Mady's own booking link. Without a link there is nothing to show.
+export function normHostels(raw) {
+  const h = raw && raw.hostels;
+  if (!h || h.show !== true) return null;
+  const items = (Array.isArray(h.items) ? h.items : []).filter(x => x && x.show === true && str(x.name) && link(x.url)).map(x => ({ name: str(x.name), place: str(x.city), city: slug(x.city), url: link(x.url) }));
+  return items.length ? { title: str(h.title) || 'Book a hostel through my link', text: str(h.text), items } : null;
 }

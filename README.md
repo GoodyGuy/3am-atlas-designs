@@ -1,12 +1,12 @@
-# The 3AM Atlas: sixteen design options
+# Travel With Mady: sixteen design options
 
 All options: https://mykelmadyson10-svg.github.io/3am-atlas-designs/
 
-1. **Earth at 3AM** (realistic): https://mykelmadyson10-svg.github.io/3am-atlas-designs/1/
+1. **Earth at night** (realistic): https://mykelmadyson10-svg.github.io/3am-atlas-designs/1/
 2. **Real planet, drawn cities** (realistic and cartoon mixed): https://mykelmadyson10-svg.github.io/3am-atlas-designs/2/
 3. **The index** (professional): https://mykelmadyson10-svg.github.io/3am-atlas-designs/3/
 4. **The marked-up map** (my pick): https://mykelmadyson10-svg.github.io/3am-atlas-designs/4/
-5. **The 3AM text** (conversation): https://mykelmadyson10-svg.github.io/3am-atlas-designs/5/
+5. **Text Mady** (conversation): https://mykelmadyson10-svg.github.io/3am-atlas-designs/5/
 6. **The poster wall** (illustrated): https://mykelmadyson10-svg.github.io/3am-atlas-designs/6/
 7. **The magazine** (editorial): https://mykelmadyson10-svg.github.io/3am-atlas-designs/7/
 8. **Pixel quest** (game): https://mykelmadyson10-svg.github.io/3am-atlas-designs/8/
@@ -15,7 +15,7 @@ All options: https://mykelmadyson10-svg.github.io/3am-atlas-designs/
 11. **The snow globe** (3d, cosy): https://mykelmadyson10-svg.github.io/3am-atlas-designs/11/
 12. **The window seat** (3d and illustrated): https://mykelmadyson10-svg.github.io/3am-atlas-designs/12/
 13. **The knitted planet** (3d, handmade): https://mykelmadyson10-svg.github.io/3am-atlas-designs/13/
-14. **3AM disco** (3d, party): https://mykelmadyson10-svg.github.io/3am-atlas-designs/14/
+14. **Disco ball** (3d, party): https://mykelmadyson10-svg.github.io/3am-atlas-designs/14/
 15. **Fly it yourself** (3d game): https://mykelmadyson10-svg.github.io/3am-atlas-designs/15/
 16. **Departures** (flat, graphic): https://mykelmadyson10-svg.github.io/3am-atlas-designs/16/
 

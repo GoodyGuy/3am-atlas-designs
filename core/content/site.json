@@ -1,59 +1,42 @@
 {
-  "brand": "The 3AM Atlas",
-  "headline": "Spin the world.\nSteal my trip",
-  "sub": "Every hostel, noodle stall and boat day I would send my best friend to, pinned across 30+ countries.",
+  "brand": "Travel With Mady",
+  "headline": "Slogan\ncoming soon",
+  "sub": "Every hostel, noodle stall and boat day I would send my best friend to, pinned across 40 countries.",
   "mady": {
-    "photo": "../core/img/mady.jpg",
+    "photo": "../core/img/photo-coming-soon.jpg",
     "hello": "Hi, I’m Mady!",
     "helloSmall": "This is my travel map and my recommendations",
-    "countries": "30+",
+    "countries": "40",
     "tags": [
-      "30+ countries",
+      "40 countries",
       "Toronto + Portugal"
     ],
-    "lead": "I have backpacked through 30+ countries, and this map is where I keep the places I would send a friend to.",
+    "lead": "I have backpacked through 40 countries, and this map is where I keep the places I would send a friend to.",
     "body": "I live between Toronto and Portugal. Each pin is a place to sleep, eat, see or have a drink, often with the reason I like it and a link."
   },
   "about": {
-    "heading": "Hi, I’m Mady.",
-    "intro": "Traveller, marketer, and the person behind every pin on this map. Based between Toronto and Portugal, 30+ countries in.",
+    "heading": "Hi, I’m Mady!",
+    "intro": "I’m from Canada, and I’m usually either on a trip or planning the next one.",
     "tags": [
-      "Traveller",
-      "Marketer"
+      "Solo traveller",
+      "From Canada"
     ],
-    "body": "## Why a map and not a blog\n\nI spent years backpacking around Europe and Asia, and the question I get most is always the same: where should I stay, and what is actually worth doing there?\n\nI could write a post for every city. But when you are planning a trip you do not want to read two thousand words. You want to see what is near what, and book the good one. So I put it all on a map.\n\nSpin the globe, pick a city, and every pin is a place I would send a friend to: where to sleep, where to eat, what to do and where to have a drink after.\n\n## How the pins work\n\n- Each pin opens a card with what the place is, the address and the exact coordinates, and often why I like it.\n- Pink pins are places to stay, yellow is food, blue is things to do, purple is drinks.\n- If a card says “Mady’s link”, I earn a small commission when you book through it. It costs you nothing extra. [More on how links work.](disclosure.html)\n\n## Short on time\n\nTell the [trip planner](plan.html) the city and how many days you have. It lines the pins up into days that each stay in one part of town, and emails you the plan.",
-    "jobTitle": "The day job",
-    "jobText": "I run 3AM Marketing: social media, content and strategy for brands, from hostels to haircare.",
+    "body": "It all started at a low point, with a one-way ticket to Lisbon. I went to find myself and came home with a full camera roll, an empty bank account, and a completely new plan for my life.\n\nSince then, I’ve explored 40 countries solo, sharing the whole story online along the way.\n\nThis blog is where I keep the good stuff: the restaurants I still think about, the hostels you need to book, the discounts that keep me travelling, and everything I wish I’d known before I left. You’ll also find full itineraries and honest solo travel advice, whether it’s your first trip alone or your fifteenth.\n\nSo whether you’re packing your bags or daydreaming at your desk, I’m so glad you’re here. Take a look around, and consider me your new travel bestie!\n\nMady",
+    "jobTitle": "Work together",
+    "jobText": "Content creation, sponsorships, or a question you want to ask me: write to me here.",
     "contactTitle": "Come say hi",
-    "contactText": "A question, a place I should go next, or a project: this is where to find me."
+    "contactText": "Follow along, or send me a message."
   },
   "work": {
-    "intro": "Social media, content and strategy. Drafted at 3AM, posted at prime time.",
+    "intro": "Pick what you have in mind, and it starts your message for you.",
     "services": [
-      "Social media marketing",
       "Content creation",
-      "Graphic design",
-      "Brand strategy",
-      "Email marketing",
-      "Social media consulting"
+      "I want to be a sponsor"
     ],
-    "brands": "200+",
-    "brandsLine": "brands, from hostels to haircare",
-    "testimonials": [
-      {
-        "quote": "Mady is brilliant, creative, and fun to work with.",
-        "name": "Chris Humphries, CEO, The MARC Group"
-      },
-      {
-        "quote": "Madyson is a super smart, creative, and knowledgeable marketing specialist.",
-        "name": "Paul Cuifo, President, Huron Waves"
-      }
-    ],
-    "contactTitle": "Excited to work together? Let’s talk."
+    "contactTitle": "Let’s work together"
   },
   "footerLine": "Places Mady has slept, eaten and wandered, pinned on a map you can spin.",
   "contactEmail": "madysonmykel@gmail.com",
-  "phone": "+1 416.888.1893",
   "instagram": "madyson_mykel",
   "tiktok": "madysonmykel",
   "website": ""

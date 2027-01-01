@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Option 16: Plan a trip | The 3AM Atlas</title>
+<title>Option 16: Plan a trip | Travel With Mady</title>
 <meta name="description" content="Pick a city and how many days you have. Get a day-by-day plan built from Mady's pins, and email it to yourself.">
 <meta name="theme-color" content="#FFC800">
 <link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../core/vendor/maplibre-gl.css">
 <link rel="stylesheet" href="../core/css/base.css">
 <link rel="stylesheet" href="../core/css/scene.css">
-<link rel="stylesheet" href="../core/css/pages.css">
+<link rel="stylesheet" href="../core/css/plan-one.css">
 <link rel="stylesheet" href="../core/css/adapter.css">
 <link rel="stylesheet" href="theme.css">
 </head>
@@ -50,11 +50,19 @@
           <label class="f">Your email<input class="field" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="alex@email.com"></label>
         </div>
         <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
-        <label class="opt"><input type="checkbox" name="optIn" required><span>Yes, email me this plan. Mady may also email me when she adds new cities. I can ask to be removed any time.</span></label>
+        <label class="opt"><input type="checkbox" name="optIn" required><span>Yes, email me this plan. Mady may also email me when new cities are added. I can ask to be removed any time.</span></label>
         <div class="go"><button class="btn" type="submit" id="send-btn" disabled aria-describedby="send-hint">Email me this plan</button><span class="hint" id="send-hint">Tick the box to turn the button on.</span></div>
-        <p class="fine">Your name and email are passed to Mady so she can write to you about new cities. <a href="privacy.html">Privacy</a></p>
+        <p class="fine">Your name and email are passed to Mady to write to you about new cities. <a href="privacy.html">Privacy</a></p>
         <div class="status" id="send-status" role="status"></div>
+        <div class="status" id="list-status" role="status"></div>
       </form>
+      <div class="sent panel" data-sent="send" tabindex="-1" role="group" aria-labelledby="send-sent-h" aria-describedby="send-sent-p" hidden>
+        <span class="tick" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M13 25.500l8 8L36 17"/></svg></span>
+        <h2 id="send-sent-h">Your plan is on its way!</h2>
+        <div id="send-sent-p"><p>It was sent to <b class="to"></b>. If it is not there in a minute, check your spam folder.</p></div>
+        <div class="status" role="status"></div>
+        <button class="btn" type="button">Send it again</button>
+      </div>
     </div>
     <aside class="planmap panel" aria-label="Map of your plan"><div id="pmap"></div>
       <div class="cap">Lines join the stops in order. They are not walking directions. &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></div></aside>

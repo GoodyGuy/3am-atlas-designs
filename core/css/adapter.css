@@ -39,3 +39,53 @@ footer.site .small, footer.site .small a { color: var(--ink-soft); }
 /* the trip planner's map: dark + and - on light buttons, and a bed you can see on the white pin of the place to stay */
 .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: none; }
 .pnum.stay { color: #1A1430; }
+
+/* ---------- the three forms, the discounts and the "it is on its way" panel ----------
+   Each design can set: --band and --band-ink (the wide strip behind "Suggest a place"), --pill (how round small buttons
+   are) and --bad (the line around a box that is not filled in right). Everything else uses colours it already has. */
+.jumps a, .deal-nav a { background: var(--chip); color: var(--chip-ink); border-radius: var(--pill, 99px); }
+.jumps a { box-shadow: none; }
+.jumps a:hover, .deal-nav a:hover { background: var(--chip-h, var(--line)); }
+.deal-code b { color: inherit; font-family: var(--body); font-style: normal; }      /* a code has to be easy to read, whatever the headings look like */
+.page-top .lead p { text-wrap: pretty; }
+.deal-code i { border-radius: var(--pill, 99px); }
+.deal-code:hover i { background: var(--chip-h, var(--line)); }
+.deal-code.done { border-color: var(--sun); }
+.deal-code.done i { background: var(--sun); color: var(--sun-ink); }
+.send .btn[disabled] { background: var(--chip); color: var(--panel-soft); }
+.choice { color: var(--ink); }
+.choice:hover { background: var(--chip-h, var(--line)); }
+.choice:has(:checked) { background: var(--accent-btn); color: var(--on, #fff); }
+.choice:has(:checked) i { background: radial-gradient(var(--accent-btn) 0 35%, var(--on, #fff) 40%); }
+.send .about b { color: var(--ink); }
+.writing [aria-invalid], .choice:has([aria-invalid]) { box-shadow: inset 0 0 0 2px var(--bad, #D0213F); }
+:is(.send, .sent) .status { border-radius: var(--r-sm); }
+.status.ok { background: color-mix(in srgb, var(--mint) 22%, var(--panel)); color: var(--ink); box-shadow: inset 0 0 0 2px var(--mint); }
+.status.err { background: color-mix(in srgb, var(--bad, #D0213F) 12%, var(--panel)); color: var(--ink); box-shadow: inset 0 0 0 2px var(--bad, #D0213F); }
+.status.info { background: var(--chip); color: var(--ink); }
+.suggest { border-image-source: var(--band, linear-gradient(var(--chip), var(--chip))); }
+.suggest .tell, .suggest .tell p { color: var(--band-ink, var(--chip-ink)); }
+/* sun and sun-ink are readable on each other in every design */
+.sent.panel { background: var(--sun); color: var(--sun-ink); box-shadow: var(--lift); }
+.sent p, .sent p b { color: inherit; }
+.sent .status.ok { background: color-mix(in srgb, var(--mint) 22%, var(--panel)); }
+.sent > .btn.btn.btn, .sent > .btn.btn.btn:hover { background: var(--sun-ink); color: var(--sun); }
+.sent > .btn.btn.btn:hover { filter: brightness(1.15); }
+.tick { background: var(--sun-ink); }
+.tick path { stroke: var(--sun); }
+.pins { box-sizing: border-box; max-width: 100%; }
+.pins svg { flex: 0 1 auto; min-width: 0; height: auto; }
+
+/* the monthly pick: in these designs its text stands above its buttons on a computer, and beside them on a phone */
+@media (min-width: 1000px) { body:is(.t2, .t4, .t8, .t11, .t15, .t16) .pick .pick-txt { flex: none; } }
+@media (min-width: 1000px) and (max-width: 1240px) { .state-world .pick .pick-txt { flex: none; } }
+@media (max-width: 999px) {
+  body:is(.t2, .t4, .t8) .state-world .pick .pick-in { display: flex; flex-direction: row; align-items: center; gap: 6px 8px; }
+  .pick .pick-act .pick-city { color: var(--chip-ink); }
+}
+/* the small lines inside the list of cities are not part of the big text around it */
+.app .hero .picker .menu p { display: block; position: static; width: auto; max-width: none; margin: 8px 22px 4px; font: 600 14px/1.5 var(--body); color: var(--panel-soft); }
+.app .hero .picker .menu .none { margin: 0; font-size: 16px; }
+.app .hero .picker .menu .none:empty { display: none; }
+/* the page is nearly the colour of a chip here, so the jump links stand on the panel's colour */
+body.t9 .jumps a, body:is(.t9, .t12) .deal-nav a { background: var(--panel); }

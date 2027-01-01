@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Option 11: Work with me | The 3AM Atlas</title>
-<meta name="description" content="Mady runs 3AM Marketing: social media, content and strategy for brands.">
+<title>Option 11: Work with me | Travel With Mady</title>
+<meta name="description" content="Work with Mady, ask her a question, or suggest a place for her travel map.">
 <meta name="theme-color" content="#4A0F1E">
 <link rel="icon" href="../core/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../core/css/base.css">
@@ -19,54 +19,115 @@
   <header class="site"></header>
   <div class="lead">
     <h1>Work with me</h1>
-    <p>I run 3AM Marketing. I mix creativity with analytics to build communities around brands.</p>
+    <p>Have a project in mind, a question, or a place I should see? This is where you can write to me.</p>
+    <nav class="jumps" aria-label="On this page"><a href="#together">Work together</a><a href="#question">Ask me a question</a><a href="#suggest">Suggest a place</a></nav>
   </div>
   <div class="strip hills"></div>
 </div>
 
-<main class="page">
-  <section>
-    <h2>What I do</h2>
-    <p class="sub" id="work-intro">Social media, content and strategy. Drafted at 3AM, posted at prime time.</p>
-    <div class="tiles" id="services">
-      <div class="panel tile"><b>Social media marketing</b></div>
-      <div class="panel tile"><b>Content creation</b></div>
-      <div class="panel tile"><b>Graphic design</b></div>
-      <div class="panel tile"><b>Brand strategy</b></div>
-      <div class="panel tile"><b>Email marketing</b></div>
-      <div class="panel tile"><b>Social media consulting</b></div>
-    </div>
-  </section>
-  <section class="split">
-    <div><div class="stat" id="brands">200+</div><h2 style="margin-top:6px" id="brands-line">brands, from hostels to haircare</h2></div>
-    <div style="display:grid;gap:16px" id="quotes">
-      <figure class="panel quote"><blockquote style="margin:0"><p>Mady is brilliant, creative, and fun to work with.</p></blockquote><footer>Chris Humphries, CEO, The MARC Group</footer></figure>
-      <figure class="panel quote"><blockquote style="margin:0"><p>Madyson is a super smart, creative, and knowledgeable marketing specialist.</p></blockquote><footer>Paul Cuifo, President, Huron Waves</footer></figure>
-    </div>
-  </section>
-  <form class="send panel" id="inquiry" name="work-with-me" method="post" data-netlify="true" netlify-honeypot="fax" novalidate>
-    <input type="hidden" name="form-name" value="work-with-me"><input type="hidden" name="subject" value="New inquiry from the website">
-    <h2 id="contact-h">Excited to work together? Let’s talk.</h2>
-    <p class="sub">Tell me about your brand and what you need. This goes straight to my inbox.</p>
+<main class="page writing">
+  <section id="together">
+  <!-- The one form Netlify knows. Every field of the other two forms is listed here as well, or Netlify would leave it out (js/forms.js). -->
+  <form class="send panel" id="inquiry" name="work-with-me" method="post" data-kind="work" data-netlify="true" netlify-honeypot="fax">
+    <input type="hidden" name="form-name" value="work-with-me"><input type="hidden" name="subject" value="Message from the website">
+    <input type="hidden" name="place" value=""><input type="hidden" name="city" value="">
+    <h2 id="contact-h">Let’s work together</h2>
+    <p class="sub" id="work-intro">Pick what you have in mind, and it starts your message for you.</p>
+    <fieldset class="choices">
+      <legend class="sr">What do you have in mind?</legend>
+      <div id="services">
+        <label class="choice"><input type="radio" name="service" value="Content creation" required data-need="Pick one of the options at the top first."><i></i><b>Content creation</b></label>
+        <label class="choice"><input type="radio" name="service" value="I want to be a sponsor" required data-need="Pick one of the options at the top first."><i></i><b>I want to be a sponsor</b></label>
+        <label class="choice"><input type="radio" name="service" value="Something else" required data-need="Pick one of the options at the top first."><i></i><b>Something else</b></label>
+      </div>
+    </fieldset>
+    <p class="about" hidden><span>Your message is about</span> <b></b></p>
     <div class="row">
-      <label class="f">Your name<input class="field" name="name" autocomplete="name" required maxlength="80"></label>
-      <label class="f">Your email<input class="field" name="email" type="email" autocomplete="email" required maxlength="254"></label>
+      <label class="f">Your name<input class="field" name="name" autocomplete="name" required maxlength="80" data-need="Add your name first."></label>
+      <label class="f">Your email<input class="field" name="email" type="email" autocomplete="email" required maxlength="254" data-need="That email address does not look right. Check it and try again."></label>
     </div>
-    <div class="row">
-      <label class="f">Brand or company (optional)<input class="field" name="company" autocomplete="organization" maxlength="120"></label>
-      <label class="f">What you need<select class="field" name="service" id="inquiry-service"><option>Social media marketing</option><option>Content creation</option><option>Something else</option></select></label>
-    </div>
-    <label class="f">Your message<textarea class="field" name="message" rows="5" required maxlength="4000"></textarea></label>
+    <label class="f">Your message<textarea class="field" name="message" rows="6" required maxlength="4000" data-need="Write a short message first."></textarea></label>
     <div class="hp" aria-hidden="true"><label>Leave this empty<input name="fax" tabindex="-1" autocomplete="off"></label></div>
     <label class="opt"><input type="checkbox" name="news" value="yes"><span>Also email me when you add new cities. I can ask to be removed any time.</span></label>
-    <div class="go"><button class="btn" type="submit">Send inquiry</button></div>
+    <div class="go"><button class="btn" type="submit">Send my message</button></div>
     <p class="fine">Only used to answer you, unless you tick the box. <a href="privacy.html">Privacy</a></p>
     <div class="status" id="inquiry-status" role="status"></div>
   </form>
-  <section class="panel contact">
-    <h2>Rather write an email?</h2>
-    <a class="btn quiet" id="mail-work" href="#">Email Mady</a>
-    <a class="btn quiet" id="mail-pin" href="#">Suggest a place for the map</a>
+  <div class="sent panel" data-sent="inquiry" tabindex="-1" role="group" aria-labelledby="inquiry-sent-h" aria-describedby="inquiry-sent-p" hidden>
+    <span class="tick" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M13 25.500l8 8L36 17"/></svg></span>
+    <h2 id="inquiry-sent-h">Your message is on its way!</h2>
+    <div id="inquiry-sent-p">
+      <p>Thank you for writing to me. My answer will go to <b class="to"></b>.</p>
+    </div>
+    <div class="status" role="status"></div>
+    <button class="btn" type="button">Send another message</button>
+  </div>
+  </section>
+
+  <section class="split ask" id="question">
+    <div>
+      <h2>Ask me a question</h2>
+      <p class="sub">Planning your first solo trip, stuck between two cities, or curious about a place on my map? Ask me directly.</p>
+      <div class="reach" id="follow"></div>
+    </div>
+    <div>
+    <form class="send panel" id="ask" method="post" data-kind="question">
+      <input type="hidden" name="form-name" value="work-with-me"><input type="hidden" name="subject" value="Question from the website">
+      <div class="row">
+        <label class="f">Your name<input class="field" name="name" autocomplete="name" required maxlength="80" data-need="Add your name first."></label>
+        <label class="f">Your email<input class="field" name="email" type="email" autocomplete="email" required maxlength="254" data-need="That email address does not look right. Check it and try again."></label>
+      </div>
+      <label class="f">Your question<textarea class="field" name="message" rows="4" required maxlength="4000" data-need="Write your question first."></textarea></label>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input name="fax" tabindex="-1" autocomplete="off"></label></div>
+      <div class="go"><button class="btn" type="submit">Send my question</button></div>
+      <p class="fine">Only used to answer you. <a href="privacy.html">Privacy</a></p>
+      <div class="status" id="ask-status" role="status"></div>
+    </form>
+  <div class="sent panel" data-sent="ask" tabindex="-1" role="group" aria-labelledby="ask-sent-h" aria-describedby="ask-sent-p" hidden>
+    <span class="tick" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M13 25.500l8 8L36 17"/></svg></span>
+    <h2 id="ask-sent-h">Your question is on its way!</h2>
+    <div id="ask-sent-p">
+      <p>Thank you for asking. My answer will go to <b class="to"></b>.</p>
+    </div>
+    <div class="status" role="status"></div>
+    <button class="btn" type="button">Ask another question</button>
+  </div>
+    </div>
+  </section>
+
+  <section class="suggest" id="suggest">
+    <div class="tell">
+      <h2>Suggest a place for the map</h2>
+      <p>Is there somewhere I have to see? A hostel, a restaurant, a view, a bar: tell me where it is and why you love it.</p>
+      <div class="pins" id="pins" aria-hidden="true"></div>
+    </div>
+    <div>
+    <form class="send panel" id="tip" method="post" data-kind="place">
+      <input type="hidden" name="form-name" value="work-with-me"><input type="hidden" name="subject" value="Place for the map">
+      <label class="f">What is the place called?<input class="field" name="place" autocomplete="off" required maxlength="120" data-need="Add the name of the place first."></label>
+      <label class="f">Which city is it in?<input class="field" name="city" autocomplete="off" required maxlength="120" data-need="Add the city first."></label>
+      <label class="f">Why do you love it?<textarea class="field" name="message" rows="4" required maxlength="4000" data-need="Tell me why you love it first. One line is enough."></textarea></label>
+      <div class="row">
+        <label class="f">Your name<input class="field" name="name" autocomplete="name" required maxlength="80" data-need="Add your name first."></label>
+        <label class="f">Your email (optional)<input class="field" name="email" type="email" autocomplete="email" maxlength="254" data-need="That email address does not look right. Check it, or leave it empty."></label>
+      </div>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input name="fax" tabindex="-1" autocomplete="off"></label></div>
+      <div class="go"><button class="btn sun" type="submit">Send me this place</button></div>
+      <p class="fine">Your email is only used to answer you. <a href="privacy.html">Privacy</a></p>
+      <div class="status" id="tip-status" role="status"></div>
+    </form>
+  <div class="sent panel" data-sent="tip" tabindex="-1" role="group" aria-labelledby="tip-sent-h" aria-describedby="tip-sent-p" hidden>
+    <span class="tick" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M13 25.500l8 8L36 17"/></svg></span>
+    <h2 id="tip-sent-h">Your place is on its way to me!</h2>
+    <div id="tip-sent-p">
+      <p>Thank you for the tip!</p>
+      <p data-if="email">If I have a question about it, I’ll write to <b class="to"></b>.</p>
+      <p data-if="none">You left no email address, so I can’t write back, but your tip is sent.</p>
+    </div>
+    <div class="status" role="status"></div>
+    <button class="btn" type="button">Suggest another place</button>
+  </div>
+    </div>
   </section>
 </main>
 

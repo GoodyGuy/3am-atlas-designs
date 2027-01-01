@@ -1,6 +1,6 @@
 // Pieces every page shares: content loading, header, footer, the paper-plane cursor, saved pins.
 import { icon, cursorSVG, esc } from './ui.js';
-import { normCity, normPicks, normDiscounts } from './content-core.js';
+import { normCity, normPicks, normDiscounts, normHostels } from './content-core.js';
 
 /* ---------- content ---------- */
 let sitePromise;
@@ -9,9 +9,9 @@ const optional = name => fetch(`../core/content/${name}.json`, { cache: 'no-cach
 // site.json holds the words and settings; index.json is the list of cities, built from the files in content/cities/.
 export function loadSite() {
   sitePromise ||= Promise.all([fetch('../core/content/site.json', { cache: 'no-cache' }).then(r => r.json()), fetch('../core/content/index.json', { cache: 'no-cache' }).then(r => r.json()), optional('picks'), optional('discounts')]).then(([site, idx, picks, discounts]) => {
-    site.cities = idx.cities; site.picks = normPicks(picks); site.discounts = normDiscounts(discounts);
+    site.cities = idx.cities; site.picks = normPicks(picks); site.discounts = normDiscounts(discounts); site.hostels = normHostels(discounts);
     // The site name in the browser tab follows the one set in the content editor.
-    if (site.brand) document.title = document.title.replace('The 3AM Atlas', site.brand);
+    if (site.brand) document.title = document.title.replace('Travel With Mady', site.brand);
     return site;
   });
   return sitePromise;
@@ -44,24 +44,23 @@ export function headerHTML(active, brand) {
     <button class="navbtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">${icon('menu', 22)}</button>
     <nav id="mainnav" aria-label="Main">${NAV.map(([href, label, key]) => `<a href="${href}"${key === active ? ' aria-current="page"' : ''}>${label}</a>`).join('')}<a class="cta" href="work-with-me.html"${active === 'work' ? ' aria-current="page"' : ''}>Work with me</a></nav>`;
 }
-// Where to find Mady: her email, phone and social accounts, from site.json. Anything left blank there is not shown.
-// Accounts can be typed as a name, @name or the full address.
+// Where to find Mady: her Instagram, TikTok and other website from site.json, and the page with the forms to write to her.
+// Anything left blank there is not shown. Accounts can be typed as a name, @name or the full address.
 export function contacts(site) {
-  const name = v => String(v || '').trim().replace(/^https?:\/\/[^/]+\//i, '').replace(/^@/, '').replace(/[/?#].*$/, ''), out = [];
-  const ig = name(site.instagram), tt = name(site.tiktok), web = String(site.website || '').trim(), mail = String(site.contactEmail || '').trim(), phone = String(site.phone || '').trim();
-  if (ig) out.push({ kind: 'instagram', ic: 'camera', label: 'Instagram', text: '@' + ig + ' on Instagram', href: `https://www.instagram.com/${encodeURIComponent(ig)}/` });
-  if (tt) out.push({ kind: 'tiktok', ic: 'play', label: 'TikTok', text: '@' + tt + ' on TikTok', href: `https://www.tiktok.com/@${encodeURIComponent(tt)}` });
+  const name = v => String(v || '').trim().replace(/^https?:\/\/[^/]+\/|^(www\.)?(instagram|tiktok)\.com\//i, '').replace(/^@/, '').replace(/[/?#].*$/, ''), out = [];
+  const ig = name(site.instagram), tt = name(site.tiktok), web = String(site.website || '').trim();
+  if (ig) out.push({ kind: 'instagram', ic: 'instagram', label: 'Instagram', text: '@' + ig, href: `https://www.instagram.com/${encodeURIComponent(ig)}/` });
+  if (tt) out.push({ kind: 'tiktok', ic: 'tiktok', label: 'TikTok', text: '@' + tt, href: `https://www.tiktok.com/@${encodeURIComponent(tt)}` });
   if (/^https?:\/\/|^[\w-]+(\.[\w-]+)+/i.test(web)) out.push({ kind: 'website', ic: 'globe', label: 'Website', text: web.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, ''), href: /^https?:/i.test(web) ? web : 'https://' + web });
-  if (mail) out.push({ kind: 'email', ic: 'mail', label: 'Email', text: mail, href: 'mailto:' + mail });
-  if (/\d/.test(phone)) out.push({ kind: 'phone', ic: 'phone', label: 'Phone', text: phone, href: 'tel:' + phone.replace(/[^\d+]/g, '') });
+  out.push({ kind: 'write', ic: 'mail', text: 'Write to me', href: 'work-with-me.html' });
   return out;
 }
-export const reachHTML = site => contacts(site).map(c => `<a href="${esc(c.href)}" data-reach="${c.kind}"${/^(mailto|tel):/.test(c.href) ? ` aria-label="${c.label}: ${esc(c.text)}"` : ' target="_blank" rel="noopener"'}><i>${icon(c.ic, 18)}</i><span>${esc(c.text)}</span></a>`).join('');
+const reachLink = c => `<a href="${esc(c.href)}" data-reach="${c.kind}"${c.label ? ` aria-label="${c.label}: ${esc(c.text)}" target="_blank" rel="noopener"` : ''}><i>${icon(c.ic, 19)}</i><span>${esc(c.text)}</span></a>`;
+export const reachHTML = (site, show = () => true) => contacts(site).filter(show).map(reachLink).join('');
 export function footerHTML(site) {
-  const reach = reachHTML(site);
   return `<div class="foot-in">
     <div><a class="brand" href="index.html"><span class="logo">${icon('pin', 22)}</span><span>${esc(site.brand)}</span></a><p>${esc(site.footerLine)}</p></div>
-    ${reach ? `<div class="reach"><b>Say hi to Mady</b>${reach}</div>` : '<span></span>'}
+    <div class="reach"><b>Come say hi</b>${reachHTML(site)}</div>
     <nav aria-label="Footer"><a href="destinations.html">Destinations</a><a href="plan.html">Plan a trip</a><a href="discounts.html">Discounts</a><a href="about.html">About Mady</a><a href="work-with-me.html">Work with me</a><a href="disclosure.html">How links work</a><a href="privacy.html">Privacy</a></nav>
     <p class="small">Maps: <a href="https://openfreemap.org" rel="noopener">OpenFreeMap</a>, <a href="https://www.openmaptiles.org/" rel="noopener">OpenMapTiles</a>, data <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>.</p>
   </div>`;

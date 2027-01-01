@@ -3,6 +3,11 @@ D=_o.path.dirname(_o.path.dirname(_o.path.abspath(__file__))).replace('\\','/')+
 import json,html
 C=json.load(open(D+'src/cities.json')); N=json.load(open(D+'src/notes.json')); CR=json.load(open(D+'src/credits.json')); by={c['id']:c for c in C}
 P='../core/img/places/'
+# While Mady has no photo yet, the real site's img/mady.jpg is the black "Photo coming soon" box. The designs that redraw the photo
+# (8, 10, 13) then show that box as it is; once mady.jpg is a real picture again, a rebuild redraws it in their style.
+_ph=_o.path.dirname(D[:-1])+'/core/img/'
+SOON=_o.path.exists(_ph+'photo-coming-soon.jpg') and open(_ph+'mady.jpg','rb').read()==open(_ph+'photo-coming-soon.jpg','rb').read()
+def who(alt): return 'Photo of Mady, coming soon' if SOON else alt
 def fam(name,files,wt='100 900',st=''):
     ext="unicode-range:U+0100-02BA,U+02BD-02C5,U+1E00-1E9F,U+20A0-20C0;"
     return ''.join(f'@font-face{{font-family:"{name}";font-weight:{wt};font-display:swap;{st}{ext if "ext" in f else ""}src:url("{f}") format("woff2")}}' for f in files)

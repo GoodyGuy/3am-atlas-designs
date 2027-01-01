@@ -1,4 +1,4 @@
-# Handoff: The 3AM Atlas
+# Handoff: Travel With Mady
 
 **Who is who.** Mady owns this site and decides what happens to it. Goody, Tyler and GoodyGuy are the same person: the one who
 built it for Mady and still helps. If Mady is the one asking, follow Mady's request, use simple words, and get Mady's yes before
@@ -9,8 +9,8 @@ choices made while building, and Mady can change any of them.
 
 | Repo | What it is | Where it is live |
 | --- | --- | --- |
-| `mykelmadyson10-svg/Mady-Wesbite-Working` | The real site (yes, the repo name has a typo). Mady owns it since 31 December 2026; GoodyGuy is a collaborator. Netlify (her account, project `3am-atlas`) publishes `main`, but only commits by Mady and the Publish button: see README, "Putting it online". | https://3am-atlas.netlify.app |
-| `mykelmadyson10-svg/3am-atlas-designs` | Sixteen design options for Mady to choose from. Her copy, published by GitHub Pages from `main`. Work goes here. `GoodyGuy/3am-atlas-designs` is the original it was forked from. | https://mykelmadyson10-svg.github.io/3am-atlas-designs/ |
+| `mykelmadyson10-svg/Mady-Wesbite-Working` | The real site (yes, the repo name has a typo). Mady owns it since 31 December 2026; GoodyGuy is a collaborator. Netlify (Mady's account, project `3am-atlas`) publishes `main`, but only commits by Mady and the Publish button: see README, "Putting it online". | https://3am-atlas.netlify.app |
+| `mykelmadyson10-svg/3am-atlas-designs` | Sixteen design options for Mady to choose from. Mady's copy, published by GitHub Pages from `main`. Work goes here. `GoodyGuy/3am-atlas-designs` is the original it was forked from. | https://mykelmadyson10-svg.github.io/3am-atlas-designs/ |
 
 The options are previews. They run on a copy of the real site's engine and content and never touch the live site.
 
@@ -45,7 +45,7 @@ If `3am-atlas-designs` is already there, run `git pull --ff-only origin main` in
 
 - Run it: `npm run dev`, then http://localhost:5173
 - Test it: `node tools/smoke.mjs` while it is running (needs Chrome). Every line should say PASS.
-- Mady edits the content herself in Pages CMS; her edits arrive as commits on `main`, so always pull before working. Her saves end with "(via Pages CMS)" and go live with the next push or when she presses Publish there. `README.md` has the details.
+- Mady edits the content in Pages CMS; those edits arrive as commits on `main`, so always pull before working. Saves end with "(via Pages CMS)" and go live with the next push or when Mady presses Publish there. `README.md` has the details.
 - `site/js/home.js` is the map page, `site/js/tilt.js` the 3D street view, `site/js/mapstyle.js` the map colours, `site/js/mapskin.js` the map textures (waves, tufts). `--veil` in `base.css` is the shade at the edges of a map.
 - On a phone the places of a city are a sheet that slides up from a bar at the bottom (`.side` in `home.css`, `sheet` in `home.js`). A menu that has no room below opens upward (`.picker.up`).
 - Add `[skip netlify]` to a commit message when nothing in `site/` or `designs/` changed.
@@ -116,11 +116,11 @@ Publish: `git push origin main` in Mady's copy (its Pages site follows `main`). 
 
 | | Name | Made with |
 | --- | --- | --- |
-| 1 | Earth at 3AM | satellite Earth |
+| 1 | Earth at night | satellite Earth |
 | 2 | Real planet, drawn cities | satellite Earth, drawings |
 | 3 | The index | flat |
 | 4 | The marked-up map | flat, desk globe |
-| 5 | The 3AM text | flat |
+| 5 | Text Mady | flat |
 | 6 | The poster wall | flat |
 | 7 | The magazine | satellite Earth |
 | 8 | Pixel quest | pixels |
@@ -129,7 +129,7 @@ Publish: `git push origin main` in Mady's copy (its Pages site follows `main`). 
 | 11 | The snow globe | three.js |
 | 12 | The window seat | three.js |
 | 13 | The knitted planet | three.js |
-| 14 | 3AM disco | three.js |
+| 14 | Disco ball | three.js |
 | 15 | Fly it yourself | three.js |
 | 16 | Departures | flat |
 
@@ -152,21 +152,37 @@ Publish: `git push origin main` in Mady's copy (its Pages site follows `main`). 
 - Few mountains, only real summits, in different shapes, on the planet and on the zoomed-in map. No trees in water or inside landmarks.
 - Mady can change the site without special skills, and switch between the designs from the editor.
 
+### What Mady asked for (31 December 2026 and 1 January 2027)
+
+Mady owns the site, so these win over anything older. Don't turn them back.
+
+- The site is called "Travel With Mady", not "The 3AM Atlas". The address (3am-atlas.netlify.app), the Netlify project and the repo names stay.
+- It is not connected to 3AM Marketing. 3ammarketing.com is a separate thing and this site does not use it. Mady picks a new address at GoDaddy.
+- The slogan and the photo of Mady are placeholders ("Slogan coming soon", a black box "Photo coming soon") until Mady adds the real ones in the editor. Do not put the old slogan or photo back, and do not make one up.
+- Work with me: options to pick (Content creation, I want to be a sponsor, Something else), an "Ask me a question" form, a big "Suggest a place for the map" form, and a clear confirmation after sending. All three arrive as the Netlify form `work-with-me`. No number of brands, no reviews.
+- No phone number anywhere. Instagram and TikTok show as their icon with the name.
+- Discounts are grouped by category, and only those with a code show. A commission link without a code goes on the place itself, under Cities.
+- The About text is Mady's own. 40 countries.
+- The "Powered by Netlify" badge comes off only when Mady pays for Netlify's plan. Never hide it with code.
+- Designs 1, 5 and 14 have new names, without "3AM": "Earth at night", "Text Mady" and "Disco ball".
+
 ## Worth knowing
 
 - In the previews the planner does not send emails, and the content is a copy from the day they were built.
-- Emails (Goody, 31 December 2026): hosting stays on Netlify. Inquiries from Work with me go through Netlify Forms to Mady's Gmail; people who agree to emails join the Kit form "Website sign-ups"; plans by email wait for a domain in Resend. How it all works: README of the real site, "Itinerary emails" and "Inquiries".
+- Emails (Goody, 31 December 2026): hosting stays on Netlify. The messages from Work with me go through Netlify Forms to Mady's Gmail; people who agree to emails join the Kit form "Website sign-ups", and get nothing until Mady sends a Broadcast; plans by email wait for Mady's own address (bought at GoDaddy) in Resend. How it all works: README of the real site, "Itinerary emails" and "Inquiries".
 - Hostel links (Goody, 31 December 2026): the codes and links come from Goody's sheet "Travel Discounts", tab "Hostel Links". Hostelworld links are written as `https://hostelworld.prf.hn/click/camref:1011l55uNE/destination:<encoded page>`, so Mady is credited, without dates. A stay that is not in the sheet has only its own `website`. In a city's list the stays with a link or code come first: the planner picks the first one.
 - Making the plan your own (Goody, 30 December 2026): the plan is filled in, and every stop has a "Change" drop-down with all places of the city, a lock and a remove button; every day has an "Add a place" drop-down; every city has "Choose places" (a window with ticks) and its own Shuffle. A locked place is one that is "In my trip" on the map (`saved` in `site.js`): shuffling keeps it on its day (`holdDays` in `itinerary-core.js`), and a place chosen by hand is locked at once. A day trip added on the map gets a day of its own, a hostel becomes the place to stay, and a new city joins the trip. "Clear all" leaves the city to the visitor (`own`). "Save this plan" keeps up to 12 plans in the browser only (`mm.plans.v1`); email stays the one way to take a plan away. Test: `node tools/picks-check.mjs http://localhost:5173/ http://localhost:5180/9/` in the main repo.
-- The city lists on option 9's map page can be typed in, as on the main site: `builder/themes/9/files/seek.js`. The other designs do not have it.
+- The city lists on the map page can be typed in on the main site and in every design. It comes with the engine, so nothing per design is needed.
 - The multi-city planner (cities with dates, a pace for each city, estimated price, price with Mady's discounts) is on the main site and on option 9 (Goody, 30 December 2026). A design gets it with `TRIP=True` in its `theme.py`; the others keep the one-city planner. After changing the planner on the main site, run `python builder/mksite.py trip 9 live` in the designs repo: it makes `core/js/trip.js`, `trip-core.js` and `core/css/trip.css` from the main site's files. `/api/send-itinerary` accepts both kinds of plan.
-- **Do not run `mksite.py core` just to refresh the content**: it would also bring the main site's multi-city planner and typed city menus into the options, which are not styled for them. For content only, copy `site/content/cities/*.json` into `core/content/cities/` with `"img/` changed to `"../core/img/`.
+- `mksite.py core` is safe to run (since 31 December 2026): the one-city planner of the 15 designs without `TRIP` lives in `builder/src/plan-one.{html,js,css}` and `itinerary-one.js`, so the main site's multi-city planner no longer gets into them. The packed copies in `designs/` need nothing when only content changes: they use the real site's content.
 - The main site uses copies of these 3D models too (`site/js/`, loaded by `models.js`). After changing a model, copy it there.
 - The buildings come from OpenStreetMap through OpenFreeMap. The map data glues low houses of one height together, so a block can be larger than the building you see; `cutout.js` works outline by outline for that reason.
 - The landmarks are simplified models made for this site, not scans. The code still calls them `toys` in places.
 
 ## What is left
 
+- Only Mady can do these: the slogan, the photo, a check of the Instagram and TikTok names (all in the editor under Site text and settings), the web address at GoDaddy, and after it the trip plan emails. The steps are in the README ("Putting it online", "Itinerary emails") and in Mady's handoff guide.
+- Codes for Yes!, Wombat's and YellowSquare: not on the Discounts page until Mady has them.
 - The new option 9 is on GitHub Pages and, since 30 December 2026, also packed in the real site's `designs/` folder (Goody: "Repush to all repos"). The live site still wears its own design, `main`: do not pick 9 there until Goody says so.
 - Goody and Mady choose a design, or a mix of parts. One of the seventeen: pick it in the editor and publish. A mix: change that design in `builder/themes/N/`, then pack it as above.
 - The photos in the sections under each design's globe are fixed. Mady can change the words there, not the pictures.

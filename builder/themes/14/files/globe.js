@@ -1,4 +1,4 @@
-// Option 14: 3AM disco. A mirror ball whose tiles are the map: gold and pink where there is land. It throws spots of light over the page.
+// Option 14: Disco ball. A mirror ball whose tiles are the map: gold and pink where there is land. It throws spots of light over the page.
 import { T, world, at, landMap, rnd } from '../core/js/kit3d.js';
 const L = landMap(), RAD = Math.PI / 180;
 THEME.globe = (canvas, o) => world(canvas, o, ({ scene, planet, stage, phone, calm, g }) => {

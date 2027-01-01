@@ -18,7 +18,7 @@ document.getElementById('cities').innerHTML = cities.map((c, i) => {
     <p>${esc(c.blurb)}</p>
     <div class="kinds">${CATS.filter(k => n(k.key)).map(k => `<span style="--c:${k.color}"><i></i>${n(k.key)} ${k.label.toLowerCase()}</span>`).join('')}</div>
     <div class="acts"><a class="btn" href="index.html#/${c.id}">Open the map</a><a class="btn quiet" href="plan.html?city=${c.id}">Plan my days</a></div></article>`;
-}).join('') + `<article class="city panel soon"><h3>More cities are on the way</h3><p>Mady is pinning the rest of her 30+ countries city by city.</p></article>`;
+}).join('') + `<article class="city panel soon"><h3>More cities are on the way</h3><p>Mady is pinning the rest of her 40 countries city by city.</p></article>`;
 
 citySearch(document.getElementById('find'), live, { icon, esc }, c => {
   const card = document.getElementById(`city-${c.id}`), far = Math.abs(card.getBoundingClientRect().top) > innerHeight * 2.5;
